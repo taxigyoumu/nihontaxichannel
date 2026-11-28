@@ -1,67 +1,74 @@
 {
-  "updated_at": "2026-11-28 13:50",
+  "updated_at": "2026-11-28 22:51",
   "has_alert": true,
   "items": [
     {
       "category": "quake",
       "label": "地震",
-      "text": "【震源・震度情報】２８日１１時５７分ころ、地震がありました。",
+      "text": "【震源・震度情報】２８日２２時１５分ころ、地震がありました。",
       "source": "気象庁",
-      "time": "2026-11-28T02:59:58Z"
+      "time": "2026-11-28T13:34:35Z"
+    },
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】２８日２１時２８分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-11-28T12:31:03Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "山中遺体 女子高校生連れ去り疑いの容疑者 車で宮城まで移動か",
+      "text": "フィギュアNHK杯 男子シングル マリニンが優勝【全結果】",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 13:15:14 +0900",
+      "time": "Sat, 28 Nov 2026 22:22:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82900/20261128de82900_E0000221234_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "宮城の山中の2人遺体 1人は一部白骨化 身元の手がかりなし",
+      "source": "NHK",
+      "time": "Sat, 28 Nov 2026 22:13:07 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261127de82799/20261127de82799_E0000220189_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【速報中】フィギュアNHK杯 アイスダンスFDの演技始まる",
+      "text": "大気不安定続く 北～東日本 標高の高いところ中心に雪の見込み",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 13:29:28 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82900/20261128de82900_E0000220308_1_l.jpg"
+      "time": "Sat, 28 Nov 2026 18:51:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82831/20261128de82831_E0000220483_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "警察 ICC赤根所長の安全確保 最高ランク「特A」で警戒強化",
+      "text": "航空機に乱気流知らせる注意情報1000件余 事故防ぐ対策に課題",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 05:03:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261127de82788/20261127de82788_E0000220164_1_l.jpg"
+      "time": "Sat, 28 Nov 2026 19:38:48 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82899/20261128de82899_E0000220257_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "西武 高橋光成 大リーグ ダイヤモンドバックスと1年契約で合意",
+      "text": "中学生不明 父親が新たな写真公開し情報提供求める 福島 郡山",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 08:37:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82839/20261128de82839_E0000219982_1_l.jpg"
+      "time": "Sat, 28 Nov 2026 19:21:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de83037/20261128de83037_E0000220842_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "“日本ハム 伊藤大海がカブスと合意”米メディア伝える",
+      "text": "イノシシが店舗のガラス破り 路上で次々と人襲う 7人けが 静岡",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 12:12:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82897/20261128de82897_E0000220213_1_l.jpg"
+      "time": "Sat, 28 Nov 2026 17:53:19 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「都市伝説」ユーチューバー“偽情報対策と矛盾ない”官房長官",
+      "text": "“エヌビディア半導体 輸出規制先の中国で確認”米メディア",
       "source": "NHK",
-      "time": "Fri, 27 Nov 2026 19:36:55 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "広範囲で大気不安定 北日本や東日本の山沿い中心に今夜から雪",
-      "source": "NHK",
-      "time": "Sat, 28 Nov 2026 12:02:00 +0900"
+      "time": "Sat, 28 Nov 2026 19:15:43 +0900"
     }
   ]
 }
