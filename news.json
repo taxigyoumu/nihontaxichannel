@@ -1,74 +1,60 @@
 {
-  "updated_at": "2026-11-28 22:51",
-  "has_alert": true,
+  "updated_at": "2026-11-29 06:30",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２８日２２時１５分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-11-28T13:34:35Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２８日２１時２８分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-11-28T12:31:03Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "宮城 山中に2人の遺体 女子高校生と容疑者 SNSで知り合ったか",
+      "source": "NHK",
+      "time": "Sun, 29 Nov 2026 04:53:20 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de83087/20261128de83087_E0000221266_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "フィギュアNHK杯 男子シングル マリニンが優勝【全結果】",
+      "text": "千葉 自動車専用道路で複数台絡む事故 女性2人死亡",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 22:22:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82900/20261128de82900_E0000221234_1_l.jpg"
+      "time": "Sun, 29 Nov 2026 04:30:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83116/20261129de83116_E0000221302_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮城の山中の2人遺体 1人は一部白骨化 身元の手がかりなし",
+      "text": "台湾統一地方選挙 与党がポスト倍増も野党は激戦の台北で勝利",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 22:13:07 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261127de82799/20261127de82799_E0000220189_1_l.jpg"
+      "time": "Sun, 29 Nov 2026 03:41:47 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de83073/20261128de83073_E0000221284_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "大気不安定続く 北～東日本 標高の高いところ中心に雪の見込み",
+      "text": "北～西日本の日本海側 大気非常に不安定 交通への影響など注意",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 18:51:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82831/20261128de82831_E0000220483_1_l.jpg"
+      "time": "Sun, 29 Nov 2026 06:07:58 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83132/20261129de83132_E0000221313_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "航空機に乱気流知らせる注意情報1000件余 事故防ぐ対策に課題",
+      "text": "スペイン総選挙 きょう投開票 住宅価格高騰への対応など争点",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 19:38:48 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de82899/20261128de82899_E0000220257_1_l.jpg"
+      "time": "Sun, 29 Nov 2026 04:56:59 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de83071/20261128de83071_E0000221259_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "中学生不明 父親が新たな写真公開し情報提供求める 福島 郡山",
+      "text": "フィギュアNHK杯 男子シングル マリニンが優勝【全種目 結果】",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 19:21:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261128de83037/20261128de83037_E0000220842_1_l.jpg"
+      "time": "Sat, 28 Nov 2026 23:37:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "イノシシが店舗のガラス破り 路上で次々と人襲う 7人けが 静岡",
+      "text": "タイ邦人殺害事件から19年 来年の時効迫るなか遺族が訴え",
       "source": "NHK",
-      "time": "Sat, 28 Nov 2026 17:53:19 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "“エヌビディア半導体 輸出規制先の中国で確認”米メディア",
-      "source": "NHK",
-      "time": "Sat, 28 Nov 2026 19:15:43 +0900"
+      "time": "Sun, 29 Nov 2026 04:41:51 +0900"
     }
   ]
 }
