@@ -1,14 +1,21 @@
 {
-  "updated_at": "2026-11-29 20:27",
-  "has_alert": false,
+  "updated_at": "2026-11-30 04:29",
+  "has_alert": true,
   "items": [
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】３０日０３時２８分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-11-29T18:31:18Z"
+    },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "秋サケ漁獲量 10月末現在でほぼ半減 北海道で困惑も",
+      "text": "マレーシアの国際空港で22歳の日本人女性が転落死",
       "source": "NHK",
-      "time": "Sun, 29 Nov 2026 19:34:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83221/20261129de83221_E0000221948_1_l.jpg"
+      "time": "Mon, 30 Nov 2026 04:11:54 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83400/20261130de83400_E0000222627_1_l.jpg"
     },
     {
       "category": "news",
@@ -21,40 +28,40 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「ビーチ・ボーイズ」のリードボーカル マイク・ラブさん死去",
+      "text": "今永昇太がレンジャーズと3年契約で合意 複数のメディアが報道",
       "source": "NHK",
-      "time": "Sun, 29 Nov 2026 19:24:02 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83301/20261129de83301_E0000221905_1_l.jpg"
+      "time": "Mon, 30 Nov 2026 01:39:12 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83395/20261130de83395_E0000222622_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "イスラエル 次期政権樹立へ与野党会談 “決裂した模様”",
+      "source": "NHK",
+      "time": "Mon, 30 Nov 2026 02:43:31 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83397/20261130de83397_E0000222624_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "秋篠宮さま 61歳の誕生日",
+      "source": "NHK",
+      "time": "Mon, 30 Nov 2026 00:01:29 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83334/20261129de83334_E0000222496_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "スペイン総選挙投票始まる 8年ぶりに政権交代の可能性",
+      "source": "NHK",
+      "time": "Sun, 29 Nov 2026 22:28:43 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか",
       "source": "NHK",
-      "time": "Sun, 29 Nov 2026 19:04:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83312/20261129de83312_E0000221964_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "日本海側山沿い中心に雪 全国的に冬の寒さ なだれに注意",
-      "source": "NHK",
-      "time": "Sun, 29 Nov 2026 19:11:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83132/20261129de83132_E0000221559_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "ウクライナ軍 クリミアとロシアつなぐ橋 完全破壊計画か 英紙",
-      "source": "NHK",
-      "time": "Sun, 29 Nov 2026 18:30:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "国内男子ゴルフ 細野勇策が初の年間王者に 左打ち選手でも初",
-      "source": "NHK",
-      "time": "Sun, 29 Nov 2026 19:51:19 +0900"
+      "time": "Sun, 29 Nov 2026 21:39:24 +0900"
     }
   ]
 }
