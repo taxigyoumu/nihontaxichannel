@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-11-30 04:29",
-  "has_alert": true,
+  "updated_at": "2026-11-30 10:33",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】３０日０３時２８分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-11-29T18:31:18Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "北朝鮮 キム・ジョンウン総書記が中国訪問へ 中国国営メディア",
+      "source": "NHK",
+      "time": "Mon, 30 Nov 2026 10:25:43 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83446/20261130de83446_E0000004045_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "宮城 山中の2人遺体は一部埋められた状態 異なる時期に死亡か",
+      "source": "NHK",
+      "time": "Mon, 30 Nov 2026 06:09:36 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83364/20261129de83364_E0000222610_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "書籍年間ベストセラー 7月に亡くなった東野圭吾さんの最新作も",
+      "source": "NHK",
+      "time": "Mon, 30 Nov 2026 06:10:33 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83348/20261129de83348_E0000222595_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "独AI企業が翻訳新モデル発表 スピード速く話者のトーンも再現",
+      "source": "NHK",
+      "time": "Mon, 30 Nov 2026 08:39:17 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83424/20261130de83424_E0000222946_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "マレーシアの国際空港で22歳の日本人女性が転落死",
       "source": "NHK",
-      "time": "Mon, 30 Nov 2026 04:11:54 +0900",
+      "time": "Mon, 30 Nov 2026 07:33:18 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83400/20261130de83400_E0000222627_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "東京 三軒茶屋駅通路で男性殴り死亡させた疑い 32歳会社員逮捕",
+      "text": "朝日新聞社が総理会見関連の記事を公開停止しおわび",
       "source": "NHK",
-      "time": "Sun, 29 Nov 2026 19:01:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83320/20261129de83320_E0000222146_1_l.jpg"
+      "time": "Mon, 30 Nov 2026 10:00:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "今永昇太がレンジャーズと3年契約で合意 複数のメディアが報道",
+      "text": "スペースX “イランが攻撃に「スターリンク」利用”報道を否定",
       "source": "NHK",
-      "time": "Mon, 30 Nov 2026 01:39:12 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83395/20261130de83395_E0000222622_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "イスラエル 次期政権樹立へ与野党会談 “決裂した模様”",
-      "source": "NHK",
-      "time": "Mon, 30 Nov 2026 02:43:31 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83397/20261130de83397_E0000222624_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "秋篠宮さま 61歳の誕生日",
-      "source": "NHK",
-      "time": "Mon, 30 Nov 2026 00:01:29 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261129de83334/20261129de83334_E0000222496_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "スペイン総選挙投票始まる 8年ぶりに政権交代の可能性",
-      "source": "NHK",
-      "time": "Sun, 29 Nov 2026 22:28:43 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "宮城山中2人遺体 女子高校生を地理詳しい千葉県に呼び出しか",
-      "source": "NHK",
-      "time": "Sun, 29 Nov 2026 21:39:24 +0900"
+      "time": "Mon, 30 Nov 2026 07:58:18 +0900"
     }
   ]
 }
