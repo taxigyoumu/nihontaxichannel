@@ -1,67 +1,74 @@
 {
-  "updated_at": "2026-12-01 08:59",
+  "updated_at": "2026-12-02 00:44",
   "has_alert": true,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】　１日０８時５２分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-11-30T23:57:10Z"
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-01T13:57:39Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-01T13:57:39Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "JR馬喰町駅 女性死亡「騒ぎ起こせば母親に会える」趣旨の供述",
+      "text": "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 05:10:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84024/20261201de84024_E0000227056_1_l.jpg"
+      "time": "Tue, 01 Dec 2026 19:33:31 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84633/20261201de84633_E0000230331_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮城 2人の遺体 女子高校生の死亡経緯捜査 もう1人の関連も",
+      "text": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 05:15:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84039/20261201de84039_E0000227070_1_l.jpg"
+      "time": "Tue, 01 Dec 2026 22:07:14 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84303/20261201de84303_E0000230844_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北朝鮮キム総書記が中国入り アメリカめぐるやりとりが焦点",
+      "text": "経済産業省 データセンター建設適地を紹介で整備加速へ",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 07:04:09 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83997/20261130de83997_E0000227147_1_l.jpg"
+      "time": "Tue, 01 Dec 2026 23:21:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84722/20261201de84722_E0000231566_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "浜岡原発不正は最も深刻なレベルの規定違反 規制庁が評価方針",
+      "text": "千葉 集合住宅で22歳女性死亡 元交際相手を殺人容疑で逮捕",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 05:01:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261130de83995/20261130de83995_E0000227032_1_l.jpg"
+      "time": "Tue, 01 Dec 2026 21:02:54 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84688/20261201de84688_E0000231308_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "与党“定数削減 消費税減税 成立を”野党“関大臣 追及”",
+      "text": "自民 東京23区の大学定員規制の延長求める提言案",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 05:08:28 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84014/20261201de84014_E0000227050_1_l.jpg"
+      "time": "Tue, 01 Dec 2026 19:22:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84630/20261201de84630_E0000230530_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "政府 防衛費を当初案から積み増す方向で調整 安保3文書改定で",
+      "text": "ベビーシッターなど利用 最大年間10万円減税案 来年度税制改正",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 05:04:00 +0900"
+      "time": "Tue, 01 Dec 2026 20:23:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "愛子さま 25歳の誕生日",
+      "text": "イスラエル首相候補とトランプ大統領が電話会談",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 03:48:00 +0900"
+      "time": "Tue, 01 Dec 2026 22:15:39 +0900"
     }
   ]
 }
