@@ -937,6 +937,50 @@ for(var i=0;i<65;i++){
           <div class="nc-note" style="border-left:3px solid #e52020;">迎車が重なっても、あわてて出ない。「次のお客様」より「今の安全」。</div>
         </div>
 
+        <!-- ⑤ シートベルト声かけ 緊急通達（2026/12/2 新設）
+             ev-belt-intro（導入）→ ev-belt-video（movie20.mp4：林R7.12.5／大橋R8.8.27 の車内映像、顔ぼかし・音声なし、各スロー再生付き）→ ev-belt-rule（守ること3つ） -->
+        <div class="ev-slot nc-card" id="ev-belt-intro">
+          <div class="nc-head">
+            <span class="nc-tag" style="background:#e52020;animation:blink 1.4s step-start infinite;">緊急通達</span>
+            <span class="nc-lead">12月2日　シートベルトの声かけ</span>
+          </div>
+          <div class="nc-title">そのお客様、<span style="color:#d01818;">シートベルト</span>していますか？</div>
+          <div class="nc-grid">
+            <div class="nc-item" style="border-color:#d01818;"><span class="nc-num" style="background:#d01818;">!</span><div><div class="nc-it">タブレットに顔をぶつける<br>事故が続いています</div><div class="nc-is">ベルトをしていない後ろの席のお客様が、ブレーキの瞬間に助手席のタブレットへ</div></div></div>
+            <div class="nc-item"><span class="nc-num" style="background:#3a4552;">!</span><div><div class="nc-it">出会い頭・追突でも<br>車内で顔をぶつけています</div><div class="nc-is">急ブレーキや衝突のたびに、ベルトなしのお客様がケガ。救急車で運ばれた方もいます</div></div></div>
+          </div>
+          <div class="nc-note" style="border-left:3px solid #d01818;"><b style="color:var(--text-primary);">急ブレーキは避けられないことがある。でも、ケガは「声かけ」で防げる。</b><br>このあと実際の車内の映像が2本流れます。</div>
+        </div>
+
+        <div class="ev-slot" id="ev-belt-video" style="position:absolute;inset:0;opacity:0;transition:opacity .5s ease;pointer-events:none;background:#000;">
+          <video id="ev-belt-v-el" muted playsinline preload="auto"
+            style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;">
+            <source src="movie20.mp4" type="video/mp4">
+          </video>
+          <div id="ev-belt-telop" style="position:absolute;left:0;right:0;bottom:0;z-index:10;padding:10px 16px 12px;background:linear-gradient(0deg,rgba(0,0,0,.95) 0%,rgba(0,0,0,.72) 78%,transparent 100%);">
+            <div style="display:flex;align-items:center;gap:9px;margin-bottom:5px;">
+              <span id="ev-belt-tag" style="background:#e52020;color:#fff;font-size:10px;font-weight:900;padding:2px 9px;border-radius:3px;letter-spacing:.07em;">実際の車内映像</span>
+              <span id="ev-belt-date" style="font-size:11px;color:#ffb0b0;"></span>
+            </div>
+            <div id="ev-belt-main" style="font-size:16px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);"></div>
+            <div id="ev-belt-key" style="display:none;margin-top:7px;padding:7px 12px;background:rgba(229,32,32,.2);border-left:3px solid #e52020;border-radius:0 6px 6px 0;font-size:14px;font-weight:900;color:#fff;"></div>
+          </div>
+        </div>
+
+        <div class="ev-slot nc-card" id="ev-belt-rule">
+          <div class="nc-head">
+            <span class="nc-tag" style="background:#e52020;">緊急通達</span>
+            <span class="nc-lead">本日から、全乗務員が必ず守ること</span>
+          </div>
+          <div class="nc-title">発進前に、必ず<span style="color:#d01818;">声をかける</span></div>
+          <div class="nc-grid" style="grid-template-columns:1fr 1fr 1fr;">
+            <div class="nc-item" style="flex-direction:column;gap:3px;border-color:#d01818;"><div class="nc-it"><span style="color:#d01818;">1</span> 全てのお客様に・毎回</div><div class="nc-is">後ろの席も同じです。<br>「シートベルトのご着用を<br>お願いいたします」</div></div>
+            <div class="nc-item" style="flex-direction:column;gap:3px;"><div class="nc-it"><span style="color:#d01818;">2</span> 目で確認してから発進</div><div class="nc-is">声をかけて終わりにしない。ミラー・目視でベルトを確認</div></div>
+            <div class="nc-item" style="flex-direction:column;gap:3px;"><div class="nc-it"><span style="color:#d01818;">3</span> 断られたら無理強いしない</div><div class="nc-is">大切なのは声をかけたこと。その分、車間距離を多めに</div></div>
+          </div>
+          <div class="nc-note" style="border-left:3px solid #d01818;">12月2日付の緊急通達を読み、<b style="color:var(--text-primary);">営業所の確認署名簿にサイン</b>してください。　“一言の声かけ”が、お客様の顔を守る。</div>
+        </div>
+
         <!-- ⑥-1 8月度 事故多発 厳重注意（期間限定 2026/8/13〜8/18） -->
         <div class="ev-slot" id="ev-cau1" style="position:absolute;inset:0;opacity:0;transition:opacity .5s ease;pointer-events:none;overflow:hidden;padding:22px 28px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px;">
           <span style="background:#e52020;color:#fff;font-size:12px;font-weight:900;padding:4px 12px;border-radius:4px;letter-spacing:.06em;animation:blink 1.4s step-start infinite;">緊急注意喚起</span>
@@ -1204,6 +1248,45 @@ for(var i=0;i<65;i++){
     });
 </script>
 
+<!-- シートベルト動画（movie20.mp4）のテロップを再生位置で切替（2026/12/2） -->
+<script>
+(function(){
+  var v = document.getElementById('ev-belt-v-el');
+  if(!v) return;
+  var tag = document.getElementById('ev-belt-tag'), date = document.getElementById('ev-belt-date'),
+      main = document.getElementById('ev-belt-main'), key = document.getElementById('ev-belt-key');
+  // from=開始秒。movie20：事例1 0〜17秒 通常／17〜27.8秒 スロー、事例2 27.8〜48.8秒 通常／48.8秒〜 スロー
+  var T = [
+    { from:0,    tag:'実際の車内映像', date:'事例1　お客様を乗せて走行中（後ろの席にお客様）', main:'左の駐車場、見えていますか？', key:'' },
+    { from:6.5,  tag:'実際の車内映像', date:'事例1　お客様を乗せて走行中（後ろの席にお客様）', main:'駐車場から車が出てきて急ブレーキ。止まったのは正しい判断です', key:'' },
+    { from:11.5, tag:'実際の車内映像', date:'事例1　お客様を乗せて走行中（後ろの席にお客様）', main:'でも、後ろの席のお客様は前の座席に顔を打ち、ケガをしました', key:'' },
+    { from:17,   tag:'スロー再生',     date:'事例1　ブレーキの瞬間', main:'ブレーキを踏んだ瞬間、お客様の体は止まらず前へ', key:'ベルトをしていれば、体は座席に残ります' },
+    { from:27.8, tag:'実際の車内映像', date:'事例2　朝・お客様を乗せて市内を走行中', main:'後ろの席のお客様。シートベルトはしていません', key:'' },
+    { from:35.5, tag:'実際の車内映像', date:'事例2　朝・お客様を乗せて市内を走行中', main:'前の車のブレーキに気づくのが遅れ、急ブレーキ', key:'' },
+    { from:39,   tag:'実際の車内映像', date:'事例2　朝・お客様を乗せて市内を走行中', main:'お客様は助手席のタブレットに顔をぶつけ、動けなくなりました。救急車で病院へ', key:'' },
+    { from:48.8, tag:'スロー再生',     date:'事例2　ブレーキの瞬間', main:'これが「ベルトなし」の急ブレーキです', key:'発進前に「シートベルトのご着用をお願いいたします」　全員に、毎回' }
+  ];
+  var cur = -1;
+  function upd(){
+    var t = v.currentTime || 0, k = 0;
+    for(var i = 0; i < T.length; i++){ if(t >= T[i].from) k = i; }
+    if(k === cur) return;
+    cur = k;
+    var s = T[k];
+    tag.textContent = s.tag;
+    tag.style.background = (s.tag === 'スロー再生') ? '#d97706' : '#e52020';
+    date.textContent = s.date;
+    main.textContent = s.main;
+    key.textContent = s.key;
+    key.style.display = s.key ? 'block' : 'none';
+  }
+  v.addEventListener('timeupdate', upd);
+  v.addEventListener('seeked', function(){ cur = -1; upd(); });
+  v.addEventListener('play', function(){ cur = -1; upd(); });
+  upd();
+})();
+</script>
+
 <!-- 右下パネル 自動切替スクリプト（安全 ⇄ 動画 ⇄ 動画） -->
 <script>
 (function(){
@@ -1217,6 +1300,9 @@ for(var i=0;i<65;i++){
   var _isCampaign = (_now >= _campaignStart && _now <= _campaignEnd);
 
   var normalViews = [
+    { slot:'ev-belt-intro', icon:'🚨', title:'緊急通達',      sub:'シートベルトの声かけ',   dur:15000, video:null },
+    { slot:'ev-belt-video', icon:'🚨', title:'緊急通達 動画', sub:'実際の車内映像 ─ ブレーキの瞬間、お客様は', dur:70000, video:'ev-belt-v-el' },
+    { slot:'ev-belt-rule',  icon:'🚨', title:'緊急通達',      sub:'発進前に必ず声かけ',   dur:20000, video:null },
     { slot:'ev-jiko-intro', icon:'⚠️', title:'注意喚起',      sub:'11月度の事故 21件から',   dur:15000, video:null },
     { slot:'ev-accident',   icon:'🚨', title:'業務連絡 動画', sub:'事故映像 ─ 止まった場面で「この先」を考える → 図で解説', dur:80000, sequence:['ev-accident-v1-el','ev-accident-v2-el'] },
     { slot:'ev-ugokanai',   icon:'⚠️', title:'注意喚起',      sub:'21件中14件が「動かない物」',   dur:20000, video:null },
