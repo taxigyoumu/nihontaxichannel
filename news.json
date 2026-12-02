@@ -1,74 +1,60 @@
 {
-  "updated_at": "2026-12-02 00:44",
-  "has_alert": true,
+  "updated_at": "2026-12-02 22:31",
+  "has_alert": false,
   "items": [
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-01T13:57:39Z"
-    },
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-01T13:57:39Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "馬喰町駅殺人事件 “当日夕方に突き落とすこと決めた”供述",
+      "source": "NHK",
+      "time": "Wed, 02 Dec 2026 19:50:25 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85223/20261202de85223_E0000232123_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "馬喰町駅 突き落とし殺人事件 15分ホームうろつき相手探したか",
+      "text": "【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 19:33:31 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84633/20261201de84633_E0000230331_1_l.jpg"
+      "time": "Wed, 02 Dec 2026 20:19:12 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84812/20261202de84812_E0000232132_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北朝鮮キム総書記 国賓として中国を訪問 習主席と首脳会談",
+      "text": "北朝鮮キム総書記と中国習主席が再び意見交わす",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 22:07:14 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84303/20261201de84303_E0000230844_1_l.jpg"
+      "time": "Wed, 02 Dec 2026 19:30:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84745/20261202de84745_E0000231585_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "経済産業省 データセンター建設適地を紹介で整備加速へ",
+      "text": "連合 来年春闘の方針決定「6％中心に5％以上」賃上げ要求",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 23:21:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84722/20261201de84722_E0000231566_1_l.jpg"
+      "time": "Wed, 02 Dec 2026 14:01:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84948/20261202de84948_E0000232755_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "千葉 集合住宅で22歳女性死亡 元交際相手を殺人容疑で逮捕",
+      "text": "大手法律事務所の元外国弁護士ら インサイダー取引疑いで逮捕",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 21:02:54 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84688/20261201de84688_E0000231308_1_l.jpg"
+      "time": "Wed, 02 Dec 2026 21:07:01 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85314/20261202de85314_E0000235237_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "自民 東京23区の大学定員規制の延長求める提言案",
+      "text": "福井県 職員24人が議員からハラスメント受けたと回答",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 19:22:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261201de84630/20261201de84630_E0000230530_1_l.jpg"
+      "time": "Wed, 02 Dec 2026 20:02:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ベビーシッターなど利用 最大年間10万円減税案 来年度税制改正",
+      "text": "大リーグ ホワイトソックス戦力外の西田陸浮 ロッキーズ移籍へ",
       "source": "NHK",
-      "time": "Tue, 01 Dec 2026 20:23:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "イスラエル首相候補とトランプ大統領が電話会談",
-      "source": "NHK",
-      "time": "Tue, 01 Dec 2026 22:15:39 +0900"
+      "time": "Wed, 02 Dec 2026 20:00:31 +0900"
     }
   ]
 }
