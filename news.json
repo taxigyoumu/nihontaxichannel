@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-02 22:31",
+  "updated_at": "2026-12-04 01:15",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "馬喰町駅殺人事件 “当日夕方に突き落とすこと決めた”供述",
+      "text": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
       "source": "NHK",
-      "time": "Wed, 02 Dec 2026 19:50:25 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85223/20261202de85223_E0000232123_1_l.jpg"
+      "time": "Fri, 04 Dec 2026 00:27:11 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85995/20261203de85995_E0000240169_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【詳しく】ルフィ強盗事件 死刑求刑 詐欺グループトップに",
+      "text": "体操 塚原光男さん死去 78歳 五輪で5つの金メダル",
       "source": "NHK",
-      "time": "Wed, 02 Dec 2026 20:19:12 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84812/20261202de84812_E0000232132_1_l.jpg"
+      "time": "Thu, 03 Dec 2026 19:44:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85840/20261203de85840_E0000237552_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北朝鮮キム総書記と中国習主席が再び意見交わす",
+      "text": "北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意",
       "source": "NHK",
-      "time": "Wed, 02 Dec 2026 19:30:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84745/20261202de84745_E0000231585_1_l.jpg"
+      "time": "Thu, 03 Dec 2026 20:54:25 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85399/20261203de85399_E0000237545_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "連合 来年春闘の方針決定「6％中心に5％以上」賃上げ要求",
+      "text": "免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも",
       "source": "NHK",
-      "time": "Wed, 02 Dec 2026 14:01:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de84948/20261202de84948_E0000232755_1_l.jpg"
+      "time": "Thu, 03 Dec 2026 18:37:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85432/20261203de85432_E0000236302_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "大手法律事務所の元外国弁護士ら インサイダー取引疑いで逮捕",
+      "text": "“トランプ大統領 ヘグセス国防長官の後任を検討”米メディア",
       "source": "NHK",
-      "time": "Wed, 02 Dec 2026 21:07:01 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261202de85314/20261202de85314_E0000235237_1_l.jpg"
+      "time": "Thu, 03 Dec 2026 21:34:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85976/20261203de85976_E0000240085_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福井県 職員24人が議員からハラスメント受けたと回答",
+      "text": "チケット転売目的で不正購入容疑の親子 スマホ800台近く押収",
       "source": "NHK",
-      "time": "Wed, 02 Dec 2026 20:02:00 +0900"
+      "time": "Thu, 03 Dec 2026 17:44:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "大リーグ ホワイトソックス戦力外の西田陸浮 ロッキーズ移籍へ",
+      "text": "クールジャパン機構「期限待たず廃止すべき」有識者会議が結論",
       "source": "NHK",
-      "time": "Wed, 02 Dec 2026 20:00:31 +0900"
+      "time": "Thu, 03 Dec 2026 20:24:53 +0900"
     }
   ]
 }
