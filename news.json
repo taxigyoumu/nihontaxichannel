@@ -1,60 +1,95 @@
 {
-  "updated_at": "2026-12-04 17:58",
-  "has_alert": false,
+  "updated_at": "2026-12-05 02:48",
+  "has_alert": true,
   "items": [
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-04T15:23:32Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-04T15:23:32Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-04T15:22:17Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-04T15:22:17Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県濃霧・霜注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-04T15:22:05Z"
+    },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【上空映像】大阪 藤井寺で長屋が燃える火事 けが人など確認中",
+      "text": "ロシア核関連施設で火災 5人死亡 “住民などへの影響なし”",
       "source": "NHK",
-      "time": "Fri, 04 Dec 2026 17:49:32 +0900",
+      "time": "Sat, 05 Dec 2026 02:14:24 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86536/20261204de86536_E0000244343_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "LINEヤフー 利用者に無断で個人情報を外部企業へ送信",
+      "source": "NHK",
+      "time": "Sat, 05 Dec 2026 01:26:03 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86662/20261205de86662_E0000244485_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
+      "source": "NHK",
+      "time": "Sat, 05 Dec 2026 00:41:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86660/20261205de86660_E0000244482_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "大阪 藤井寺で長屋が焼ける火事 警察“けが人なし”",
+      "source": "NHK",
+      "time": "Fri, 04 Dec 2026 21:05:20 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86419/20261204de86419_E0000241715_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡空港の新しい管制塔などの建設現場にJIS不適合生コン使用",
+      "text": "「109シネマズ」 不正アクセス調査のため今月7日休館へ",
       "source": "NHK",
-      "time": "Fri, 04 Dec 2026 17:45:40 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86386/20261204de86386_E0000241726_1_l.jpg"
+      "time": "Fri, 04 Dec 2026 23:29:39 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86636/20261204de86636_E0000244443_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ダイソー 不正アクセスで26万件あまり漏えい",
+      "text": "ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認",
       "source": "NHK",
-      "time": "Fri, 04 Dec 2026 16:53:57 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86374/20261204de86374_E0000241699_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 00:05:03 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "免許証情報 警察が不適正扱い 組織犯罪対策部門でなぜ",
+      "text": "菊池寛賞 北大路欣也さんや山岸凉子さんなど5人に贈られる",
       "source": "NHK",
-      "time": "Fri, 04 Dec 2026 17:21:22 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86079/20261204de86079_E0000241712_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "韓国当局 日本で入手のマンジャロなど転売投稿 92件摘発",
-      "source": "NHK",
-      "time": "Fri, 04 Dec 2026 17:37:04 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86377/20261204de86377_E0000241735_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "“本格導入時 1人最大年10万円程度\"で調整 所得に応じた支援金",
-      "source": "NHK",
-      "time": "Fri, 04 Dec 2026 16:18:04 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "木原長官 首相メイクアップ費“資金管理団体からは問題ない”",
-      "source": "NHK",
-      "time": "Fri, 04 Dec 2026 14:33:10 +0900"
+      "time": "Fri, 04 Dec 2026 23:36:29 +0900"
     }
   ]
 }
