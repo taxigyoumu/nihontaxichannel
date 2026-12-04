@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-04 01:15",
+  "updated_at": "2026-12-04 17:58",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "片山財務相がベッセント長官と会談 為替など高い警戒感で一致",
+      "text": "【上空映像】大阪 藤井寺で長屋が燃える火事 けが人など確認中",
       "source": "NHK",
-      "time": "Fri, 04 Dec 2026 00:27:11 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85995/20261203de85995_E0000240169_1_l.jpg"
+      "time": "Fri, 04 Dec 2026 17:49:32 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86419/20261204de86419_E0000241715_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "体操 塚原光男さん死去 78歳 五輪で5つの金メダル",
+      "text": "福岡空港の新しい管制塔などの建設現場にJIS不適合生コン使用",
       "source": "NHK",
-      "time": "Thu, 03 Dec 2026 19:44:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85840/20261203de85840_E0000237552_1_l.jpg"
+      "time": "Fri, 04 Dec 2026 17:45:40 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86386/20261204de86386_E0000241726_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北～西日本 急な雷雨 突風に注意 北海道 雪による交通影響注意",
+      "text": "ダイソー 不正アクセスで26万件あまり漏えい",
       "source": "NHK",
-      "time": "Thu, 03 Dec 2026 20:54:25 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85399/20261203de85399_E0000237545_1_l.jpg"
+      "time": "Fri, 04 Dec 2026 16:53:57 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86374/20261204de86374_E0000241699_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "免許証流用 新たに10府県警で 神奈川では組織犯罪対策部門でも",
+      "text": "免許証情報 警察が不適正扱い 組織犯罪対策部門でなぜ",
       "source": "NHK",
-      "time": "Thu, 03 Dec 2026 18:37:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85432/20261203de85432_E0000236302_1_l.jpg"
+      "time": "Fri, 04 Dec 2026 17:21:22 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86079/20261204de86079_E0000241712_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "“トランプ大統領 ヘグセス国防長官の後任を検討”米メディア",
+      "text": "韓国当局 日本で入手のマンジャロなど転売投稿 92件摘発",
       "source": "NHK",
-      "time": "Thu, 03 Dec 2026 21:34:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85976/20261203de85976_E0000240085_1_l.jpg"
+      "time": "Fri, 04 Dec 2026 17:37:04 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86377/20261204de86377_E0000241735_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "チケット転売目的で不正購入容疑の親子 スマホ800台近く押収",
+      "text": "“本格導入時 1人最大年10万円程度\"で調整 所得に応じた支援金",
       "source": "NHK",
-      "time": "Thu, 03 Dec 2026 17:44:00 +0900"
+      "time": "Fri, 04 Dec 2026 16:18:04 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "クールジャパン機構「期限待たず廃止すべき」有識者会議が結論",
+      "text": "木原長官 首相メイクアップ費“資金管理団体からは問題ない”",
       "source": "NHK",
-      "time": "Thu, 03 Dec 2026 20:24:53 +0900"
+      "time": "Fri, 04 Dec 2026 14:33:10 +0900"
     }
   ]
 }
