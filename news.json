@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-06 02:43",
-  "has_alert": false,
+  "updated_at": "2026-12-06 08:48",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "季節外れの大雨に十分注意を 都心の年間降水量は記録更新か",
-      "source": "NHK",
-      "time": "Sat, 05 Dec 2026 19:55:54 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86794/20261205de86794_E0000245264_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】　６日０８時０８分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-05T23:11:28Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "中国 高速道路トンネルで車両火災 煙充満 後続バスの26人死亡",
+      "text": "前橋のクマ 木の板を突き破り地下水路の外に けが人の情報も",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 22:26:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86888/20261205de86888_E0000245836_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 07:50:55 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86942/20261206de86942_E0000004045_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "109シネマズ 新たに約170万件漏えいか 8日と9日は全館休館",
+      "text": "福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 21:12:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86881/20261205de86881_E0000245776_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 08:15:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86934/20261206de86934_E0000003982_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
+      "text": "福岡 大分 佐賀に「線状降水帯直前予測」土砂災害など厳重警戒",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 21:51:58 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86890/20261205de86890_E0000245795_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 08:41:12 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86923/20261206de86923_E0000245924_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "エヌビディア半導体 “遠隔アクセス規制”が焦点に",
+      "text": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 20:00:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86785/20261205de86785_E0000245528_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 05:03:24 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86910/20261206de86910_E0000245837_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "三重 遺体遺棄事件 妻は行方不明の日の午前1時すぎまで生存か",
+      "text": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 19:49:22 +0900"
+      "time": "Sun, 06 Dec 2026 06:29:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86900/20261205de86900_E0000245853_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "スノーボード平野歩夢 練習中に骨折 今季全大会への出場見送り",
+      "text": "【気象解説動画】雷を伴った非常に激しい雨に注意",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 20:42:25 +0900"
+      "time": "Sun, 06 Dec 2026 07:56:00 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "イスラエル最大野党党首 6日にも「政権樹立可能」と報告か",
+      "source": "NHK",
+      "time": "Sun, 06 Dec 2026 08:29:39 +0900"
     }
   ]
 }
