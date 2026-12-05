@@ -1,95 +1,81 @@
 {
-  "updated_at": "2026-12-05 02:48",
+  "updated_at": "2026-12-05 09:36",
   "has_alert": true,
   "items": [
     {
       "category": "weather",
       "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
+      "text": "【岐阜県気象警報・注意報】注意報を解除します。",
       "source": "岐阜地方気象台",
-      "time": "2026-12-04T15:23:32Z"
+      "time": "2026-12-05T00:15:33Z"
     },
     {
       "category": "weather",
       "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
+      "text": "【岐阜県気象警報・注意報】注意報を解除します。",
       "source": "岐阜地方気象台",
-      "time": "2026-12-04T15:23:32Z"
+      "time": "2026-12-05T00:15:33Z"
     },
     {
       "category": "weather",
       "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
+      "text": "【岐阜県濃霧注意報】注意報を解除します。",
       "source": "岐阜地方気象台",
-      "time": "2026-12-04T15:22:17Z"
-    },
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-04T15:22:17Z"
-    },
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県濃霧・霜注意報】飛騨地方では、濃霧による視程障害に注意してください。美濃地方では、霜に対する農作物の管理に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-04T15:22:05Z"
+      "time": "2026-12-05T00:15:26Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ロシア核関連施設で火災 5人死亡 “住民などへの影響なし”",
+      "text": "福岡県議会 海外活動経費の水増し 少なくとも4年前から",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 02:14:24 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86536/20261204de86536_E0000244343_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 05:02:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86639/20261204de86639_E0000244454_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "LINEヤフー 利用者に無断で個人情報を外部企業へ送信",
+      "text": "ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 01:26:03 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86662/20261205de86662_E0000244485_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 06:42:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86664/20261205de86664_E0000244584_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "米雇用統計 就業者数減少に転じる 市場予想下回り円高ドル安に",
+      "text": "【気象解説動画】季節外れの大雨に注意",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 00:41:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86660/20261205de86660_E0000244482_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 08:12:14 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86680/20261205de86680_E0000244655_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "大阪 藤井寺で長屋が焼ける火事 警察“けが人なし”",
+      "text": "消費税減税法案 与党“審議重ね成立を”野党“任命責任追及”",
       "source": "NHK",
-      "time": "Fri, 04 Dec 2026 21:05:20 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86419/20261204de86419_E0000241715_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 05:01:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86640/20261204de86640_E0000244461_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「109シネマズ」 不正アクセス調査のため今月7日休館へ",
+      "text": "トランプ大統領 “フアンCEO 会社を去る理由は見当たらず”",
       "source": "NHK",
-      "time": "Fri, 04 Dec 2026 23:29:39 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86636/20261204de86636_E0000244443_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 05:11:06 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86663/20261205de86663_E0000244504_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認",
+      "text": "キューバで小型機が反政府ビラを散布 政府「明らかな挑発」",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 00:05:03 +0900"
+      "time": "Sat, 05 Dec 2026 06:45:30 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "菊池寛賞 北大路欣也さんや山岸凉子さんなど5人に贈られる",
+      "text": "核兵器禁止条約再検討会議 「実効性を強化」の政治宣言で閉幕",
       "source": "NHK",
-      "time": "Fri, 04 Dec 2026 23:36:29 +0900"
+      "time": "Sat, 05 Dec 2026 07:13:00 +0900"
     }
   ]
 }
