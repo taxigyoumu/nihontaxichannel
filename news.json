@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-05 17:45",
+  "updated_at": "2026-12-06 02:43",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "高市首相“メイク費は総裁選時の支出 公務は自費”SNS投稿",
+      "text": "季節外れの大雨に十分注意を 都心の年間降水量は記録更新か",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 17:10:46 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86800/20261205de86800_E0000244965_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 19:55:54 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86794/20261205de86794_E0000245264_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "広島 住宅街にイノシシ 4人けが 猟友会が駆除",
+      "text": "中国 高速道路トンネルで車両火災 煙充満 後続バスの26人死亡",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 14:34:32 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86751/20261205de86751_E0000244938_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 22:26:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86888/20261205de86888_E0000245836_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "政府「エッセンシャルサービス」AI導入加速へ 中小企業支援も",
+      "text": "109シネマズ 新たに約170万件漏えいか 8日と9日は全館休館",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 16:55:39 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86700/20261205de86700_E0000244960_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 21:12:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86881/20261205de86881_E0000245776_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ホンダ 次期社長に49歳の四竈真人取締役で調整",
+      "text": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 15:16:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86774/20261205de86774_E0000244948_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 21:51:58 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86890/20261205de86890_E0000245795_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "なでしこジャパン 点の取り合い制してブラジルに勝利",
+      "text": "エヌビディア半導体 “遠隔アクセス規制”が焦点に",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 17:17:11 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86816/20261205de86816_E0000004053_1_l.jpg"
+      "time": "Sat, 05 Dec 2026 20:00:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86785/20261205de86785_E0000245528_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "アララが調査結果公表 情報流出は約8200万件で確定",
+      "text": "三重 遺体遺棄事件 妻は行方不明の日の午前1時すぎまで生存か",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 16:43:41 +0900"
+      "time": "Sat, 05 Dec 2026 19:49:22 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【気象解説動画】季節外れの大雨に注意",
+      "text": "スノーボード平野歩夢 練習中に骨折 今季全大会への出場見送り",
       "source": "NHK",
-      "time": "Sat, 05 Dec 2026 12:24:24 +0900"
+      "time": "Sat, 05 Dec 2026 20:42:25 +0900"
     }
   ]
 }
