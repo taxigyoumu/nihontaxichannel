@@ -1,45 +1,38 @@
 {
-  "updated_at": "2026-12-06 08:48",
-  "has_alert": true,
+  "updated_at": "2026-12-06 14:42",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】　６日０８時０８分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-05T23:11:28Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "【動画】前橋のクマ板突き破り逃げ出す 周辺で2人襲われてけが",
+      "source": "NHK",
+      "time": "Sun, 06 Dec 2026 13:17:05 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86942/20261206de86942_E0000246148_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "前橋のクマ 木の板を突き破り地下水路の外に けが人の情報も",
+      "text": "前線影響で九州北部は大雨 西日本は総雨量多くなるおそれ",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 07:50:55 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86942/20261206de86942_E0000004045_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 13:04:51 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86923/20261206de86923_E0000246159_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡 大分 佐賀に「線状降水帯直前予測」発表 気象庁",
+      "text": "【配信中】広い範囲で大気不安定 各地の様子は",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 08:15:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86934/20261206de86934_E0000003982_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 13:10:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86994/20261206de86994_E0000246105_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡 大分 佐賀に「線状降水帯直前予測」土砂災害など厳重警戒",
+      "text": "YouTube 完全にAIでつくられた楽曲を収益分配の対象外に",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 08:41:12 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86923/20261206de86923_E0000245924_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
-      "source": "NHK",
-      "time": "Sun, 06 Dec 2026 05:03:24 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86910/20261206de86910_E0000245837_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 13:20:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87062/20261206de87062_E0000246334_1_l.jpg"
     },
     {
       "category": "news",
@@ -52,16 +45,16 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【気象解説動画】雷を伴った非常に激しい雨に注意",
+      "text": "米ヘグセス国防長官“日本は当事国として防衛費増額を”",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 07:56:00 +0900"
+      "time": "Sun, 06 Dec 2026 13:18:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "イスラエル最大野党党首 6日にも「政権樹立可能」と報告か",
+      "text": "福岡国際マラソン 大雨の影響で中止",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 08:29:39 +0900"
+      "time": "Sun, 06 Dec 2026 12:49:01 +0900"
     }
   ]
 }
