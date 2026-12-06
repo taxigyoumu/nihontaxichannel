@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-06 14:42",
-  "has_alert": false,
+  "updated_at": "2026-12-07 00:11",
+  "has_alert": true,
   "items": [
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】　６日２３時０３分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-06T14:06:10Z"
+    },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【動画】前橋のクマ板突き破り逃げ出す 周辺で2人襲われてけが",
+      "text": "前橋 地下水路逃げ出したクマ 緊急銃猟で駆除 水路での映像も",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 13:17:05 +0900",
+      "time": "Sun, 06 Dec 2026 19:13:00 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86942/20261206de86942_E0000246148_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "前線影響で九州北部は大雨 西日本は総雨量多くなるおそれ",
+      "text": "前線の影響で九州北部は大雨 土砂災害に厳重警戒を",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 13:04:51 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86923/20261206de86923_E0000246159_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 22:54:33 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86923/20261206de86923_E0000247021_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【配信中】広い範囲で大気不安定 各地の様子は",
+      "text": "千葉 路線バスと乗用車が正面衝突 5人搬送 いずれも軽いけが",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 13:10:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86994/20261206de86994_E0000246105_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 17:48:08 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87190/20261206de87190_E0000246506_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "YouTube 完全にAIでつくられた楽曲を収益分配の対象外に",
+      "text": "滝川クリステルさん運転の車が駐車場で事故 警備員と息子けが",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 13:20:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87062/20261206de87062_E0000246334_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 21:09:50 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87188/20261206de87188_E0000246502_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "SNS「日本旅行やめた」投稿相次ぐ 感情刺激して収益得る目的か",
+      "text": "ノーベル化学賞 そ※合憲三さんが現地の日本人の学校を訪問",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 06:29:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261205de86900/20261205de86900_E0000245853_1_l.jpg"
+      "time": "Sun, 06 Dec 2026 19:16:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86915/20261206de86915_E0000246489_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "米ヘグセス国防長官“日本は当事国として防衛費増額を”",
+      "text": "同じ思いの人減らしたい 認知症行方不明者 家族らが新組織発足",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 13:18:00 +0900"
+      "time": "Sun, 06 Dec 2026 21:00:41 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡国際マラソン 大雨の影響で中止",
+      "text": "ラグビー関東大学対抗戦 明治大が伝統の「早明戦」制し2連覇",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 12:49:01 +0900"
+      "time": "Sun, 06 Dec 2026 20:04:58 +0900"
     }
   ]
 }
