@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-12-07 00:11",
-  "has_alert": true,
+  "updated_at": "2026-12-07 07:26",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】　６日２３時０３分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-06T14:06:10Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "前線は8日にかけて停滞 午後から再び雨が強まるおそれ",
+      "source": "NHK",
+      "time": "Mon, 07 Dec 2026 06:24:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87443/20261207de87443_E0000247575_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "前橋 地下水路逃げ出したクマ 緊急銃猟で駆除 水路での映像も",
+      "text": "イスラエル最大野党党首 連立政権できると大統領に報告",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 19:13:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86942/20261206de86942_E0000246148_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 06:06:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87431/20261207de87431_E0000247465_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "前線の影響で九州北部は大雨 土砂災害に厳重警戒を",
+      "text": "福岡 駐輪場刺殺事件 強盗殺人の疑いで再逮捕へ",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 22:54:33 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86923/20261206de86923_E0000247021_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 05:38:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87406/20261207de87406_E0000247494_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "千葉 路線バスと乗用車が正面衝突 5人搬送 いずれも軽いけが",
+      "text": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 17:48:08 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87190/20261206de87190_E0000246506_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 05:02:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87403/20261207de87403_E0000247492_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "滝川クリステルさん運転の車が駐車場で事故 警備員と息子けが",
+      "text": "安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 21:09:50 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87188/20261206de87188_E0000246502_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 05:05:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87372/20261206de87372_E0000003844_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ノーベル化学賞 そ※合憲三さんが現地の日本人の学校を訪問",
+      "text": "ノーベル化学賞 そ※合さん ノーベル博物館でいすにサイン",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 19:16:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de86915/20261206de86915_E0000246489_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 05:18:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "同じ思いの人減らしたい 認知症行方不明者 家族らが新組織発足",
+      "text": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
       "source": "NHK",
-      "time": "Sun, 06 Dec 2026 21:00:41 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "ラグビー関東大学対抗戦 明治大が伝統の「早明戦」制し2連覇",
-      "source": "NHK",
-      "time": "Sun, 06 Dec 2026 20:04:58 +0900"
+      "time": "Mon, 07 Dec 2026 05:43:46 +0900"
     }
   ]
 }
