@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-07 07:26",
+  "updated_at": "2026-12-07 12:42",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "前線は8日にかけて停滞 午後から再び雨が強まるおそれ",
+      "text": "前線は8日にかけ停滞 午後から激しい雨のところも 厳重警戒を",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 06:24:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87443/20261207de87443_E0000247575_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 12:11:20 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87443/20261207de87443_E0000247964_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "イスラエル最大野党党首 連立政権できると大統領に報告",
+      "text": "片山財務相 消費税減税法案“支援金本格導入時 最大28万検討”",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 06:06:00 +0900",
+      "time": "Mon, 07 Dec 2026 12:06:52 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87509/20261207de87509_E0000248019_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "福岡 駐輪場刺殺事件 強盗殺人の疑いで49歳容疑者を再逮捕",
+      "source": "NHK",
+      "time": "Mon, 07 Dec 2026 11:59:49 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87557/20261207de87557_E0000248041_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "イスラエル野党党首が政権樹立で信任投票へ 首相側 阻止の構え",
+      "source": "NHK",
+      "time": "Mon, 07 Dec 2026 12:12:18 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87431/20261207de87431_E0000247465_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡 駐輪場刺殺事件 強盗殺人の疑いで再逮捕へ",
+      "text": "鹿児島市 4つの地区に避難指示",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 05:38:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87406/20261207de87406_E0000247494_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 11:38:35 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87582/20261207de87582_E0000004037_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
+      "text": "109シネマズ 不正アクセスで休館 街の人からは不安の声",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 05:02:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87403/20261207de87403_E0000247492_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 12:05:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し",
+      "text": "「F16墜落の原因 別の米軍機が誤って攻撃目標とし捕捉か」米軍",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 05:05:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261206de87372/20261206de87372_E0000003844_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "ノーベル化学賞 そ※合さん ノーベル博物館でいすにサイン",
-      "source": "NHK",
-      "time": "Mon, 07 Dec 2026 05:18:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
-      "source": "NHK",
-      "time": "Mon, 07 Dec 2026 05:43:46 +0900"
+      "time": "Mon, 07 Dec 2026 10:12:00 +0900"
     }
   ]
 }
