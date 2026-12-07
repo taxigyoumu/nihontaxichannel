@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-07 12:42",
-  "has_alert": false,
+  "updated_at": "2026-12-07 23:39",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "前線は8日にかけ停滞 午後から激しい雨のところも 厳重警戒を",
-      "source": "NHK",
-      "time": "Mon, 07 Dec 2026 12:11:20 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87443/20261207de87443_E0000247964_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】　７日２３時０９分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-07T14:12:11Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "片山財務相 消費税減税法案“支援金本格導入時 最大28万検討”",
+      "text": "8日にかけ前線停滞 九州・中国地方など激しい雨見込み 警戒を",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 12:06:52 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87509/20261207de87509_E0000248019_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 19:53:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87443/20261207de87443_E0000250894_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡 駐輪場刺殺事件 強盗殺人の疑いで49歳容疑者を再逮捕",
+      "text": "福岡県議会 藏内前議長ら議員3人 海外活動のハワイでゴルフ",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 11:59:49 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87557/20261207de87557_E0000248041_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 19:55:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87794/20261207de87794_E0000249008_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "イスラエル野党党首が政権樹立で信任投票へ 首相側 阻止の構え",
+      "text": "高市首相 支援金“年収上限480万程度 対象者3400万人に”",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 12:12:18 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87431/20261207de87431_E0000247465_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 19:54:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87680/20261207de87680_E0000248840_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "鹿児島市 4つの地区に避難指示",
+      "text": "福岡 駐輪場刺殺事件 母親に無心も断られ母の勤務先訪れ事件か",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 11:38:35 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87582/20261207de87582_E0000004037_1_l.jpg"
+      "time": "Mon, 07 Dec 2026 19:50:47 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87972/20261207de87972_E0000250878_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "109シネマズ 不正アクセスで休館 街の人からは不安の声",
+      "text": "麻生コンクリートのJIS不適合コンクリ 学校校舎など13件で使用",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 12:05:00 +0900"
+      "time": "Mon, 07 Dec 2026 20:02:58 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87965/20261207de87965_E0000250904_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「F16墜落の原因 別の米軍機が誤って攻撃目標とし捕捉か」米軍",
+      "text": "中国 上海市トップを張国清副首相が兼任 最高指導部入りか注目",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 10:12:00 +0900"
+      "time": "Mon, 07 Dec 2026 22:58:00 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "なでしこジャパンは世界5位 W杯の抽せんは「ポット1」に",
+      "source": "NHK",
+      "time": "Mon, 07 Dec 2026 21:51:29 +0900"
     }
   ]
 }
