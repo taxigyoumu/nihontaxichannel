@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-12-08 12:58",
-  "has_alert": true,
+  "updated_at": "2026-12-09 00:17",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】　８日１２時４４分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-08T03:47:04Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "小学校の授業で児童に「踏み絵」 岡山市教委が処分など検討",
+      "source": "NHK",
+      "time": "Tue, 08 Dec 2026 19:10:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88599/20261208de88599_E0000253799_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員「私的な訓練」参加後に死亡 体に多数の傷 警察が捜査",
+      "text": "皇后さま 63歳の誕生日",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 11:50:42 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88075/20261208de88075_E0000251762_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 00:02:20 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88635/20261208de88635_E0000255219_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "米誌フォーブス「世界で最も影響力ある女性」1位に高市総理",
+      "text": "東北沖 過去の大地震震源域周辺でスロースリップ増加か",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 11:04:42 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88107/20261208de88107_E0000251898_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 17:24:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88373/20261208de88373_E0000253149_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「急に具合が悪くなる」 「ゴジラ-0.0」 米GG賞 候補作に",
+      "text": "共同通信20代記者が盗用・ねつ造で諭旨解雇",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 07:27:24 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88072/20261208de88072_E0000251756_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 22:42:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88678/20261208de88678_E0000255998_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮城 山中で2人の遺体 女子高生の遺体遺棄疑いで容疑者再逮捕",
+      "text": "自衛隊 20代3等陸尉「私的な訓練」参加後に死亡 体に多数の傷",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 12:51:03 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88140/20261208de88140_E0000252191_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 17:37:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88075/20261208de88075_E0000253170_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "小泉防衛相 妻の人身事故で被害者と家族に謝罪 救助に謝意",
+      "text": "JR東社長 馬喰町駅事件に「強い憤り」 ホームドア整備前倒しへ",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 12:20:38 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88232/20261208de88232_E0000252268_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 17:10:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」",
+      "text": "福岡 松尾県議 ハワイ訪問中ゴルフ「配慮足りず」返還の考え",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 06:55:53 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "井林国交相「空港運用ただちに影響与えず」麻生コンクリ問題で",
-      "source": "NHK",
-      "time": "Tue, 08 Dec 2026 12:03:28 +0900"
+      "time": "Tue, 08 Dec 2026 18:16:20 +0900"
     }
   ]
 }
