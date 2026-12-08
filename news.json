@@ -1,67 +1,67 @@
 {
-  "updated_at": "2026-12-07 23:39",
+  "updated_at": "2026-12-08 12:58",
   "has_alert": true,
   "items": [
     {
       "category": "quake",
       "label": "地震",
-      "text": "【震源・震度情報】　７日２３時０９分ころ、地震がありました。",
+      "text": "【震源・震度情報】　８日１２時４４分ころ、地震がありました。",
       "source": "気象庁",
-      "time": "2026-12-07T14:12:11Z"
+      "time": "2026-12-08T03:47:04Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "8日にかけ前線停滞 九州・中国地方など激しい雨見込み 警戒を",
+      "text": "陸自隊員「私的な訓練」参加後に死亡 体に多数の傷 警察が捜査",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 19:53:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87443/20261207de87443_E0000250894_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 11:50:42 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88075/20261208de88075_E0000251762_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡県議会 藏内前議長ら議員3人 海外活動のハワイでゴルフ",
+      "text": "米誌フォーブス「世界で最も影響力ある女性」1位に高市総理",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 19:55:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87794/20261207de87794_E0000249008_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 11:04:42 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88107/20261208de88107_E0000251898_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "高市首相 支援金“年収上限480万程度 対象者3400万人に”",
+      "text": "「急に具合が悪くなる」 「ゴジラ-0.0」 米GG賞 候補作に",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 19:54:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87680/20261207de87680_E0000248840_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 07:27:24 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88072/20261208de88072_E0000251756_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡 駐輪場刺殺事件 母親に無心も断られ母の勤務先訪れ事件か",
+      "text": "宮城 山中で2人の遺体 女子高生の遺体遺棄疑いで容疑者再逮捕",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 19:50:47 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87972/20261207de87972_E0000250878_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 12:51:03 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88140/20261208de88140_E0000252191_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "麻生コンクリートのJIS不適合コンクリ 学校校舎など13件で使用",
+      "text": "小泉防衛相 妻の人身事故で被害者と家族に謝罪 救助に謝意",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 20:02:58 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261207de87965/20261207de87965_E0000250904_1_l.jpg"
+      "time": "Tue, 08 Dec 2026 12:20:38 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88232/20261208de88232_E0000252268_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "中国 上海市トップを張国清副首相が兼任 最高指導部入りか注目",
+      "text": "ゼレンスキー大統領「ロシアはここ数年で最も弱い」",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 22:58:00 +0900"
+      "time": "Tue, 08 Dec 2026 06:55:53 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "なでしこジャパンは世界5位 W杯の抽せんは「ポット1」に",
+      "text": "井林国交相「空港運用ただちに影響与えず」麻生コンクリ問題で",
       "source": "NHK",
-      "time": "Mon, 07 Dec 2026 21:51:29 +0900"
+      "time": "Tue, 08 Dec 2026 12:03:28 +0900"
     }
   ]
 }
