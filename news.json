@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-09 00:17",
+  "updated_at": "2026-12-09 10:23",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "小学校の授業で児童に「踏み絵」 岡山市教委が処分など検討",
+      "text": "北海道新聞記者の拘束不服申し立て モスクワの裁判所が却下",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 19:10:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88599/20261208de88599_E0000253799_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 04:49:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88725/20261209de88725_E0000256053_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "皇后さま 63歳の誕生日",
+      "text": "陸自隊員死亡 「私的な訓練」後に自分で立つのが難しい状態に",
       "source": "NHK",
-      "time": "Wed, 09 Dec 2026 00:02:20 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88635/20261208de88635_E0000255219_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 05:50:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88722/20261209de88722_E0000256047_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "東北沖 過去の大地震震源域周辺でスロースリップ増加か",
+      "text": "日刊スポーツに不正アクセスか 各紙でテレビ欄などに影響",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 17:24:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88373/20261208de88373_E0000253149_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 09:26:42 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88750/20261209de88750_E0000256380_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "共同通信20代記者が盗用・ねつ造で諭旨解雇",
+      "text": "エヌビディア半導体不正輸出で中国人起訴 輸出を手配か",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 22:42:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88678/20261208de88678_E0000255998_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 09:56:50 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88749/20261209de88749_E0000256399_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "自衛隊 20代3等陸尉「私的な訓練」参加後に死亡 体に多数の傷",
+      "text": "数学の難問「ABC予想」をAIで証明と主張 AI企業の研究者ら",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 17:37:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88075/20261208de88075_E0000253170_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 10:07:25 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88753/20261209de88753_E0000256396_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "JR東社長 馬喰町駅事件に「強い憤り」 ホームドア整備前倒しへ",
+      "text": "宮城 山中に女性2人の遺体 容疑者は遺棄した当日も勤務か",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 17:10:00 +0900"
+      "time": "Wed, 09 Dec 2026 06:20:32 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡 松尾県議 ハワイ訪問中ゴルフ「配慮足りず」返還の考え",
+      "text": "ノーベル賞 そ※合さんが記念講演「生命の起源の謎の解明を」",
       "source": "NHK",
-      "time": "Tue, 08 Dec 2026 18:16:20 +0900"
+      "time": "Wed, 09 Dec 2026 06:24:07 +0900"
     }
   ]
 }
