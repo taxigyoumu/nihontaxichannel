@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-09 10:23",
-  "has_alert": false,
+  "updated_at": "2026-12-09 22:13",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "北海道新聞記者の拘束不服申し立て モスクワの裁判所が却下",
-      "source": "NHK",
-      "time": "Wed, 09 Dec 2026 04:49:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88725/20261209de88725_E0000256053_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】　９日２０時３４分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-09T11:37:51Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡 「私的な訓練」後に自分で立つのが難しい状態に",
+      "text": "“私的訓練”自衛官死亡 遺族が会見「息子 つらかっただろう」",
       "source": "NHK",
-      "time": "Wed, 09 Dec 2026 05:50:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88722/20261209de88722_E0000256047_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 22:05:32 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de89260/20261209de89260_E0000259444_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "日刊スポーツに不正アクセスか 各紙でテレビ欄などに影響",
+      "text": "俳優の北村総一朗さん死去 91歳 「踊る大捜査線」など出演",
       "source": "NHK",
-      "time": "Wed, 09 Dec 2026 09:26:42 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88750/20261209de88750_E0000256380_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 21:02:10 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de89249/20261209de89249_E0000259458_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "エヌビディア半導体不正輸出で中国人起訴 輸出を手配か",
+      "text": "陸自隊員「私的訓練」後に死亡 “精神力を鍛えるため”説明",
       "source": "NHK",
-      "time": "Wed, 09 Dec 2026 09:56:50 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88749/20261209de88749_E0000256399_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 19:09:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de89220/20261209de89220_E0000258614_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "数学の難問「ABC予想」をAIで証明と主張 AI企業の研究者ら",
+      "text": "広島 歯科医院で2人死亡 患者が院長を拳銃で殺害後に自殺か",
       "source": "NHK",
-      "time": "Wed, 09 Dec 2026 10:07:25 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88753/20261209de88753_E0000256396_1_l.jpg"
+      "time": "Wed, 09 Dec 2026 19:11:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88760/20261209de88760_E0000256460_2_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮城 山中に女性2人の遺体 容疑者は遺棄した当日も勤務か",
+      "text": "気象庁 全国5か所で「風向」を誤って観測 機器の設置に問題か",
       "source": "NHK",
-      "time": "Wed, 09 Dec 2026 06:20:32 +0900"
+      "time": "Wed, 09 Dec 2026 21:21:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de89279/20261209de89279_E0000260083_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ノーベル賞 そ※合さんが記念講演「生命の起源の謎の解明を」",
+      "text": "かまいたち山内さんの弟「飲酒運転阻止の匠」に認定",
       "source": "NHK",
-      "time": "Wed, 09 Dec 2026 06:24:07 +0900"
+      "time": "Wed, 09 Dec 2026 20:39:36 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "「現役ドラフト」中日ドラフト1位の仲地礼亜など12人が移籍",
+      "source": "NHK",
+      "time": "Wed, 09 Dec 2026 21:09:32 +0900"
     }
   ]
 }
