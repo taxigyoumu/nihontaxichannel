@@ -1,60 +1,81 @@
 {
-  "updated_at": "2026-12-10 13:24",
-  "has_alert": false,
+  "updated_at": "2026-12-11 04:59",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "広島 歯科医院で院長と患者死亡 銃創はそれぞれ1か所",
-      "source": "NHK",
-      "time": "Thu, 10 Dec 2026 12:09:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89457/20261210de89457_E0000260646_1_l.jpg"
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-10T19:57:58Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-10T19:57:58Z"
+    },
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】１１日０２時３１分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-10T17:34:34Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡“病院に行きたくないと言われた”と参加者が説明",
+      "text": "そ※合憲三さんにノーベル賞のメダル授与",
       "source": "NHK",
-      "time": "Thu, 10 Dec 2026 12:00:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89460/20261210de89460_E0000260647_1_l.jpg"
+      "time": "Fri, 11 Dec 2026 01:35:09 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88371/20261208de88371_E0000253138_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "足利事件で再審無罪 菅家利和さん死去 80歳",
+      "text": "陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も",
       "source": "NHK",
-      "time": "Thu, 10 Dec 2026 12:25:26 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89448/20261210de89448_E0000260673_1_l.jpg"
+      "time": "Thu, 10 Dec 2026 18:33:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89778/20261210de89778_E0000262097_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "米エヌビディア フアンCEOの年間基本給1ドルに減額と公表",
+      "text": "11月 世界平均気温 産業革命前と比べ初の2度超 EU気象情報機関",
       "source": "NHK",
-      "time": "Thu, 10 Dec 2026 11:17:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89395/20261210de89395_E0000260586_1_l.jpg"
+      "time": "Thu, 10 Dec 2026 22:00:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89847/20261210de89847_E0000264187_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "英ダイアナ元皇太子妃のドレス 過去最高額の約11億円で落札",
+      "text": "トランプ大統領 中国との貿易摩擦「休戦」延長の意向",
       "source": "NHK",
-      "time": "Thu, 10 Dec 2026 12:18:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89439/20261210de89439_E0000260681_1_l.jpg"
+      "time": "Fri, 11 Dec 2026 04:43:20 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89918/20261211de89918_E0000264280_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ロシア拘束の北海道新聞記者「元気です」 来年3月まで勾留延長",
+      "text": "サッカー J3の下に「プロ志向」の新リーグ創設へ",
       "source": "NHK",
-      "time": "Thu, 10 Dec 2026 05:07:00 +0900"
+      "time": "Fri, 11 Dec 2026 04:56:22 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89912/20261211de89912_E0000264284_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ノーベル賞授賞式 化学賞のそ※合さん出席へ",
+      "text": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
       "source": "NHK",
-      "time": "Thu, 10 Dec 2026 07:13:52 +0900"
+      "time": "Fri, 11 Dec 2026 01:21:23 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "ネタニヤフ首相 信任投票前に徹底抗戦強調も退任可能性高まる",
+      "source": "NHK",
+      "time": "Thu, 10 Dec 2026 19:31:17 +0900"
     }
   ]
 }
