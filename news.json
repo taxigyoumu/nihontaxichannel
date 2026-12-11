@@ -1,81 +1,60 @@
 {
-  "updated_at": "2026-12-11 04:59",
-  "has_alert": true,
+  "updated_at": "2026-12-11 19:05",
+  "has_alert": false,
   "items": [
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-10T19:57:58Z"
-    },
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-10T19:57:58Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】１１日０２時３１分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-10T17:34:34Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "消費税減税法案 きょう委員会採決で合意 本会議採決は見送り",
+      "source": "NHK",
+      "time": "Fri, 11 Dec 2026 18:47:13 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89911/20261211de89911_E0000264840_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "そ※合憲三さんにノーベル賞のメダル授与",
+      "text": "【ライブ】楽天証券 資産情報漏えい対象に1人2000円相当支払い",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 01:35:09 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261208de88371/20261208de88371_E0000253138_1_l.jpg"
+      "time": "Fri, 11 Dec 2026 18:34:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90108/20261211de90108_E0000265817_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も",
+      "text": "陸自隊員死亡 むちでたたく行為などは数日間繰り返されたか",
       "source": "NHK",
-      "time": "Thu, 10 Dec 2026 18:33:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89778/20261210de89778_E0000262097_1_l.jpg"
+      "time": "Fri, 11 Dec 2026 18:02:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90148/20261211de90148_E0000262097_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "11月 世界平均気温 産業革命前と比べ初の2度超 EU気象情報機関",
+      "text": "愛媛県沖で不明の小型機の機体の一部か 複数の部品見つかる",
       "source": "NHK",
-      "time": "Thu, 10 Dec 2026 22:00:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89847/20261210de89847_E0000264187_1_l.jpg"
+      "time": "Fri, 11 Dec 2026 18:15:39 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90024/20261211de90024_E0000265355_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "トランプ大統領 中国との貿易摩擦「休戦」延長の意向",
+      "text": "宮城 山中で女性2人遺体 もう1人は19歳大学生 9月から行方不明",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 04:43:20 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89918/20261211de89918_E0000264280_1_l.jpg"
+      "time": "Fri, 11 Dec 2026 18:14:21 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90356/20261211de90356_E0000256532_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "サッカー J3の下に「プロ志向」の新リーグ創設へ",
+      "text": "高市首相“安保3文書 改定作業を加速”有識者会議の報告受けて",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 04:56:22 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89912/20261211de89912_E0000264284_1_l.jpg"
+      "time": "Fri, 11 Dec 2026 18:57:09 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "楽天証券 KARTE不正アクセスで156万件余の情報漏えいの可能性",
+      "text": "東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 01:21:23 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "ネタニヤフ首相 信任投票前に徹底抗戦強調も退任可能性高まる",
-      "source": "NHK",
-      "time": "Thu, 10 Dec 2026 19:31:17 +0900"
+      "time": "Fri, 11 Dec 2026 18:01:00 +0900"
     }
   ]
 }
