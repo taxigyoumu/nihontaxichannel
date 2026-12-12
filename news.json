@@ -1,67 +1,67 @@
 {
-  "updated_at": "2026-12-12 12:35",
+  "updated_at": "2026-12-13 04:15",
   "has_alert": true,
   "items": [
     {
       "category": "quake",
       "label": "地震",
-      "text": "【震源・震度情報】１２日１２時２２分ころ、地震がありました。",
+      "text": "【震源・震度情報】１３日０１時５７分ころ、地震がありました。",
       "source": "気象庁",
-      "time": "2026-12-12T03:24:47Z"
+      "time": "2026-12-12T17:01:05Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮城 山中に2人の遺体 静岡の大学生のスマホ見つからず",
+      "text": "セルビアで工場爆発 “7人死亡 約1300人けが” ロイター通信",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 11:57:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90543/20261212de90543_E0000268668_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 22:10:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90673/20261212de90673_E0000268927_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "サイバー攻撃で出荷停止のサントリー 代替システムで出荷再開",
+      "text": "フィギュアGPファイナル 島田麻央が優勝 日本勢表彰台独占",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 11:46:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90540/20261212de90540_E0000268664_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 22:55:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90698/20261212de90698_E0000269756_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "めおと漫才コンビ「宮川大助・花子」の宮川花子さん死去 72歳",
+      "text": "愛媛 佐田岬沖で行方不明の小型機とみられる機体見つかる",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 11:59:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90517/20261212de90517_E0000268655_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 18:40:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90639/20261212de90639_E0000268904_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "子ザル「パンチ」 突然の死に多くの人が別れ惜しむ 千葉",
+      "text": "国民 榛葉幹事長 消費税減税法案“委員会否決受けとめ判断を”",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 11:58:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90532/20261212de90532_E0000268671_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 20:26:34 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90680/20261212de90680_E0000269574_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "楽天証券 情報漏えい 管理体制不備で経営陣の責任も焦点に",
+      "text": "イランが米国の支援提案を拒否「侮辱だ」　米報道",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 05:47:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90483/20261211de90483_E0000268417_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 21:49:36 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90696/20261212de90696_E0000269723_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
+      "text": "子ザル「パンチ」 突然の死に別れ惜しむ 海外でも相次ぎ報道",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 07:14:13 +0900"
+      "time": "Sat, 12 Dec 2026 17:19:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "FIFA会長選 田嶋氏 本田圭佑氏の仲介で選手団体と会談へ",
+      "text": "ラグビー 花園近鉄ライナーズ選手 路上トラブル 活動参加停止",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 11:26:00 +0900"
+      "time": "Sat, 12 Dec 2026 22:02:24 +0900"
     }
   ]
 }
