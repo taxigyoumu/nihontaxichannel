@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-11 19:05",
-  "has_alert": false,
+  "updated_at": "2026-12-12 12:35",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "消費税減税法案 きょう委員会採決で合意 本会議採決は見送り",
-      "source": "NHK",
-      "time": "Fri, 11 Dec 2026 18:47:13 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89911/20261211de89911_E0000264840_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】１２日１２時２２分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-12T03:24:47Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【ライブ】楽天証券 資産情報漏えい対象に1人2000円相当支払い",
+      "text": "宮城 山中に2人の遺体 静岡の大学生のスマホ見つからず",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 18:34:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90108/20261211de90108_E0000265817_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 11:57:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90543/20261212de90543_E0000268668_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡 むちでたたく行為などは数日間繰り返されたか",
+      "text": "サイバー攻撃で出荷停止のサントリー 代替システムで出荷再開",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 18:02:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90148/20261211de90148_E0000262097_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 11:46:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90540/20261212de90540_E0000268664_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "愛媛県沖で不明の小型機の機体の一部か 複数の部品見つかる",
+      "text": "めおと漫才コンビ「宮川大助・花子」の宮川花子さん死去 72歳",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 18:15:39 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90024/20261211de90024_E0000265355_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 11:59:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90517/20261212de90517_E0000268655_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮城 山中で女性2人遺体 もう1人は19歳大学生 9月から行方不明",
+      "text": "子ザル「パンチ」 突然の死に多くの人が別れ惜しむ 千葉",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 18:14:21 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90356/20261211de90356_E0000256532_1_l.jpg"
+      "time": "Sat, 12 Dec 2026 11:58:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90532/20261212de90532_E0000268671_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "高市首相“安保3文書 改定作業を加速”有識者会議の報告受けて",
+      "text": "楽天証券 情報漏えい 管理体制不備で経営陣の責任も焦点に",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 18:57:09 +0900"
+      "time": "Sat, 12 Dec 2026 05:47:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90483/20261211de90483_E0000268417_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "東京大学を「国際卓越研究大学」に認定せず 文科省が結果公表",
+      "text": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
       "source": "NHK",
-      "time": "Fri, 11 Dec 2026 18:01:00 +0900"
+      "time": "Sat, 12 Dec 2026 07:14:13 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "FIFA会長選 田嶋氏 本田圭佑氏の仲介で選手団体と会談へ",
+      "source": "NHK",
+      "time": "Sat, 12 Dec 2026 11:26:00 +0900"
     }
   ]
 }
