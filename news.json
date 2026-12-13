@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-12-13 04:15",
-  "has_alert": true,
+  "updated_at": "2026-12-13 17:03",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】１３日０１時５７分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-12T17:01:05Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定",
+      "source": "NHK",
+      "time": "Sun, 13 Dec 2026 16:14:29 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90845/20261213de90845_E0000270166_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "セルビアで工場爆発 “7人死亡 約1300人けが” ロイター通信",
+      "text": "足立区女性殺害事件 傷は11か所 知人男性死亡との関連捜査",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 22:10:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90673/20261212de90673_E0000268927_1_l.jpg"
+      "time": "Sun, 13 Dec 2026 11:43:49 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90786/20261213de90786_E0000269987_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "フィギュアGPファイナル 島田麻央が優勝 日本勢表彰台独占",
+      "text": "全日空 会員向けサービス不正アクセスで停止 情報流出は調査中",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 22:55:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90698/20261212de90698_E0000269756_1_l.jpg"
+      "time": "Sun, 13 Dec 2026 10:41:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90770/20261213de90770_E0000269973_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "愛媛 佐田岬沖で行方不明の小型機とみられる機体見つかる",
+      "text": "富山 砺波 車に3人はねられ2人意識不明",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 18:40:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90639/20261212de90639_E0000268904_1_l.jpg"
+      "time": "Sun, 13 Dec 2026 11:05:14 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90766/20261213de90766_E0000269979_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "国民 榛葉幹事長 消費税減税法案“委員会否決受けとめ判断を”",
+      "text": "セルビア 防衛産業の工場で爆発 11人死亡 1700人以上けが",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 20:26:34 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90680/20261212de90680_E0000269574_1_l.jpg"
+      "time": "Sun, 13 Dec 2026 05:42:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90735/20261213de90735_E0000269818_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "イランが米国の支援提案を拒否「侮辱だ」　米報道",
+      "text": "“米大統領 ゼレンスキー大統領にロシア訪問促す”英メディア",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 21:49:36 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90696/20261212de90696_E0000269723_1_l.jpg"
+      "time": "Sun, 13 Dec 2026 07:44:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "子ザル「パンチ」 突然の死に別れ惜しむ 海外でも相次ぎ報道",
+      "text": "米中首脳会談 15日に夕食を交えて開催へ ことし4回目",
       "source": "NHK",
-      "time": "Sat, 12 Dec 2026 17:19:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "ラグビー 花園近鉄ライナーズ選手 路上トラブル 活動参加停止",
-      "source": "NHK",
-      "time": "Sat, 12 Dec 2026 22:02:24 +0900"
+      "time": "Sun, 13 Dec 2026 05:07:00 +0900"
     }
   ]
 }
