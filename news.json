@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-15 20:08",
+  "updated_at": "2026-12-16 14:08",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "G20 “戦争やめろ”ロシアに非難相次ぐ",
+      "text": "火星を初めてカメラで捉えた 火星探査機「MMX」の画像公開",
       "source": "NHK",
-      "time": "Tue, 15 Dec 2026 18:55:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91617/20261215de91617_E0000277156_1_l.jpg"
+      "time": "Wed, 16 Dec 2026 13:47:36 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92232/20261216de92232_E0000280351_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡事件 陸自トップ “報道まで大臣に直接報告せず”",
+      "text": "「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える",
       "source": "NHK",
-      "time": "Tue, 15 Dec 2026 19:39:46 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91678/20261215de91678_E0000277044_1_l.jpg"
+      "time": "Wed, 16 Dec 2026 12:01:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92291/20261216de92291_E0000003804_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か",
+      "text": "高市首相“防衛省 報告含め反省 改善すべき”陸自隊員死亡事件",
       "source": "NHK",
-      "time": "Tue, 15 Dec 2026 19:04:59 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de92064/20261215de92064_E0000258614_1_l.jpg"
+      "time": "Wed, 16 Dec 2026 12:34:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92228/20261216de92228_E0000279667_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "日本航空も国内線で2歳以上から座席の購入が必要に",
+      "text": "米中首脳会談 ことし4回目 異例の頻度 議論に進展は？",
       "source": "NHK",
-      "time": "Tue, 15 Dec 2026 19:19:54 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de92073/20261215de92073_E0000003591_1_l.jpg"
+      "time": "Wed, 16 Dec 2026 12:33:18 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92240/20261216de92240_E0000279671_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "長年介護の100歳母親を殺害の罪 80歳息子に執行猶予の判決",
+      "text": "高市首相 トランプ大統領と会談“近く国家安保戦略発表”",
       "source": "NHK",
-      "time": "Tue, 15 Dec 2026 16:59:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91620/20261215de91620_E0000263328_1_l.jpg"
+      "time": "Wed, 16 Dec 2026 11:14:02 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92201/20261216de92201_E0000279564_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡県 服部知事 海外活動の不正支出 議員に返還請求の考え",
+      "text": "入管収容女性死亡 判決受け遺族が控訴断念求める申し入れ",
       "source": "NHK",
-      "time": "Tue, 15 Dec 2026 18:05:00 +0900"
+      "time": "Wed, 16 Dec 2026 14:02:30 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡県議会 百条委の委員の議員“ベトナム訪問時にゴルフ”",
+      "text": "【発表】紅白歌合戦 ゲスト審査員8人決まる",
       "source": "NHK",
-      "time": "Tue, 15 Dec 2026 18:59:10 +0900"
+      "time": "Wed, 16 Dec 2026 11:58:02 +0900"
     }
   ]
 }
