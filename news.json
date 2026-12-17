@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-17 08:09",
-  "has_alert": false,
+  "updated_at": "2026-12-17 12:24",
+  "has_alert": true,
   "items": [
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】１７日１１時３１分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-17T02:34:20Z"
+    },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自“私的訓練”死亡事件 元隊員と隊員 傷害容疑で5人逮捕",
+      "text": "陸自隊員“私的訓練”死亡事件 傷害容疑で5人逮捕 警察が会見",
       "source": "NHK",
-      "time": "Thu, 17 Dec 2026 06:31:00 +0900",
+      "time": "Thu, 17 Dec 2026 12:02:10 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92764/20261217de92764_E0000283471_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "野党 陸自“私的訓練”事件で情報共有のあり方などただす方針",
+      "text": "法人事業税 地方に再配分割合引き上げ合意 高市首相と小池知事",
       "source": "NHK",
-      "time": "Thu, 17 Dec 2026 05:09:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92769/20261217de92769_E0000283470_1_l.jpg"
+      "time": "Thu, 17 Dec 2026 12:13:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92770/20261217de92770_E0000283940_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ドラフト1位 横浜高校の織田翔希投手が巨人に入団の意向",
+      "text": "安保3文書改定 自民と維新の作業チームが合意 あす閣議決定へ",
       "source": "NHK",
-      "time": "Thu, 17 Dec 2026 07:14:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92765/20261217de92765_E0000283462_1_l.jpg"
+      "time": "Thu, 17 Dec 2026 11:50:21 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92761/20261217de92761_E0000283880_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "大阪 浪速区 多重事故で11人けが ひき逃げで捜査",
+      "text": "東京 江戸川区 タワーマンションでゴンドラ落下 3人意識不明か",
       "source": "NHK",
-      "time": "Thu, 17 Dec 2026 07:54:58 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92785/20261217de92785_E0000283619_1_l.jpg"
+      "time": "Thu, 17 Dec 2026 11:59:48 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92900/20261217de92900_E0000003895_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "日銀が金融政策決定会合 利上げを最終判断の見通し",
+      "text": "小泉防衛相「最大の危機感 責任逃れることない」隊員ら逮捕で",
       "source": "NHK",
-      "time": "Thu, 17 Dec 2026 04:09:07 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92721/20261216de92721_E0000283384_1_l.jpg"
+      "time": "Thu, 17 Dec 2026 12:09:44 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92824/20261217de92824_E0000283897_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "安保3文書 与党詰めの調整 合意すれば あす閣議決定方針",
+      "text": "“ストーカー加害者にGPS装着を”警察庁有識者会議の報告書",
       "source": "NHK",
-      "time": "Thu, 17 Dec 2026 04:16:02 +0900"
+      "time": "Thu, 17 Dec 2026 11:39:42 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "アシアナ航空が大韓航空と統合 38年の歴史に幕",
+      "text": "羽田航空機衝突事故 旅客機は海保機視認できず 運安委検証結果",
       "source": "NHK",
-      "time": "Thu, 17 Dec 2026 03:57:26 +0900"
+      "time": "Thu, 17 Dec 2026 10:30:19 +0900"
     }
   ]
 }
