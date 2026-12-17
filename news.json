@@ -1,13 +1,60 @@
 {
-  "updated_at": "2026-12-17 19:16",
-  "has_alert": true,
+  "updated_at": "2026-12-18 01:46",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】１７日１８時４６分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-17T09:49:24Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "米商務長官が公聴会に エヌビディア先端半導体う回輸出疑惑で",
+      "source": "NHK",
+      "time": "Fri, 18 Dec 2026 01:25:15 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93386/20261217de93386_E0000287699_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "EU TikTokに最大規模の制裁金“中毒性ある設計 心身に悪影響”",
+      "source": "NHK",
+      "time": "Thu, 17 Dec 2026 22:47:37 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93347/20261217de93347_E0000014887_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "福岡県議会“ハワイでゴルフ3回”証言 第三者委に訪問報告なし",
+      "source": "NHK",
+      "time": "Thu, 17 Dec 2026 21:41:44 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93357/20261217de93357_E0000287592_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "“私的訓練”死亡事件 傷害容疑で5人逮捕 スタンガンも使用か",
+      "source": "NHK",
+      "time": "Thu, 17 Dec 2026 23:59:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92764/20261217de92764_E0000283471_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "18日に与党税制改正大綱決定を確認 自民 維新 税調幹部が会談",
+      "source": "NHK",
+      "time": "Thu, 17 Dec 2026 21:23:35 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de93338/20261217de93338_E0000286913_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "ヨーロッパ中央銀行 0.25％の利上げ決定 ことし9月以来",
+      "source": "NHK",
+      "time": "Thu, 17 Dec 2026 23:39:41 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "規制改革意見書案 “AI活用と弁理士業務の線引き検討を”",
+      "source": "NHK",
+      "time": "Thu, 17 Dec 2026 23:45:08 +0900"
     }
   ]
 }
