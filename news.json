@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-12-18 20:57",
-  "has_alert": true,
+  "updated_at": "2026-12-19 02:28",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】１８日２０時１４分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-18T11:17:19Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "気象庁と防災庁が会見 後発地震注意情報",
+      "source": "NHK",
+      "time": "Sat, 19 Dec 2026 02:09:28 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94102/20261219de94102_E0000291611_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手",
+      "text": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 20:02:05 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93929/20261218de93929_E0000290338_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 02:23:06 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94083/20261218de94083_E0000291613_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”",
+      "text": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 19:52:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93683/20261218de93683_E0000289436_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 00:48:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94027/20261218de94027_E0000291603_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "自民 維新 税制改正大綱決定 私たちの暮らしは？ 地域は？",
+      "text": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 19:40:27 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93423/20261218de93423_E0000289402_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 01:42:13 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93994/20261218de93994_E0000291545_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【詳しく】日銀が利上げ 政策金利1.5％に 年3回はバブル期以来",
+      "text": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 20:00:39 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93478/20261218de93478_E0000288319_1_l.jpg"
+      "time": "Fri, 18 Dec 2026 22:41:10 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94031/20261218de94031_E0000003972_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "クリニックに車突っ込み7人搬送 意識あり 秋田",
+      "text": "【各地の状況】震度5弱の揺れを観測した北海道根室市は",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 19:22:10 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93954/20261218de93954_E0000003907_1_l.jpg"
+      "time": "Fri, 18 Dec 2026 22:14:12 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【動画】気象予報士が解説 東京23区でも日曜夜から雪か",
+      "text": "天皇ご一家　NHK交響楽団 創立100周年公演を鑑賞",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 16:19:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "NHK紅白歌合戦 出場歌手の曲目決まる【曲目一覧】",
-      "source": "NHK",
-      "time": "Fri, 18 Dec 2026 17:04:00 +0900"
+      "time": "Sat, 19 Dec 2026 00:07:36 +0900"
     }
   ]
 }
