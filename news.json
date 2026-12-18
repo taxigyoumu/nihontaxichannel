@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-18 14:44",
-  "has_alert": false,
+  "updated_at": "2026-12-18 20:57",
+  "has_alert": true,
   "items": [
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】１８日２０時１４分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-18T11:17:19Z"
+    },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "日銀 利上げ決定 政策金利1.5％に 年3回利上げはバブル期以来",
+      "text": "陸自隊員死亡 「私的な訓練」容疑者主催とする過去の動画入手",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 13:24:53 +0900",
+      "time": "Fri, 18 Dec 2026 20:02:05 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93929/20261218de93929_E0000290338_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "高市首相 安保3文書の決定受け“強い覚悟と責任を持って実行”",
+      "source": "NHK",
+      "time": "Fri, 18 Dec 2026 19:52:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93683/20261218de93683_E0000289436_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "自民 維新 税制改正大綱決定 私たちの暮らしは？ 地域は？",
+      "source": "NHK",
+      "time": "Fri, 18 Dec 2026 19:40:27 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93423/20261218de93423_E0000289402_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "【詳しく】日銀が利上げ 政策金利1.5％に 年3回はバブル期以来",
+      "source": "NHK",
+      "time": "Fri, 18 Dec 2026 20:00:39 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93478/20261218de93478_E0000288319_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡 逮捕の現役隊員と過去に同じ駐屯地所属で接点か",
+      "text": "クリニックに車突っ込み7人搬送 意識あり 秋田",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 14:01:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93481/20261218de93481_E0000289101_1_l.jpg"
+      "time": "Fri, 18 Dec 2026 19:22:10 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93954/20261218de93954_E0000003907_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "横浜高校 織田翔希投手が巨人入団を表明 『松井監督のもとで』",
+      "text": "【動画】気象予報士が解説 東京23区でも日曜夜から雪か",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 12:30:35 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93475/20261218de93475_E0000288256_1_l.jpg"
+      "time": "Fri, 18 Dec 2026 16:19:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北日本は荒天 関東甲信は日曜から月曜にかけて積雪のおそれ",
+      "text": "NHK紅白歌合戦 出場歌手の曲目決まる【曲目一覧】",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 14:04:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93602/20261218de93602_E0000289141_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "アメリカ「中国が発表したトランプ大統領の台湾発言は不正確」",
-      "source": "NHK",
-      "time": "Fri, 18 Dec 2026 13:03:06 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93625/20261218de93625_E0000289031_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "自民 維新 税制改正大綱了承 東京と地方の税収格差是正へ",
-      "source": "NHK",
-      "time": "Fri, 18 Dec 2026 13:43:35 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "千葉 東関東道でワゴン車が大型バスに追突 4人搬送され2人重体",
-      "source": "NHK",
-      "time": "Fri, 18 Dec 2026 12:18:00 +0900"
+      "time": "Fri, 18 Dec 2026 17:04:00 +0900"
     }
   ]
 }
