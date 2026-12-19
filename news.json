@@ -1,60 +1,53 @@
 {
-  "updated_at": "2026-12-19 09:47",
-  "has_alert": true,
+  "updated_at": "2026-12-19 14:54",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】１９日０８時２７分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-18T23:30:06Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
+      "source": "NHK",
+      "time": "Sat, 19 Dec 2026 11:58:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94213/20261219de94213_E0000291940_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”",
+      "text": "大阪 岸和田 公園で車の事故 子どもが穴のような中に落ちたか",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 09:33:48 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94102/20261219de94102_E0000291716_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 14:51:49 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94268/20261219de94268_E0000292180_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
+      "text": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 07:00:48 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94146/20261219de94146_E0000291651_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "後発地震注意情報 気象庁「周辺では過去にM8級や続発事例も」",
-      "source": "NHK",
-      "time": "Sat, 19 Dec 2026 00:48:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94027/20261218de94027_E0000291603_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 12:48:49 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94188/20261219de94188_E0000291934_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 09:42:48 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94083/20261218de94083_E0000291613_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 10:18:30 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94083/20261218de94083_E0000291615_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
+      "text": "愛媛県沖に墜落の小型機の機体 引き揚げられる",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 06:45:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94142/20261219de94142_E0000291667_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 13:02:51 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94228/20261219de94228_E0000292079_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "トランプ大統領“来年キム総書記との会談予定されるだろう”",
+      "text": "北海道猛吹雪に警戒を あすから東日本は雪 23区で積雪おそれも",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 08:33:38 +0900"
+      "time": "Sat, 19 Dec 2026 12:17:58 +0900"
     },
     {
       "category": "news",
