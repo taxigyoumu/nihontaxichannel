@@ -1,22 +1,29 @@
 {
-  "updated_at": "2026-12-19 06:16",
-  "has_alert": false,
+  "updated_at": "2026-12-19 09:47",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "気象庁と防災庁が会見 後発地震注意情報",
-      "source": "NHK",
-      "time": "Sat, 19 Dec 2026 02:38:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94102/20261219de94102_E0000291611_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】１９日０８時２７分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-18T23:30:06Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "text": "後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 02:23:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94083/20261218de94083_E0000291613_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 09:33:48 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94102/20261219de94102_E0000291716_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
+      "source": "NHK",
+      "time": "Sat, 19 Dec 2026 07:00:48 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94146/20261219de94146_E0000291651_1_l.jpg"
     },
     {
       "category": "news",
@@ -29,32 +36,32 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【地震情報】北海道で震度5強 若干の海面変動も被害の心配なし",
+      "text": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 01:42:13 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93994/20261218de93994_E0000291545_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 09:42:48 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94083/20261218de94083_E0000291613_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【地震】北海道 泊原発 青森 東通原発 異常確認されず",
+      "text": "陸自隊員死亡 スタンガン押しつける動画 警察が押収",
       "source": "NHK",
-      "time": "Fri, 18 Dec 2026 22:41:10 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94031/20261218de94031_E0000003972_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 06:45:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94142/20261219de94142_E0000291667_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か",
+      "text": "トランプ大統領“来年キム総書記との会談予定されるだろう”",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 05:51:00 +0900"
+      "time": "Sat, 19 Dec 2026 08:33:38 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "日銀 ことし3回目の利上げ 今後の利上げは難しい判断",
+      "text": "中国「病気でひん死の豚を出荷」と報道 政府が徹底調査を指示",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 05:06:34 +0900"
+      "time": "Fri, 18 Dec 2026 23:03:59 +0900"
     }
   ]
 }
