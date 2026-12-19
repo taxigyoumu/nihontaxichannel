@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-19 14:54",
+  "updated_at": "2026-12-19 20:27",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡 長野の松本駐屯地で衛生担当の隊員が容体確認か",
+      "text": "北海道は暴風警戒 20日から東日本は雪 東京23区で積雪おそれも",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 11:58:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94213/20261219de94213_E0000291940_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 19:16:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94369/20261219de94369_E0000292459_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "大阪 岸和田 公園で車の事故 子どもが穴のような中に落ちたか",
+      "text": "大阪 岸和田 公園に車突っ込む 女性死亡 女児がマンホール転落",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 14:51:49 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94268/20261219de94268_E0000292180_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 19:05:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94268/20261219de94268_E0000292183_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "陸自隊員死亡 運び込まれたのは松本駐屯地内の指導役の部屋",
+      "source": "NHK",
+      "time": "Sat, 19 Dec 2026 18:57:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94366/20261219de94366_E0000292243_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "北海道東方沖でM7の地震 「後発地震注意情報」発表 備え確認を",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 12:48:49 +0900",
+      "time": "Sat, 19 Dec 2026 19:03:00 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94188/20261219de94188_E0000291934_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "対象182自治体は 北海道・東北・関東7道県 後発地震注意情報",
+      "text": "容疑者が生成AIでねつ造の証拠を提出か 検察庁捜査の脱税事件",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 10:18:30 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de94083/20261218de94083_E0000291615_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 19:36:28 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94303/20261219de94303_E0000292231_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "愛媛県沖に墜落の小型機の機体 引き揚げられる",
+      "text": "全国高校駅伝 20日の開催を前に京都市で開会式",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 13:02:51 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94228/20261219de94228_E0000292079_1_l.jpg"
+      "time": "Sat, 19 Dec 2026 18:23:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北海道猛吹雪に警戒を あすから東日本は雪 23区で積雪おそれも",
+      "text": "首都圏など 20日からの雪の見通しに伴う交通機関への影響は",
       "source": "NHK",
-      "time": "Sat, 19 Dec 2026 12:17:58 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "中国「病気でひん死の豚を出荷」と報道 政府が徹底調査を指示",
-      "source": "NHK",
-      "time": "Fri, 18 Dec 2026 23:03:59 +0900"
+      "time": "Sat, 19 Dec 2026 19:19:09 +0900"
     }
   ]
 }
