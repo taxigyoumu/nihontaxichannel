@@ -1,29 +1,22 @@
 {
-  "updated_at": "2026-12-20 07:44",
-  "has_alert": true,
+  "updated_at": "2026-12-20 10:39",
+  "has_alert": false,
   "items": [
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２０日０６時３０分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-19T21:34:33Z"
-    },
     {
       "category": "news",
       "label": "ニュース",
       "text": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 06:23:09 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94382/20261219de94382_E0000293060_1_l.jpg"
+      "time": "Sun, 20 Dec 2026 06:23:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94382/20261219de94382_E0000293179_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "text": "【動画】関東甲信で大雪予報 東京23区で積雪か 気象予報士解説",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 07:07:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94449/20261220de94449_E0000292563_1_l.jpg"
+      "time": "Sun, 20 Dec 2026 08:16:15 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94472/20261220de94472_E0000293168_1_l.jpg"
     },
     {
       "category": "news",
@@ -36,10 +29,10 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "中国主導で設立「世界AI協力機構」運営開始",
+      "text": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 06:52:26 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94443/20261220de94443_E0000293061_1_l.jpg"
+      "time": "Sun, 20 Dec 2026 08:20:24 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94449/20261220de94449_E0000292563_1_l.jpg"
     },
     {
       "category": "news",
@@ -52,16 +45,16 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "黒海で無人機が商船3隻を攻撃 ルーマニア大統領がロシアを非難",
+      "text": "中国主導で設立「世界AI協力機構」運営開始",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 06:11:30 +0900"
+      "time": "Sun, 20 Dec 2026 06:52:26 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福島第一原発廃炉を地元経済発展に 政策パッケージ作成へ 政府",
+      "text": "【配信中】全国高校駅伝 女子 1区飛び出すのはどこのチームか",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 07:27:08 +0900"
+      "time": "Sun, 20 Dec 2026 10:37:54 +0900"
     }
   ]
 }
