@@ -1,21 +1,36 @@
 {
-  "updated_at": "2026-12-20 23:02",
-  "has_alert": false,
+  "updated_at": "2026-12-21 03:42",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "JR山手線外回り 運転再開",
-      "source": "NHK",
-      "time": "Sun, 20 Dec 2026 22:21:49 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94740/20261220de94740_E0000003959_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】２１日０２時５１分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-20T17:54:06Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "佐賀県知事選挙 現職の山口祥義氏が4回目の当選",
+      "text": "【最新情報】東京都心で初雪 関東南部平地積雪か 交通影響注意",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 22:46:47 +0900",
+      "time": "Mon, 21 Dec 2026 01:35:57 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94758/20261220de94758_E0000294379_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "source": "NHK",
+      "time": "Mon, 21 Dec 2026 00:21:10 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94449/20261220de94449_E0000292563_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "佐賀県知事選挙 2026 現職の山口祥義氏が4回目の当選",
+      "source": "NHK",
+      "time": "Mon, 21 Dec 2026 00:11:40 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94520/20261220de94520_E0000294239_1_l.jpg"
     },
     {
@@ -29,18 +44,17 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "東京都心で初雪 関東南部平地でも積雪か 交通影響の拡大に注意",
+      "text": "福岡県議会 海外活動でゴルフの2県議の辞職勧告決議案提出へ",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 21:12:04 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94382/20261219de94382_E0000294094_1_l.jpg"
+      "time": "Sun, 20 Dec 2026 21:57:24 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94735/20261220de94735_E0000294333_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
+      "text": "陸自隊員死亡事件 「私的な訓練」で背後から集中的に暴行か",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 21:42:20 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94449/20261220de94449_E0000292563_1_l.jpg"
+      "time": "Sun, 20 Dec 2026 18:43:07 +0900"
     },
     {
       "category": "news",
@@ -48,13 +62,6 @@
       "text": "【動画】東京都心で初雪観測 23区でも積雪おそれ 予報士解説",
       "source": "NHK",
       "time": "Sun, 20 Dec 2026 19:28:35 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "福岡県議会 海外活動でゴルフの2県議の辞職勧告決議案提出へ",
-      "source": "NHK",
-      "time": "Sun, 20 Dec 2026 21:57:24 +0900"
     }
   ]
 }
