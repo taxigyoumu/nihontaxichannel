@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-12-20 16:33",
-  "has_alert": true,
+  "updated_at": "2026-12-20 23:02",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２０日１６時１９分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-20T07:22:26Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "JR山手線外回り 運転再開",
+      "source": "NHK",
+      "time": "Sun, 20 Dec 2026 22:21:49 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94740/20261220de94740_E0000003959_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "山沿いで雪強まる 雪の範囲広がり23区も積雪か 交通影響に注意",
+      "text": "佐賀県知事選挙 現職の山口祥義氏が4回目の当選",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 15:43:23 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94382/20261219de94382_E0000293472_1_l.jpg"
+      "time": "Sun, 20 Dec 2026 22:46:47 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94520/20261220de94520_E0000294239_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "佐賀県知事選挙 2026 出口調査の結果は",
+      "source": "NHK",
+      "time": "Sun, 20 Dec 2026 21:58:59 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94528/20261220de94528_E0000293729_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "東京都心で初雪 関東南部平地でも積雪か 交通影響の拡大に注意",
+      "source": "NHK",
+      "time": "Sun, 20 Dec 2026 21:12:04 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94382/20261219de94382_E0000294094_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "雪 首都圏の鉄道など交通機関に影響 高速道路は予防的通行止め",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 15:15:27 +0900",
+      "time": "Sun, 20 Dec 2026 21:42:20 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94449/20261220de94449_E0000292563_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "埼玉 越谷 歩行者3人が車にはねられる 搬送時3人とも意識あり",
+      "text": "【動画】東京都心で初雪観測 23区でも積雪おそれ 予報士解説",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 15:11:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94539/20261220de94539_E0000293439_1_l.jpg"
+      "time": "Sun, 20 Dec 2026 19:28:35 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "全国高校駅伝 男子 埼玉栄が優勝 39年ぶり2回目【全結果】",
+      "text": "福岡県議会 海外活動でゴルフの2県議の辞職勧告決議案提出へ",
       "source": "NHK",
-      "time": "Sun, 20 Dec 2026 16:14:44 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94495/20261220de94495_E0000293451_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "全国高校駅伝 女子 長野東が3連覇 大会新記録で【全結果】",
-      "source": "NHK",
-      "time": "Sun, 20 Dec 2026 16:12:38 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94481/20261220de94481_E0000293449_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "陸自隊員死亡事件「私的な訓練」口外禁止の誓約書も出させたか",
-      "source": "NHK",
-      "time": "Sun, 20 Dec 2026 11:52:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "「後発地震注意情報」もし地震起きても すぐ避難できる準備を",
-      "source": "NHK",
-      "time": "Sun, 20 Dec 2026 12:03:00 +0900"
+      "time": "Sun, 20 Dec 2026 21:57:24 +0900"
     }
   ]
 }
