@@ -1,60 +1,81 @@
 {
-  "updated_at": "2026-12-21 10:26",
-  "has_alert": false,
+  "updated_at": "2026-12-21 16:40",
+  "has_alert": true,
   "items": [
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】２１日１５時５４分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-21T06:57:34Z"
+    },
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源に関する情報】きょう２１日１５時５４分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-21T06:56:48Z"
+    },
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震度速報】２１日１５時５４分ころ、地震による強い揺れを感じました。震度３以上が観測された地域をお知らせします。",
+      "source": "気象庁",
+      "time": "2026-12-21T06:55:47Z"
+    },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【最新】関東甲信 雪のピーク過ぎる 路面凍結 交通影響に注意",
+      "text": "【速報中】福岡県議会 百条委員会 藏内前議長の証人尋問",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 09:05:11 +0900",
+      "time": "Mon, 21 Dec 2026 16:21:41 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94722/20261220de94722_E0000295954_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "来年度予算案 過去最大の総額150兆円超で調整",
+      "source": "NHK",
+      "time": "Mon, 21 Dec 2026 15:59:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95062/20261221de95062_E0000003818_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "陸自隊員死亡「私的な訓練」陸上幕僚長の臨時会見",
+      "source": "NHK",
+      "time": "Mon, 21 Dec 2026 15:31:19 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94756/20261220de94756_E0000295884_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "山口 防府 国道2号のトンネルで車両火災 約60人体調不良",
+      "source": "NHK",
+      "time": "Mon, 21 Dec 2026 14:59:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95050/20261221de95050_E0000295828_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "関東甲信 雪ピーク過ぎるも厳しい寒さ 路面凍結注意",
+      "source": "NHK",
+      "time": "Mon, 21 Dec 2026 14:41:00 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94758/20261220de94758_E0000294552_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "雪 鉄道や空の便など交通機関の状況は 予防的通行止めも",
+      "text": "福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 07:13:41 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94789/20261221de94789_E0000294386_1_l.jpg"
+      "time": "Mon, 21 Dec 2026 16:30:02 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "昭和南海地震から80年 次の巨大地震のエネルギー蓄積の可能性",
+      "text": "大相撲初場所の番付発表 旭富士が最速での新入幕",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 06:21:45 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94743/20261220de94743_E0000294355_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "陸自隊員死亡「私的な訓練」夜間含め断続的に暴行か 経緯捜査",
-      "source": "NHK",
-      "time": "Mon, 21 Dec 2026 04:54:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94756/20261220de94756_E0000294372_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "福岡県議会 百条委員会 きょう藏内前議長の証人尋問",
-      "source": "NHK",
-      "time": "Mon, 21 Dec 2026 05:28:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94722/20261220de94722_E0000294272_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "福沢諭吉が家族に宛てた手紙発見 過保護で家風重視の一面も",
-      "source": "NHK",
-      "time": "Mon, 21 Dec 2026 06:27:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "佐賀県知事選挙 2026 現職の山口祥義氏が4回目の当選",
-      "source": "NHK",
-      "time": "Mon, 21 Dec 2026 07:54:57 +0900"
+      "time": "Mon, 21 Dec 2026 16:26:54 +0900"
     }
   ]
 }
