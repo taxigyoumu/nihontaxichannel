@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-22 02:32",
+  "updated_at": "2026-12-22 09:00",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "関東甲信は積雪の残る地域も 引き続き交通影響などに注意",
+      "text": "陸自事件で小泉防衛相対応に疑問の声 きょう国会で質疑",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 20:58:36 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94758/20261220de94758_E0000294552_1_l.jpg"
+      "time": "Tue, 22 Dec 2026 04:54:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de95434/20261222de95434_E0000298937_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【詳しく】福岡県議会 百条委員会 藏内前議長の証人尋問",
+      "text": "国会あす会期末 定数削減法案などで最終盤の論戦へ",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 20:38:13 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94722/20261220de94722_E0000296220_1_l.jpg"
+      "time": "Tue, 22 Dec 2026 05:05:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de95435/20261222de95435_E0000295278_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福島 双葉町「特定帰還居住区域」の一部 初の避難指示解除",
+      "text": "北海道・三陸沖後発地震注意情報 北日本など冷え込む",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 19:34:15 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94898/20261221de94898_E0000294839_1_l.jpg"
+      "time": "Tue, 22 Dec 2026 06:38:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de95436/20261222de95436_E0000298992_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "防衛省から小泉防衛相側への“メール報告文面”明らかに",
+      "text": "天皇皇后両陛下 来年デンマークとルクセンブルクを訪問へ",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 19:35:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95332/20261221de95332_E0000298031_1_l.jpg"
+      "time": "Tue, 22 Dec 2026 07:26:28 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95395/20261221de95395_E0000298895_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡事件 “参加7人以外の隊員も訓練目撃”陸上幕僚長",
+      "text": "脱脂粉乳の在庫が大幅増 生乳廃棄のおそれも 消費拡大呼びかけ",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 20:00:26 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95276/20261221de95276_E0000296257_1_l.jpg"
+      "time": "Tue, 22 Dec 2026 06:16:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95396/20261221de95396_E0000298897_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "外国の代理人届け出制度創設へ 有識者会議が提言骨子まとめる",
+      "text": "「マンジャロ」など薬の不適切使用　製薬会社が調査進める",
       "source": "NHK",
-      "time": "Mon, 21 Dec 2026 21:34:17 +0900"
+      "time": "Tue, 22 Dec 2026 06:00:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「短時間でも働ける」正社員制度をすかいらーくHDが導入へ",
+      "text": "富士山の閉山期 ヘリ救助 5分で約1万円の方針固める 山梨県",
       "source": "NHK",
-      "time": "Tue, 22 Dec 2026 00:14:08 +0900"
+      "time": "Tue, 22 Dec 2026 08:08:38 +0900"
     }
   ]
 }
