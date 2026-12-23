@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-24 00:02",
+  "updated_at": "2026-12-24 05:49",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
+      "text": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 23:20:11 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96498/20261223de96498_E0000305859_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 05:17:47 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96565/20261224de96565_E0000307550_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "名古屋 路上で約1億2000万円奪われる 22日の事件の関連捜査",
+      "text": "名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 22:16:07 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96461/20261223de96461_E0000307432_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 04:45:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96579/20261224de96579_E0000307561_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
+      "text": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 22:07:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96066/20261223de96066_E0000306355_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 01:16:54 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96477/20261223de96477_E0000306747_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性",
+      "text": "ロシア拘束の北海道新聞記者と3回目の領事面会 健康に問題なし",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 19:37:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96046/20261223de96046_E0000305687_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 05:38:45 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96588/20261224de96588_E0000307572_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」",
+      "text": "陸自隊員死亡 5人逮捕から1週間 駐屯地での対応も焦点",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 22:05:57 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96529/20261223de96529_E0000307508_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 04:46:30 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96568/20261224de96568_E0000307552_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "イオンモール熊本の爆発 2階南側ロッカースペース付近で発生か",
+      "text": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 17:29:00 +0900"
+      "time": "Thu, 24 Dec 2026 04:59:18 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ゴルフ 松山英樹 「まだ中堅 ベテランと呼ばれるまで頑張る」",
+      "text": "来年度予算案固まる 一般会計は過去最大 税収も過去最高に",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 22:20:41 +0900"
+      "time": "Thu, 24 Dec 2026 05:00:38 +0900"
     }
   ]
 }
