@@ -1,81 +1,60 @@
 {
-  "updated_at": "2026-12-23 09:59",
-  "has_alert": true,
+  "updated_at": "2026-12-23 16:02",
+  "has_alert": false,
   "items": [
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】注意報を解除します。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-23T00:23:38Z"
-    },
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】注意報を解除します。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-23T00:23:38Z"
-    },
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県濃霧注意報】注意報を解除します。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-23T00:23:29Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "高市首相 来年度予算案 総額151.7兆円の見込み",
+      "source": "NHK",
+      "time": "Wed, 23 Dec 2026 14:14:54 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96196/20261223de96196_E0000304681_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 4人けがの情報",
+      "text": "【ライブ配信中】京成電鉄押上線 普通列車が脱線 5人がけが",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 09:56:37 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96046/20261223de96046_E0000303869_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 15:02:48 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96046/20261223de96046_E0000303860_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
+      "text": "俳優で監督のクリント・イーストウッドさん死去 96歳",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 06:22:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96036/20261223de96036_E0000303544_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 15:58:54 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96070/20261223de96070_E0000303899_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "けさも各地冷え込み　路面凍結による事故に注意を",
+      "text": "衆院定数削減法案 参院特別委で参考人質疑 臨時国会会期末",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 06:58:32 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96034/20261223de96034_E0000303602_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 15:43:04 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96066/20261223de96066_E0000304012_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
+      "text": "皇居警備の花形“儀仗”勤務 女性護衛官が初担当 皇居で訓練",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 05:39:07 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96025/20261223de96025_E0000303519_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 14:16:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96202/20261223de96202_E0000304706_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
+      "text": "介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 07:01:52 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96041/20261223de96041_E0000303558_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 14:42:43 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
+      "text": "学校医などの公務災害補償改正法 参院文教委で可決",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 08:49:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "クリスマス停戦のキーウで上演予定　新作バレエを公開",
-      "source": "NHK",
-      "time": "Wed, 23 Dec 2026 07:47:48 +0900"
+      "time": "Wed, 23 Dec 2026 14:59:01 +0900"
     }
   ]
 }
