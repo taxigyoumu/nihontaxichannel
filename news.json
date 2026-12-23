@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-23 16:02",
+  "updated_at": "2026-12-24 00:02",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "高市首相 来年度予算案 総額151.7兆円の見込み",
+      "text": "臨時国会閉会 消費税減税法・定数削減法など成立 閣僚追及も",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 14:14:54 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96196/20261223de96196_E0000304681_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 23:20:11 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96498/20261223de96498_E0000305859_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【ライブ配信中】京成電鉄押上線 普通列車が脱線 5人がけが",
+      "text": "名古屋 路上で約1億2000万円奪われる 22日の事件の関連捜査",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 15:02:48 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96046/20261223de96046_E0000303860_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 22:16:07 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96461/20261223de96461_E0000307432_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "俳優で監督のクリント・イーストウッドさん死去 96歳",
+      "text": "衆院定数削減法 参院本会議で成立 自民・維新・国民など賛成",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 15:58:54 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96070/20261223de96070_E0000303899_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 22:07:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96066/20261223de96066_E0000306355_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "衆院定数削減法案 参院特別委で参考人質疑 臨時国会会期末",
+      "text": "京成電鉄 押上線で脱線 手前のトンネルで脱線していた可能性",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 15:43:04 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96066/20261223de96066_E0000304012_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 19:37:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96046/20261223de96046_E0000305687_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "皇居警備の花形“儀仗”勤務 女性護衛官が初担当 皇居で訓練",
+      "text": "高市首相 陸自死亡事件「もう少し早く報告あればよかった」",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 14:16:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96202/20261223de96202_E0000304706_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 22:05:57 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96529/20261223de96529_E0000307508_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "介護保険サービス 自己負担2割の対象拡大を正式決定 厚労省",
+      "text": "イオンモール熊本の爆発 2階南側ロッカースペース付近で発生か",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 14:42:43 +0900"
+      "time": "Wed, 23 Dec 2026 17:29:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "学校医などの公務災害補償改正法 参院文教委で可決",
+      "text": "ゴルフ 松山英樹 「まだ中堅 ベテランと呼ばれるまで頑張る」",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 14:59:01 +0900"
+      "time": "Wed, 23 Dec 2026 22:20:41 +0900"
     }
   ]
 }
