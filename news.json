@@ -1,60 +1,81 @@
 {
-  "updated_at": "2026-12-23 05:39",
-  "has_alert": false,
+  "updated_at": "2026-12-23 09:59",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "参院与野党 政治資金パーティー官僚出席自粛で申し合わせ調整",
-      "source": "NHK",
-      "time": "Wed, 23 Dec 2026 00:43:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96015/20261223de96015_E0000303472_1_l.jpg"
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】注意報を解除します。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-23T00:23:38Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】注意報を解除します。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-23T00:23:38Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県濃霧注意報】注意報を解除します。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-23T00:23:29Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "メガバンクが預金獲得へ中小企業向け金融サービスを強化",
+      "text": "【ライブ配信中】京成電鉄押上線 普通列車 脱線 4人けがの情報",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 05:15:14 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96014/20261223de96014_E0000303470_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 09:56:37 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96046/20261223de96046_E0000303869_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "平日の通勤コロナ禍前と同水準に「出社回帰が進む」",
+      "text": "国会きょう会期末 定数削減法案採決なら可決・成立の公算大",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 05:09:39 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de96010/20261222de96010_E0000303465_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 06:22:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96036/20261223de96036_E0000303544_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ＩＣＣ締約国とアメリカの対話グループ　日本の参加決定",
+      "text": "けさも各地冷え込み　路面凍結による事故に注意を",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 05:03:55 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96023/20261223de96023_E0000303505_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 06:58:32 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96034/20261223de96034_E0000303602_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "上皇さま 93歳の誕生日",
+      "text": "マラドーナ氏死亡時の医師ら 未必の故意の殺人罪で実刑判決",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 00:00:24 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de95973/20261222de95973_E0000302987_1_l.jpg"
+      "time": "Wed, 23 Dec 2026 05:39:07 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96025/20261223de96025_E0000303519_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "フーシ派「サウジ側の攻撃で１９人死亡」リヤドへの報復主張",
+      "text": "ナスダック株価指数下落 半導体規制やエヌビディア格下げで",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 03:13:18 +0900"
+      "time": "Wed, 23 Dec 2026 07:01:52 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96041/20261223de96041_E0000303558_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "キューバ沖でアメリカ軍演習 軍事圧力強める動きに緊張高まる",
+      "text": "トランプ大統領とイスラエルのアイゼンコット首相が会談",
       "source": "NHK",
-      "time": "Wed, 23 Dec 2026 05:06:13 +0900"
+      "time": "Wed, 23 Dec 2026 08:49:00 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "クリスマス停戦のキーウで上演予定　新作バレエを公開",
+      "source": "NHK",
+      "time": "Wed, 23 Dec 2026 07:47:48 +0900"
     }
   ]
 }
