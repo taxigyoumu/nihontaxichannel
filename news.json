@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-24 10:08",
+  "updated_at": "2026-12-24 16:40",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "全国の競輪が中止 不正アクセスで個人情報漏えいか",
+      "text": "巨人の阿部慎之助前監督が球団に復帰へ",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 09:58:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96621/20261224de96621_E0000307920_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 13:39:20 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96791/20261224de96791_E0000308711_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "京成電鉄脱線事故 押上駅出発してすぐのトンネル内で脱線か",
+      "text": "民改 長妻元厚労相らが離党届を提出 立民に復党へ",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 08:59:40 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96565/20261224de96565_E0000307550_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 12:40:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96747/20261224de96747_E0000308521_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "名古屋 路上で約1億2000万円奪われる 22日の事件との関連捜査",
+      "text": "日産 ホンダから資本提携の打診受ける トヨタも提携打診",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 04:45:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96579/20261224de96579_E0000307561_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 14:09:18 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96761/20261224de96761_E0000308655_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "国会閉会 予算案決定へ 関文科相で“予算審議など懸念の声”",
+      "text": "菅野智之投手が3年ぶりに巨人復帰へ",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 04:59:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96576/20261224de96576_E0000307559_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 13:14:13 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96780/20261224de96780_E0000308681_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+      "text": "名古屋 強盗事件の逃走車両を運転か 偽造ナンバー容疑 1人逮捕",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 08:11:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96602/20261224de96602_E0000307705_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 15:42:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96852/20261224de96852_E0000308095_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "トヨタ 日産に提携打診 今後の提携交渉通じ関係強化するか焦点",
+      "text": "“ルフィ”広域強盗事件 渡邉被告 死刑判決を不服として控訴",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 01:16:54 +0900"
+      "time": "Thu, 24 Dec 2026 16:04:09 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ロシアとウクライナ「クリスマス停戦」合意が発効",
+      "text": "京成電鉄脱線事故 脱線車両を切断して運び出す方針 影響続く",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 07:55:18 +0900"
+      "time": "Thu, 24 Dec 2026 13:52:06 +0900"
     }
   ]
 }
