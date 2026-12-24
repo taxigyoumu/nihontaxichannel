@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-24 16:40",
+  "updated_at": "2026-12-25 00:23",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "巨人の阿部慎之助前監督が球団に復帰へ",
+      "text": "陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 13:39:20 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96791/20261224de96791_E0000308711_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 20:07:56 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97176/20261224de97176_E0000003804_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "民改 長妻元厚労相らが離党届を提出 立民に復党へ",
+      "text": "京成電鉄 押上線の脱線事故 “25日か26日中の運転再開目指す”",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 12:40:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96747/20261224de96747_E0000308521_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 21:07:53 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96565/20261224de96565_E0000311025_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "日産 ホンダから資本提携の打診受ける トヨタも提携打診",
+      "text": "海上保安庁 「航海日当」不正受給で船長ら152人を刑事告発",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 14:09:18 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96761/20261224de96761_E0000308655_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 00:09:47 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97221/20261224de97221_E0000311808_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "菅野智之投手が3年ぶりに巨人復帰へ",
+      "text": "アイリスオーヤマ 不正アクセスでの情報漏えい 約875万人分か",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 13:14:13 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96780/20261224de96780_E0000308681_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 22:54:31 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97213/20261224de97213_E0000311768_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "名古屋 強盗事件の逃走車両を運転か 偽造ナンバー容疑 1人逮捕",
+      "text": "ネパール土石流 541人の不明者を死亡認定 死者4400人を超える",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 15:42:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96852/20261224de96852_E0000308095_1_l.jpg"
+      "time": "Thu, 24 Dec 2026 23:50:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97215/20261224de97215_E0000311772_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "“ルフィ”広域強盗事件 渡邉被告 死刑判決を不服として控訴",
+      "text": "麻生コンクリート工業 不正生コンはマンションの主要構造にも",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 16:04:09 +0900"
+      "time": "Thu, 24 Dec 2026 22:41:05 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "京成電鉄脱線事故 脱線車両を切断して運び出す方針 影響続く",
+      "text": "福岡県海外活動 県職員が委託先JTBに2社分の見積書送付を依頼",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 13:52:06 +0900"
+      "time": "Thu, 24 Dec 2026 22:46:01 +0900"
     }
   ]
 }
