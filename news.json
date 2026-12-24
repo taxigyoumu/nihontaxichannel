@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-25 00:23",
+  "updated_at": "2026-12-25 05:46",
   "has_alert": false,
   "items": [
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ",
+      "source": "NHK",
+      "time": "Fri, 25 Dec 2026 05:06:04 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97242/20261224de97242_E0000311839_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "来年度予算案きょう閣議決定へ 一般会計は151.7兆円程度",
+      "source": "NHK",
+      "time": "Fri, 25 Dec 2026 04:58:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97225/20261224de97225_E0000311787_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "福岡県海外活動 県職員が委託先JTBに2社分の見積書送付を依頼",
+      "source": "NHK",
+      "time": "Thu, 24 Dec 2026 22:46:01 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97208/20261224de97208_E0000311752_1_l.jpg"
+    },
     {
       "category": "news",
       "label": "ニュース",
@@ -9,14 +33,6 @@
       "source": "NHK",
       "time": "Thu, 24 Dec 2026 20:07:56 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97176/20261224de97176_E0000003804_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "京成電鉄 押上線の脱線事故 “25日か26日中の運転再開目指す”",
-      "source": "NHK",
-      "time": "Thu, 24 Dec 2026 21:07:53 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de96565/20261224de96565_E0000311025_1_l.jpg"
     },
     {
       "category": "news",
@@ -29,32 +45,16 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "アイリスオーヤマ 不正アクセスでの情報漏えい 約875万人分か",
+      "text": "関文科相めぐり 国会閉会後も与野党から発言相次ぐ",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 22:54:31 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97213/20261224de97213_E0000311768_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 05:10:49 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ネパール土石流 541人の不明者を死亡認定 死者4400人を超える",
+      "text": "麻生コンクリート工業“複数従業員が不正行為認識”と回答",
       "source": "NHK",
-      "time": "Thu, 24 Dec 2026 23:50:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97215/20261224de97215_E0000311772_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "麻生コンクリート工業 不正生コンはマンションの主要構造にも",
-      "source": "NHK",
-      "time": "Thu, 24 Dec 2026 22:41:05 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "福岡県海外活動 県職員が委託先JTBに2社分の見積書送付を依頼",
-      "source": "NHK",
-      "time": "Thu, 24 Dec 2026 22:46:01 +0900"
+      "time": "Fri, 25 Dec 2026 00:20:58 +0900"
     }
   ]
 }
