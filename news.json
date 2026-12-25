@@ -1,41 +1,29 @@
 {
-  "updated_at": "2026-12-26 00:27",
+  "updated_at": "2026-12-26 05:45",
   "has_alert": true,
   "items": [
     {
       "category": "weather",
       "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷に注意してください。",
+      "text": "【岐阜県気象解説情報（大雪）】岐阜県では、２７日夜遅くにかけて、山地を中心に大雪となり、平地でも積雪となる所があるでしょう。大雪や路面凍結による交通障害に注意・警戒してください。",
       "source": "岐阜地方気象台",
-      "time": "2026-12-25T14:24:51Z"
+      "time": "2026-12-25T20:21:34Z"
     },
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-25T14:24:51Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "年末年始の帰省ラッシュ26日から 混雑の見通しは",
+      "source": "NHK",
+      "time": "Sat, 26 Dec 2026 05:08:47 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97894/20261225de97894_E0000316289_1_l.jpg"
     },
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-25T14:16:34Z"
-    },
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-25T14:16:34Z"
-    },
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県雷・着雪注意報】岐阜県では、落雷に注意してください。飛騨地方では、電線等への着雪に注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-25T14:16:23Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針",
+      "source": "NHK",
+      "time": "Sat, 26 Dec 2026 05:02:56 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97912/20261225de97912_E0000316298_1_l.jpg"
     },
     {
       "category": "news",
@@ -48,48 +36,32 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【専門家QA】なぜ大雪に？年末年始に気をつけることは？",
+      "text": "来年度予算案決定 成長実現できるか実効性が焦点に",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 21:11:09 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97879/20261225de97879_E0000315872_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 05:07:18 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97903/20261225de97903_E0000003932_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
+      "text": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 20:18:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97443/20261225de97443_E0000315339_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 05:33:19 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97911/20261225de97911_E0000316290_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "陸自隊員死亡事件 「私的訓練」後に貸し会議室を予約か",
+      "text": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 19:03:26 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97817/20261225de97817_E0000314995_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 01:10:03 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】",
+      "text": "「クリスマス停戦」まもなく終了 激しい戦闘の再開懸念も",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 22:54:02 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97397/20261225de97397_E0000313425_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
-      "source": "NHK",
-      "time": "Fri, 25 Dec 2026 19:10:32 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず",
-      "source": "NHK",
-      "time": "Fri, 25 Dec 2026 23:25:29 +0900"
+      "time": "Sat, 26 Dec 2026 05:01:30 +0900"
     }
   ]
 }
