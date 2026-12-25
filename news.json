@@ -1,95 +1,60 @@
 {
-  "updated_at": "2026-12-25 10:02",
-  "has_alert": true,
+  "updated_at": "2026-12-25 16:53",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２５日０８時００分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-24T23:08:36Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２５日０８時００分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-24T23:05:07Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源に関する情報】きょう２５日０８時００分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-24T23:03:21Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震度速報】２５日０８時００分ころ、地震による強い揺れを感じました。震度３以上が観測された地域をお知らせします。",
-      "source": "気象庁",
-      "time": "2026-12-24T23:03:06Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震度速報】２５日０８時００分ころ、地震による強い揺れを感じました。震度３以上が観測された地域をお知らせします。",
-      "source": "気象庁",
-      "time": "2026-12-24T23:02:06Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "【更新】マイナポータル不正アクセス 約30万人分 情報漏えいか",
+      "source": "NHK",
+      "time": "Fri, 25 Dec 2026 16:24:12 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97443/20261225de97443_E0000313133_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "アンソロピック 社内のAIチームが数十万稼働 人間の監視困難に",
+      "text": "運転士の居眠り相次ぐJR東日本に再発防止策検討を指導 国交省",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 09:07:33 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97284/20261225de97284_E0000312182_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 16:49:38 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97630/20261225de97630_E0000313360_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "来年度予算案を閣議決定 総額151兆6587億円 過去最大",
+      "text": "後発地震注意情報 期間終了前に防災庁と気象庁が会見へ 17時～",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 09:26:23 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97287/20261225de97287_E0000312205_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 16:50:09 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97241/20261224de97241_E0000311841_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "オランダの裁判所 メタに「スマートグラス」販売禁止の判断",
+      "text": "東大総長選考 大学が検証結果を公表「不当な事実認められず」",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 07:20:24 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97270/20261225de97270_E0000311986_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 16:04:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97572/20261225de97572_E0000313261_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "京成電鉄脱線事故“25日か26日の運転再開目指す”始発取りやめ",
+      "text": "入管収容中に死亡女性の裁判 国が控訴“審理尽くす”山下法相",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 05:06:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97242/20261224de97242_E0000311839_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 16:22:10 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97512/20261225de97512_E0000313191_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "麻生コンクリート工業“複数従業員が不正行為認識”と回答",
+      "text": "来年度予算案 閣議決定 総額151兆6587億円 過去最大",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 00:20:58 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97232/20261224de97232_E0000311829_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 16:28:49 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "腕時計業者強盗事件 車内に警棒 現金は見つからず 名古屋",
+      "text": "【曲順一覧】NHK紅白歌合戦の曲順発表 紅白それぞれ最後は…",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 06:02:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "陸自隊員死亡事件 防衛省特別防衛監察 最初の報告の概要判明",
-      "source": "NHK",
-      "time": "Thu, 24 Dec 2026 20:07:56 +0900"
+      "time": "Fri, 25 Dec 2026 13:00:09 +0900"
     }
   ]
 }
