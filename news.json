@@ -1,60 +1,95 @@
 {
-  "updated_at": "2026-12-25 16:53",
-  "has_alert": false,
+  "updated_at": "2026-12-26 00:27",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "【更新】マイナポータル不正アクセス 約30万人分 情報漏えいか",
-      "source": "NHK",
-      "time": "Fri, 25 Dec 2026 16:24:12 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97443/20261225de97443_E0000313133_1_l.jpg"
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-25T14:24:51Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-25T14:24:51Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-25T14:16:34Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-25T14:16:34Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県雷・着雪注意報】岐阜県では、落雷に注意してください。飛騨地方では、電線等への着雪に注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-25T14:16:23Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "運転士の居眠り相次ぐJR東日本に再発防止策検討を指導 国交省",
+      "text": "【大雪のおそれ】北～西日本の日本海側中心 すでに交通影響も",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 16:49:38 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97630/20261225de97630_E0000313360_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 19:53:27 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97329/20261225de97329_E0000314279_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "後発地震注意情報 期間終了前に防災庁と気象庁が会見へ 17時～",
+      "text": "【専門家QA】なぜ大雪に？年末年始に気をつけることは？",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 16:50:09 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261224de97241/20261224de97241_E0000311841_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 21:11:09 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97879/20261225de97879_E0000315872_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "東大総長選考 大学が検証結果を公表「不当な事実認められず」",
+      "text": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 16:04:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97572/20261225de97572_E0000313261_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 20:18:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97443/20261225de97443_E0000315339_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "入管収容中に死亡女性の裁判 国が控訴“審理尽くす”山下法相",
+      "text": "陸自隊員死亡事件 「私的訓練」後に貸し会議室を予約か",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 16:22:10 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97512/20261225de97512_E0000313191_1_l.jpg"
+      "time": "Fri, 25 Dec 2026 19:03:26 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97817/20261225de97817_E0000314995_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "来年度予算案 閣議決定 総額151兆6587億円 過去最大",
+      "text": "小泉防衛相 “隊員死亡事案は直接報告を指示”【会見詳細】",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 16:28:49 +0900"
+      "time": "Fri, 25 Dec 2026 22:54:02 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97397/20261225de97397_E0000313425_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【曲順一覧】NHK紅白歌合戦の曲順発表 紅白それぞれ最後は…",
+      "text": "来年度予算案 閣議決定 総額151兆6587億円 過去最大【詳しく】",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 13:00:09 +0900"
+      "time": "Fri, 25 Dec 2026 19:10:32 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "港区の認可外施設で8月に乳児死亡 国が定めた調査を区が行わず",
+      "source": "NHK",
+      "time": "Fri, 25 Dec 2026 23:25:29 +0900"
     }
   ]
 }
