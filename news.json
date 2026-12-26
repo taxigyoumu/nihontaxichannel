@@ -1,21 +1,37 @@
 {
-  "updated_at": "2026-12-26 05:45",
+  "updated_at": "2026-12-26 09:52",
   "has_alert": true,
   "items": [
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象解説情報（大雪）】岐阜県では、２７日夜遅くにかけて、山地を中心に大雪となり、平地でも積雪となる所があるでしょう。大雪や路面凍結による交通障害に注意・警戒してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-25T20:21:34Z"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】２６日０９時３２分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-26T00:34:44Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "年末年始の帰省ラッシュ26日から 混雑の見通しは",
+      "text": "あすにかけて日本海側中心に大雪のおそれ 交通への影響警戒を",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 05:08:47 +0900",
+      "time": "Sat, 26 Dec 2026 06:31:01 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97921/20261226de97921_E0000316320_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "きょうから年末年始の帰省ラッシュ 混雑の見通しは",
+      "source": "NHK",
+      "time": "Sat, 26 Dec 2026 05:08:00 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97894/20261225de97894_E0000316289_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "【動画】この週末の天気は 気象予報士が解説",
+      "source": "NHK",
+      "time": "Sat, 26 Dec 2026 07:24:47 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97940/20261226de97940_E0000316396_1_l.jpg"
     },
     {
       "category": "news",
@@ -28,40 +44,24 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【大雪のおそれ】北～西日本の日本海側中心 すでに交通影響も",
+      "text": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
       "source": "NHK",
-      "time": "Fri, 25 Dec 2026 19:53:27 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97329/20261225de97329_E0000314279_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 06:36:15 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97945/20261226de97945_E0000316327_2_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "来年度予算案決定 成長実現できるか実効性が焦点に",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 05:07:18 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97903/20261225de97903_E0000003932_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 05:07:18 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "来年度予算案 与党“年度内成立目指す”野党“内容精査を”",
+      "text": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 05:33:19 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97911/20261225de97911_E0000316290_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
-      "source": "NHK",
-      "time": "Sat, 26 Dec 2026 01:10:03 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "「クリスマス停戦」まもなく終了 激しい戦闘の再開懸念も",
-      "source": "NHK",
-      "time": "Sat, 26 Dec 2026 05:01:30 +0900"
+      "time": "Fri, 25 Dec 2026 20:18:00 +0900"
     }
   ]
 }
