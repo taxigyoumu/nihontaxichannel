@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-12-26 09:52",
-  "has_alert": true,
+  "updated_at": "2026-12-26 15:57",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２６日０９時３２分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-26T00:34:44Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "脱線事故の京成電鉄押上線 3日ぶり 全線運転再開",
+      "source": "NHK",
+      "time": "Sat, 26 Dec 2026 15:29:36 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98011/20261226de98011_E0000316922_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "あすにかけて日本海側中心に大雪のおそれ 交通への影響警戒を",
+      "text": "鳥取で短時間大雪 日本海側で積雪急増のおそれ 立往生など警戒",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 06:31:01 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97921/20261226de97921_E0000316320_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 15:00:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97921/20261226de97921_E0000316913_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "きょうから年末年始の帰省ラッシュ 混雑の見通しは",
+      "text": "帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 05:08:00 +0900",
+      "time": "Sat, 26 Dec 2026 11:36:00 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97894/20261225de97894_E0000316289_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【動画】この週末の天気は 気象予報士が解説",
+      "text": "北海道 幕別町で除雪車にはねられ80代女性死亡 雪かき中か",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 07:24:47 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97940/20261226de97940_E0000316396_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 12:42:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98062/20261226de98062_E0000316797_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針",
+      "text": "名古屋 同じ依頼人翌日にも取り引き指定３日連続で強盗計画か",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 05:02:56 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261225de97912/20261225de97912_E0000316298_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 12:10:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98042/20261226de98042_E0000316645_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "富士山と米レーニア山 両国立公園が初の姉妹提携へ",
+      "source": "NHK",
+      "time": "Sat, 26 Dec 2026 11:47:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "フィンランド大統領“領空侵入はロシア巡航ミサイルの可能性”",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 06:36:15 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97945/20261226de97945_E0000316327_2_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "来年度予算案決定 成長実現できるか実効性が焦点に",
-      "source": "NHK",
-      "time": "Sat, 26 Dec 2026 05:07:18 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
-      "source": "NHK",
-      "time": "Fri, 25 Dec 2026 20:18:00 +0900"
+      "time": "Sat, 26 Dec 2026 06:36:00 +0900"
     }
   ]
 }
