@@ -1,22 +1,30 @@
 {
-  "updated_at": "2026-12-26 22:59",
+  "updated_at": "2026-12-27 03:44",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "日本海側で大雪27日にかけ積雪さらに増えるか 交通影響警戒",
+      "text": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 21:39:16 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97921/20261226de97921_E0000317368_1_l.jpg"
+      "time": "Sun, 27 Dec 2026 02:30:09 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98348/20261227de98348_E0000317759_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "空の便204便欠航 北海道内鉄道 広範囲で運転見合わせ",
+      "text": "【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 21:31:00 +0900",
+      "time": "Sat, 26 Dec 2026 23:22:00 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98176/20261226de98176_E0000317625_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 00:26:43 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97921/20261226de97921_E0000317728_1_l.jpg"
     },
     {
       "category": "news",
@@ -29,32 +37,24 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【動画】大雪の見通し 注意点は 気象予報士が解説（26日21時）",
+      "text": "【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 22:40:47 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98285/20261226de98285_E0000317677_1_l.jpg"
+      "time": "Sun, 27 Dec 2026 02:17:32 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98299/20261226de98299_E0000317747_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "フィギュア全日本選手権 中井亜美が初優勝 女子シングル",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 22:04:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98272/20261226de98272_E0000317604_1_l.jpg"
+      "time": "Sat, 26 Dec 2026 22:04:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "レスリング全日本選手権 清岡もえが階級3連覇",
+      "text": "レスリング全日本選手権 清岡もえが女子53キロ級で3連覇",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 22:39:25 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "脱線事故の京成電鉄押上線 3日ぶり 全線運転再開",
-      "source": "NHK",
-      "time": "Sat, 26 Dec 2026 15:29:00 +0900"
+      "time": "Sun, 27 Dec 2026 03:28:00 +0900"
     }
   ]
 }
