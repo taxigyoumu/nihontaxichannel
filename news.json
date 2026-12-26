@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-27 03:44",
-  "has_alert": false,
+  "updated_at": "2026-12-27 07:37",
+  "has_alert": true,
   "items": [
+    {
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】２７日０６時０６分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-26T21:11:14Z"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 06:03:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98358/20261227de98358_E0000317789_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 05:00:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98352/20261227de98352_E0000317767_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 05:22:20 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98338/20261227de98338_E0000317763_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "福岡県議会 原口議員と松本議員への辞職勧告決議案提出へ",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 06:06:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98336/20261227de98336_E0000317819_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 04:26:36 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98357/20261227de98357_E0000317781_1_l.jpg"
+    },
     {
       "category": "news",
       "label": "ニュース",
       "text": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 02:30:09 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98348/20261227de98348_E0000317759_1_l.jpg"
+      "time": "Sun, 27 Dec 2026 05:14:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【交通影響】空の便204便欠航 北海道の鉄道 運休や大幅な遅れ",
+      "text": "JR横須賀線 大船～逗子の上下線で運転見合わせ",
       "source": "NHK",
-      "time": "Sat, 26 Dec 2026 23:22:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98176/20261226de98176_E0000317625_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "日本海側で大雪 27日にかけ積雪増える見込み 交通影響に警戒",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 00:26:43 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de97921/20261226de97921_E0000317728_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "新潟 湯沢町 側溝で男児死亡 横浜の3歳の園児と確認",
-      "source": "NHK",
-      "time": "Sat, 26 Dec 2026 21:06:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98240/20261226de98240_E0000317596_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "【大雪 車の注意点】「厚さ数cmの圧雪路面でスタックおそれ」",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 02:17:32 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261226de98299/20261226de98299_E0000317747_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "フィギュア全日本選手権 中井亜美が初優勝 女子シングル",
-      "source": "NHK",
-      "time": "Sat, 26 Dec 2026 22:04:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "レスリング全日本選手権 清岡もえが女子53キロ級で3連覇",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 03:28:00 +0900"
+      "time": "Sun, 27 Dec 2026 07:33:53 +0900"
     }
   ]
 }
