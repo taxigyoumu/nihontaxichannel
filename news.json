@@ -1,21 +1,38 @@
 {
-  "updated_at": "2026-12-27 07:37",
-  "has_alert": true,
+  "updated_at": "2026-12-27 11:13",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２７日０６時０６分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-26T21:11:14Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "北海道 住宅兼新聞販売店など5棟焼ける火事 5人と連絡取れず",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 09:59:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98430/20261227de98430_E0000318073_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【大雪情報】東・西日本の日本海側 大雪おそれ 交通影響に警戒",
+      "text": "マンション外壁に路線バスが突っ込む けが人複数か 神戸",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 06:03:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98358/20261227de98358_E0000317789_1_l.jpg"
+      "time": "Sun, 27 Dec 2026 10:50:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98440/20261227de98440_E0000003880_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "【大雪情報】東～西日本の日本海側 大雪おそれ 交通影響に警戒",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 10:31:25 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98358/20261227de98358_E0000318007_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "【交通影響】北海道や関西の鉄道 運休や遅れ続く",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 07:37:29 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98377/20261227de98377_E0000317885_1_l.jpg"
     },
     {
       "category": "news",
@@ -30,38 +47,14 @@
       "label": "ニュース",
       "text": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 05:22:20 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98338/20261227de98338_E0000317763_1_l.jpg"
+      "time": "Sun, 27 Dec 2026 05:22:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "福岡県議会 原口議員と松本議員への辞職勧告決議案提出へ",
+      "text": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 06:06:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98336/20261227de98336_E0000317819_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "福島 いわき 住宅火災で2人死亡 70代兄弟と連絡取れず",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 04:26:36 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98357/20261227de98357_E0000317781_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "大雪の影響 新千歳空港では便が欠航の利用客らが一夜過ごす",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 05:14:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "JR横須賀線 大船～逗子の上下線で運転見合わせ",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 07:33:53 +0900"
+      "time": "Sun, 27 Dec 2026 08:13:00 +0900"
     }
   ]
 }
