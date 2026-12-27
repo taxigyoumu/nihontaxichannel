@@ -1,60 +1,60 @@
 {
-  "updated_at": "2026-12-27 11:13",
+  "updated_at": "2026-12-27 18:10",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北海道 住宅兼新聞販売店など5棟焼ける火事 5人と連絡取れず",
+      "text": "【大雪情報】東～西日本の日本海側 交通影響に引き続き警戒を",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 09:59:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98430/20261227de98430_E0000318073_1_l.jpg"
+      "time": "Sun, 27 Dec 2026 15:27:36 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98358/20261227de98358_E0000318197_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "マンション外壁に路線バスが突っ込む けが人複数か 神戸",
+      "text": "【大雪】交通影響 北海道や関西の鉄道 運休や遅れ続く",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 10:50:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98440/20261227de98440_E0000003880_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "【大雪情報】東～西日本の日本海側 大雪おそれ 交通影響に警戒",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 10:31:25 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98358/20261227de98358_E0000318007_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "【交通影響】北海道や関西の鉄道 運休や遅れ続く",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 07:37:29 +0900",
+      "time": "Sun, 27 Dec 2026 11:42:51 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98377/20261227de98377_E0000317885_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "新潟 湯沢町 側溝で3歳男児見つかり死亡 雪遊び後行方分からず",
+      "text": "能登半島地震3年 深刻な介護の人手不足 石川 奥能登地域",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 05:00:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98352/20261227de98352_E0000317767_1_l.jpg"
+      "time": "Sun, 27 Dec 2026 16:59:36 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98478/20261227de98478_E0000318403_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "名古屋連続強盗 「1億円以上持参を」やりとり詳細明らかに",
+      "text": "北海道で火事 5人と連絡取れず 現場で2人遺体見つかる 岩内町",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 05:22:00 +0900"
+      "time": "Sun, 27 Dec 2026 12:08:58 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98430/20261227de98430_E0000318185_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "石川 能登 観光客地震前の6割 和倉温泉が温泉街の魅力向上模索",
+      "text": "有馬記念 クロワデュノールが優勝 G1レース5勝目 競馬",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 08:13:00 +0900"
+      "time": "Sun, 27 Dec 2026 17:12:43 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98558/20261227de98558_E0000318434_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "【新年を前に各地では】干支の引き継ぎ式 餅つき大会",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 16:12:39 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "シカが橋の柵に挟まりレスキュー隊が救助 けが人なし 静岡",
+      "source": "NHK",
+      "time": "Sun, 27 Dec 2026 17:46:48 +0900"
     }
   ]
 }
