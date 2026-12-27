@@ -702,7 +702,7 @@ for(var i=0;i<65;i++){
             酒酔いのお客様など、電話でのやり取りだけでは詳細な指示を正確に把握できないケースも多いため、現場での乗務員間の確認が料金トラブルやお客様対応トラブルの防止に直結します。台数口配車を受けた際は、必ず現場で他車の乗務員と確認を行ってください。
           </div>
         </div>
-        <!-- ④-0 11月度の事故の導入（2026/11/24 一新） -->
+        <!-- ④-0 12月度の事故の導入（2026/12/28 一新） -->
         <style>
           .nc-card{position:absolute;inset:0;opacity:0;transition:opacity .5s ease;pointer-events:none;overflow:hidden;padding:14px 20px;display:flex;flex-direction:column;justify-content:center;gap:9px;}
           .nc-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
@@ -724,62 +724,83 @@ for(var i=0;i<65;i++){
         <div class="ev-slot nc-card" id="ev-jiko-intro">
           <div class="nc-head">
             <span class="nc-tag" style="background:#e52020;animation:blink 1.4s step-start infinite;">注意喚起</span>
-            <span class="nc-lead">11月度（10月19日〜11月20日）当社の事故</span>
+            <span class="nc-lead">12月度（11月21日〜12月18日）当社の事故</span>
           </div>
-          <div class="nc-title">自分に原因のある事故が <span style="color:#d01818;">21件</span></div>
+          <div class="nc-title">自分に原因のある事故が <span style="color:#d01818;">22件</span>、うち人身 <span style="color:#d01818;">3件</span></div>
           <div class="nc-grid">
-            <div class="nc-item" style="border-color:#d01818;"><span class="nc-num" style="background:#d01818;">14</span><div><div class="nc-it">動かない物にぶつけた</div><div class="nc-is">縁石・ブロック・塀・電柱・看板など</div></div></div>
-            <div class="nc-item"><span class="nc-num" style="background:#3a4552;">3</span><div><div class="nc-it">出会い頭</div><div class="nc-is">脇道・合流から出てきた車と</div></div></div>
-            <div class="nc-item"><span class="nc-num" style="background:#3a4552;">1</span><div><div class="nc-it">バイクが転倒</div><div class="nc-is">ぶつかっていなくても事故になる</div></div></div>
-            <div class="nc-item"><span class="nc-num" style="background:#3a4552;">3</span><div><div class="nc-it">その他</div><div class="nc-is">駐車場内・バックでの接触、脱輪</div></div></div>
+            <div class="nc-item"><span class="nc-num" style="background:#3a4552;">13</span><div><div class="nc-it">動かない物にぶつけた</div><div class="nc-is">ブロック・縁石・石・壁など</div></div></div>
+            <div class="nc-item"><span class="nc-num" style="background:#3a4552;">6</span><div><div class="nc-it">車・自転車と</div><div class="nc-is">出会い頭2件（うち人身1件）、追突・車線変更・自転車・ミラー各1件</div></div></div>
+            <div class="nc-item" style="border-color:#d01818;"><span class="nc-num" style="background:#d01818;">2</span><div><div class="nc-it">歩行者・お客様がケガ</div><div class="nc-is">バック中の歩行者、走行中の車内</div></div></div>
+            <div class="nc-item"><span class="nc-num" style="background:#3a4552;">1</span><div><div class="nc-it">いつの間にか破損</div><div class="nc-is">乗務員からの報告がなく、あとで見つかった</div></div></div>
           </div>
-          <div class="nc-note" style="border-left:3px solid #d01818;">このあと実際の映像が2本流れます。<b style="color:var(--text-primary);">映像が止まったら「この先どうなるか」</b>を考えてください。そのあと図で解説します。</div>
+          <div class="nc-note" style="border-left:3px solid #d01818;">このあと実際の映像が3本流れます。<b style="color:var(--text-primary);">映像が止まったら「この先どうなるか」</b>を考えてください。そのあと図で解説します。</div>
         </div>
 
-        <!-- ④ 事故映像（11月度の2事例：movie17→19 連続再生 → 終了したら次のスロットへ。2026/11/24 一新）
+        <!-- ④ 事故映像（12月度の3事例：movie21→22→23 連続再生 → 終了したら次のスロットへ。2026/12/28 一新）
              各動画は「事故直前で静止コマ（9秒）」で終わる。静止に入ったら問いかけ→答えのテロップへ切替（data-q＝静止開始秒）。
-             前方カメラのみ切り出し（車内カメラ・お客様は映さない）、音声なし。事故の瞬間は使わない。 -->
+             前方カメラのみ（車内カメラ・お客様は映さない）、音声なし。事故の瞬間は使わない。 -->
         <div class="ev-slot" id="ev-accident" style="position:absolute;inset:0;opacity:0;transition:opacity .5s ease;pointer-events:none;background:#000;">
-          <video id="ev-accident-v1-el" data-q="6.0"
+          <video id="ev-accident-v1-el" data-q="7.0"
             muted playsinline preload="auto"
             style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;opacity:1;transition:opacity .3s ease;">
-            <source src="movie17.mp4" type="video/mp4">
+            <source src="movie21.mp4" type="video/mp4">
           </video>
-          <video id="ev-accident-v2-el" data-q="6.3"
+          <video id="ev-accident-v2-el" data-q="6.5"
             muted playsinline preload="auto"
             style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;opacity:0;transition:opacity .3s ease;">
-            <source src="movie19.mp4" type="video/mp4">
+            <source src="movie22.mp4" type="video/mp4">
+          </video>
+          <video id="ev-accident-v3-el" data-q="7.3"
+            muted playsinline preload="auto"
+            style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;opacity:0;transition:opacity .3s ease;">
+            <source src="movie23.mp4" type="video/mp4">
           </video>
           <!-- テロップ1 -->
           <div id="ev-accident-telop-1" class="ev-acc-telop" style="position:absolute;left:0;right:0;bottom:0;z-index:10;padding:10px 16px 12px;background:linear-gradient(0deg,rgba(0,0,0,.95) 0%,rgba(0,0,0,.72) 78%,transparent 100%);transition:opacity .3s ease;">
             <div style="display:flex;align-items:center;gap:9px;margin-bottom:5px;">
               <span style="background:#e52020;color:#fff;font-size:10px;font-weight:900;padding:2px 9px;border-radius:3px;letter-spacing:.07em;animation:blink 1.4s step-start infinite;">実際の事故映像</span>
-              <span style="font-size:11px;color:#ffb0b0;">11月4日　事例1　朝・市内の通りを直進（お客様4名乗車）</span>
+              <span style="font-size:11px;color:#ffb0b0;">12月1日　事例1　夕方・住宅街を直進（お客様乗車中）</span>
             </div>
             <div class="ev-acc-q" style="transition:opacity .3s ease;">
-              <div style="font-size:16px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">左の脇道、何か見えますか？</div>
+              <div style="font-size:16px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">右の塀のかげ、何か見えますか？</div>
               <div style="margin-top:5px;font-size:12px;color:#ffd9d9;">このあと、どんな危険が起きるか考えてみてください</div>
             </div>
             <div class="ev-acc-a" style="display:none;">
-              <div style="font-size:15px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">このあと：左の脇道から出てきた車と出会い頭に接触。お客様4名が乗っていました</div>
-              <div style="margin-top:7px;padding:7px 12px;background:rgba(229,32,32,.2);border-left:3px solid #e52020;border-radius:0 6px 6px 0;font-size:14px;font-weight:900;color:#fff;">脇道に車が見えたら「出てくるかも」でアクセルを離す</div>
-              <div style="margin-top:6px;font-size:11.5px;color:#ffd9d9;">相手側に「止まれ」があっても、止まってくれるとは限りません。</div>
+              <div style="font-size:15px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">このあと：右の私道から出てきた車と衝突。お客様が後席タブレットであごを打ちました</div>
+              <div style="margin-top:7px;padding:7px 12px;background:rgba(229,32,32,.2);border-left:3px solid #e52020;border-radius:0 6px 6px 0;font-size:14px;font-weight:900;color:#fff;">塀や生け垣で見えない所は「車が出てくるかも」で減速</div>
+              <div style="margin-top:6px;font-size:11.5px;color:#ffd9d9;">ベルトをしていれば、顔を打つことはありませんでした。発進前の声かけを必ず。</div>
             </div>
           </div>
           <!-- テロップ2 -->
           <div id="ev-accident-telop-2" class="ev-acc-telop" style="position:absolute;left:0;right:0;bottom:0;z-index:10;opacity:0;padding:10px 16px 12px;background:linear-gradient(0deg,rgba(0,0,0,.95) 0%,rgba(0,0,0,.72) 78%,transparent 100%);transition:opacity .3s ease;">
             <div style="display:flex;align-items:center;gap:9px;margin-bottom:5px;">
               <span style="background:#e52020;color:#fff;font-size:10px;font-weight:900;padding:2px 9px;border-radius:3px;letter-spacing:.07em;animation:blink 1.4s step-start infinite;">実際の事故映像</span>
-              <span style="font-size:11px;color:#ffb0b0;">11月14日　事例2　昼・お客様を乗せて駐車場から道路へ</span>
+              <span style="font-size:11px;color:#ffb0b0;">12月11日　事例2　朝・お迎えに向かって走行中</span>
             </div>
             <div class="ev-acc-q" style="transition:opacity .3s ease;">
-              <div style="font-size:16px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">駐車場から道路に出ます。何に気をつけますか？</div>
-              <div style="margin-top:5px;font-size:12px;color:#ffd9d9;">後半は、近くにいた別の車のカメラの映像です</div>
+              <div style="font-size:16px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">前の車のブレーキランプ、いつ気づきますか？</div>
+              <div style="margin-top:5px;font-size:12px;color:#ffd9d9;">このとき、運転手はどこを見ていたでしょうか</div>
             </div>
             <div class="ev-acc-a" style="display:none;">
-              <div style="font-size:15px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">このあと：道路を走ってきたバイクが、よけようとして転倒しました（車とは接触なし）</div>
-              <div style="margin-top:7px;padding:7px 12px;background:rgba(229,32,32,.2);border-left:3px solid #e52020;border-radius:0 6px 6px 0;font-size:14px;font-weight:900;color:#fff;">出口では一度止まる。左右を2回見てから、鼻先を少しずつ</div>
-              <div style="margin-top:6px;font-size:11.5px;color:#ffd9d9;">ぶつからなくても、相手が転べば事故です（非接触事故）。</div>
+              <div style="font-size:15px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">このあと：止まっていた前の車に追突。運転手はスマホを操作していました</div>
+              <div style="margin-top:7px;padding:7px 12px;background:rgba(229,32,32,.2);border-left:3px solid #e52020;border-radius:0 6px 6px 0;font-size:14px;font-weight:900;color:#fff;">走行中はスマホ・端末を見ない。確認は止まってから</div>
+              <div style="margin-top:6px;font-size:11.5px;color:#ffd9d9;">ブレーキランプはずっと見えていました。前を見ていれば止まれた事故です。</div>
+            </div>
+          </div>
+          <!-- テロップ3 -->
+          <div id="ev-accident-telop-3" class="ev-acc-telop" style="position:absolute;left:0;right:0;bottom:0;z-index:10;opacity:0;padding:10px 16px 12px;background:linear-gradient(0deg,rgba(0,0,0,.95) 0%,rgba(0,0,0,.72) 78%,transparent 100%);transition:opacity .3s ease;">
+            <div style="display:flex;align-items:center;gap:9px;margin-bottom:5px;">
+              <span style="background:#e52020;color:#fff;font-size:10px;font-weight:900;padding:2px 9px;border-radius:3px;letter-spacing:.07em;animation:blink 1.4s step-start infinite;">実際の事故映像</span>
+              <span style="font-size:11px;color:#ffb0b0;">12月14日　事例3　昼・交差点に近づく</span>
+            </div>
+            <div class="ev-acc-q" style="transition:opacity .3s ease;">
+              <div style="font-size:16px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">この交差点、あなたならどうしますか？</div>
+              <div style="margin-top:5px;font-size:12px;color:#ffd9d9;">赤い路面は「ここは危ない」の目印です</div>
+            </div>
+            <div class="ev-acc-a" style="display:none;">
+              <div style="font-size:15px;font-weight:900;color:#fff;line-height:1.3;text-shadow:0 2px 8px rgba(0,0,0,.9);">このあと：右から来た車と出会い頭に衝突。はずみで左のガードレールとフェンスにも</div>
+              <div style="margin-top:7px;padding:7px 12px;background:rgba(229,32,32,.2);border-left:3px solid #e52020;border-radius:0 6px 6px 0;font-size:14px;font-weight:900;color:#fff;">見通しの悪い交差点は、いつでも止まれる速さまで落とす</div>
+              <div style="margin-top:6px;font-size:11.5px;color:#ffd9d9;">衝突の前にブレーキを踏んでいませんでした。</div>
             </div>
           </div>
           <!-- 平面図＋解説（各映像の静止コマ後に表示。図はイメージ） -->
@@ -807,96 +828,84 @@ for(var i=0;i<65;i++){
             </defs>
           </svg>
 
-          <!-- 事例1 平面図（11/4 長住町・出会い頭） -->
+          <!-- 事例1 平面図（12/1 住宅街・出会い頭・人身） -->
           <div id="ev-accident-plan-1" class="ev-acc-plan">
             <div class="pl-fig">
-              <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid meet" font-family="sans-serif">
-                <rect x="0" y="0" width="300" height="300" fill="#1b232d"/>
-                <rect x="0" y="90" width="300" height="84" fill="#5b6470"/>
-                <line x1="0" y1="132" x2="300" y2="132" stroke="#ffd23f" stroke-width="2.5"/>
-                <rect x="118" y="174" width="44" height="126" fill="#5b6470"/>
-                <rect x="20" y="186" width="90" height="100" fill="#4a5360"/>
-                <text x="65" y="222" fill="#d6dde5" font-size="12" text-anchor="middle" font-weight="700">ビル</text>
-                <text x="65" y="240" fill="#ffb0b0" font-size="10" text-anchor="middle">（脇道の奥が</text>
-                <text x="65" y="254" fill="#ffb0b0" font-size="10" text-anchor="middle">見えにくい）</text>
-                <rect x="170" y="186" width="110" height="100" fill="#4a5360"/>
-                <text x="225" y="212" fill="#d6dde5" font-size="12" text-anchor="middle" font-weight="700">ビル</text>
-                <text x="140" y="296" fill="#d6dde5" font-size="9.5" text-anchor="middle">一方通行↑</text>
-                <polygon points="164,177 176,177 170,187" fill="#ff3030"/>
-                <text x="180" y="200" fill="#ff7070" font-size="10.5" font-weight="900">止まれ</text>
-                <path d="M228,155 L52,155" stroke="#ffd23f" stroke-width="3" fill="none" stroke-dasharray="6 4" marker-end="url(#pl-ar-y)"/>
-                <rect x="232" y="144" width="34" height="22" rx="4" fill="#ffd23f"/>
-                <text x="249" y="110" fill="#ffd23f" font-size="13" text-anchor="middle" font-weight="900">自車</text>
-                <text x="249" y="125" fill="#ffd23f" font-size="10" text-anchor="middle">西へ直進・お客様4名</text>
-                <rect x="129" y="236" width="22" height="34" rx="4" fill="#ff5a5a"/>
-                <path d="M140,232 L140,178 Q140,160 118,158 L80,158" stroke="#ff5a5a" stroke-width="3" fill="none" marker-end="url(#pl-ar-r)"/>
-                <text x="225" y="250" fill="#ff5a5a" font-size="12" text-anchor="middle" font-weight="900">相手車</text>
-                <text x="225" y="265" fill="#ff5a5a" font-size="10" text-anchor="middle">脇道を北へ→左折</text>
-                <text x="135" y="164" fill="#ff3030" font-size="26" text-anchor="middle" font-weight="900">✕</text>
-                <text x="40" y="40" fill="#9aa6b2" font-size="12" text-anchor="middle">朝 8時半</text>
-                <text x="262" y="40" fill="#9aa6b2" font-size="11" text-anchor="middle">↑北</text>
-              </svg>
-              <div class="pl-cap">平面図（イメージ）　↑が北　✕＝接触したあたり</div>
+              <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid meet" font-family="sans-serif"><rect x="0" y="0" width="300" height="300" fill="#1b232d"/><rect x="100" y="0" width="70" height="300" fill="#5b6470"/><rect x="170" y="105" width="130" height="48" fill="#5b6470"/><rect x="170" y="153" width="8" height="147" fill="#e8edf2"/><rect x="170" y="153" width="120" height="8" fill="#e8edf2"/><text x="236" y="200" fill="#e8edf2" font-size="14" text-anchor="middle" font-weight="900">塀</text><text x="236" y="218" fill="#ffb0b0" font-size="11" text-anchor="middle">（奥が見えない）</text><rect x="30" y="20" width="62" height="270" fill="#2f5a3a"/><text x="61" y="150" fill="#d6dde5" font-size="11" text-anchor="middle">生け垣</text><rect x="119" y="236" width="22" height="34" rx="4" fill="#ffd23f"/><path d="M130,232 L130,160" stroke="#ffd23f" stroke-width="3" fill="none" stroke-dasharray="6 4" marker-end="url(#pl-ar-y)"/><text x="61" y="250" fill="#ffd23f" font-size="13" text-anchor="middle" font-weight="900">自車</text><text x="61" y="266" fill="#ffd23f" font-size="10" text-anchor="middle">お客様乗車中</text><rect x="236" y="112" width="34" height="22" rx="4" fill="#ff5a5a"/><path d="M232,123 L176,123" stroke="#ff5a5a" stroke-width="3" fill="none" marker-end="url(#pl-ar-r)"/><text x="240" y="86" fill="#ff5a5a" font-size="13" text-anchor="middle" font-weight="900">相手車</text><text x="240" y="99" fill="#ff5a5a" font-size="10" text-anchor="middle">私道から左折</text><text x="150" y="140" fill="#ff3030" font-size="26" text-anchor="middle" font-weight="900">✕</text><text x="50" y="14" fill="#9aa6b2" font-size="11" text-anchor="middle">夕方 4時半ごろ</text></svg>
+              <div class="pl-cap">平面図（イメージ）　✕＝衝突したあたり</div>
             </div>
             <div class="pl-txt">
-              <div class="pl-head"><span class="pl-tag">解説</span><span class="pl-date">事例1　11月4日　出会い頭</span></div>
-              <div class="pl-title">左の脇道から出てきた車と</div>
-              <div class="pl-row"><span class="pl-lab l-what">何が</span><span>朝、お客様4名を乗せて長住町の通りを西へ直進中。左の一方通行の脇道から出て左折してきた車と出会い頭に接触しました。</span></div>
-              <div class="pl-row"><span class="pl-lab l-why">なぜ</span><span>両側がビルで、脇道の奥が見えにくい場所。相手側に「止まれ」があると、つい「止まってくれるだろう」と思ってしまう。</span></div>
-              <div class="pl-row"><span class="pl-lab l-fix">防ぐ</span><span>脇道・交差点の手前はアクセルを離して左右を見る。車の鼻先が見えたら、すぐブレーキの準備。</span></div>
-              <div class="pl-key">「止まれ」は相手の標識。自分の車は自分で止める</div>
+              <div class="pl-head"><span class="pl-tag">解説</span><span class="pl-date">事例1　12月1日　出会い頭・人身</span></div>
+              <div class="pl-title">塀のかげから、車</div>
+              <div class="pl-row"><span class="pl-lab l-what">何が</span><span>お客様を乗せて住宅街を直進中、右の私道から左折で出てきた車と衝突。お客様は体が前に出て、後席タブレットであごを打ちました。</span></div>
+              <div class="pl-row"><span class="pl-lab l-why">なぜ</span><span>塀で私道の奥が見えない場所。通り慣れた住宅街だと「出てこないだろう」と思いやすい。</span></div>
+              <div class="pl-row"><span class="pl-lab l-fix">防ぐ</span><span>家が立ち並ぶ道は速度を落とす。発進前に「シートベルトのご着用をお願いいたします」。</span></div>
+              <div class="pl-key">見えない所からは「出てくるかも」</div>
             </div>
           </div>
 
-          <!-- 事例2 平面図（11/14 駐車場出口・バイク転倒） -->
+          <!-- 事例2 平面図（12/11 スマホ操作・追突） -->
           <div id="ev-accident-plan-2" class="ev-acc-plan">
             <div class="pl-fig">
-              <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid meet" font-family="sans-serif">
-                <rect x="0" y="0" width="300" height="300" fill="#1b232d"/>
-                <rect x="60" y="0" width="70" height="300" fill="#5b6470"/>
-                <line x1="95" y1="0" x2="95" y2="300" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 7"/>
-                <rect x="130" y="60" width="160" height="200" fill="#3a4552"/>
-                <text x="215" y="86" fill="#d6dde5" font-size="12" text-anchor="middle" font-weight="700">駐車場</text>
-                <rect x="150" y="100" width="22" height="34" fill="#6b7480"/><rect x="180" y="100" width="22" height="34" fill="#6b7480"/><rect x="210" y="100" width="22" height="34" fill="#6b7480"/><rect x="240" y="100" width="22" height="34" fill="#6b7480"/>
-                <text x="150" y="250" fill="#9aa6b2" font-size="10">出口</text>
-                <path d="M205,178 L150,178 Q112,180 112,214 L112,262" stroke="#ffd23f" stroke-width="3" fill="none" stroke-dasharray="6 4" marker-end="url(#pl-ar-y)"/>
-                <rect x="198" y="167" width="34" height="22" rx="4" fill="#ffd23f"/>
-                <text x="215" y="210" fill="#ffd23f" font-size="13" text-anchor="middle" font-weight="900">自車</text>
-                <text x="215" y="226" fill="#ffd23f" font-size="10" text-anchor="middle">道路に出て南へ</text>
-                <circle cx="112" cy="40" r="7" fill="#ff5a5a"/>
-                <path d="M112,50 L112,150" stroke="#ff5a5a" stroke-width="3" fill="none" marker-end="url(#pl-ar-r)"/>
-                <text x="40" y="46" fill="#ff5a5a" font-size="12" text-anchor="middle" font-weight="900">バイク</text>
-                <text x="40" y="62" fill="#ff5a5a" font-size="10" text-anchor="middle">北から南へ</text>
-                <text x="112" y="182" fill="#ff3030" font-size="26" text-anchor="middle" font-weight="900">✕</text>
-                <text x="40" y="170" fill="#ff9f1a" font-size="10.5" text-anchor="middle" font-weight="700">よけて</text>
-                <text x="40" y="184" fill="#ff9f1a" font-size="10.5" text-anchor="middle" font-weight="700">転倒</text>
-                <text x="262" y="40" fill="#9aa6b2" font-size="11" text-anchor="middle">↑北</text>
-                <text x="40" y="290" fill="#9aa6b2" font-size="11" text-anchor="middle">昼 2時すぎ</text>
-              </svg>
-              <div class="pl-cap">平面図（イメージ）　↑が北　✕＝バイクが転倒したあたり</div>
+              <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid meet" font-family="sans-serif"><rect x="0" y="0" width="300" height="300" fill="#1b232d"/><rect x="95" y="0" width="110" height="300" fill="#5b6470"/><line x1="150" y1="0" x2="150" y2="300" stroke="#fff" stroke-width="1.5" stroke-dasharray="8 7"/><rect x="111" y="70" width="24" height="38" rx="4" fill="#ff5a5a"/><text x="50" y="84" fill="#ff5a5a" font-size="13" text-anchor="middle" font-weight="900">前の車</text><text x="50" y="100" fill="#ff5a5a" font-size="11" text-anchor="middle">停車中</text><rect x="111" y="226" width="24" height="38" rx="4" fill="#ffd23f"/><path d="M123,222 L123,132" stroke="#ffd23f" stroke-width="3" fill="none" stroke-dasharray="6 4" marker-end="url(#pl-ar-y)"/><text x="50" y="240" fill="#ffd23f" font-size="13" text-anchor="middle" font-weight="900">自車</text><text x="50" y="256" fill="#ffd23f" font-size="11" text-anchor="middle">お迎えへ</text><text x="123" y="124" fill="#ff3030" font-size="26" text-anchor="middle" font-weight="900">✕</text><text x="252" y="170" fill="#fff" font-size="30" text-anchor="middle">📱</text><text x="252" y="196" fill="#ffb0b0" font-size="11" text-anchor="middle" font-weight="900">スマホと前を</text><text x="252" y="211" fill="#ffb0b0" font-size="11" text-anchor="middle" font-weight="900">交互に見ていた</text><text x="252" y="24" fill="#9aa6b2" font-size="11" text-anchor="middle">朝 9時半ごろ</text></svg>
+              <div class="pl-cap">平面図（イメージ）　✕＝追突したあたり</div>
             </div>
             <div class="pl-txt">
-              <div class="pl-head"><span class="pl-tag">解説</span><span class="pl-date">事例2　11月14日　非接触事故</span></div>
-              <div class="pl-title">駐車場から出たところへ、バイク</div>
-              <div class="pl-row"><span class="pl-lab l-what">何が</span><span>お客様を乗せて駐車場から道路へ出たところ、北から走ってきたバイクが、ぶつかる寸前で転倒しました。車同士の接触はありません。</span></div>
-              <div class="pl-row"><span class="pl-lab l-why">なぜ</span><span>バイクは車より小さく、遠くに見えてもすぐ近づく。道路を走る側からは、駐車場から出てくる車が分かりにくい。</span></div>
-              <div class="pl-row"><span class="pl-lab l-fix">防ぐ</span><span>出口の手前で一度止まる。左右を2回見て、鼻先を少しずつ出す。バイク・自転車が来たら先に行かせる。</span></div>
-              <div class="pl-key">ぶつからなくても事故。出口は「止まる・2回見る」</div>
+              <div class="pl-head"><span class="pl-tag">解説</span><span class="pl-date">事例2　12月11日　追突</span></div>
+              <div class="pl-title">スマホを見ていて、追突</div>
+              <div class="pl-row"><span class="pl-lab l-what">何が</span><span>お迎えに向かう途中、前の車が止まったことに気づくのが遅れて追突しました。相手の方にケガはありませんでした。</span></div>
+              <div class="pl-row"><span class="pl-lab l-why">なぜ</span><span>手元のスマホを操作し、前とスマホを交互に見ていた。気づいてブレーキを踏んだが、間に合わなかった。</span></div>
+              <div class="pl-row"><span class="pl-lab l-fix">防ぐ</span><span>スマホ・端末の画面は走行中に見ない。地図や場所の確認は、安全な所に止まってから。</span></div>
+              <div class="pl-key">「ちょっとだけ」の画面が、追突になる</div>
+            </div>
+          </div>
+
+          <!-- 事例3 平面図（12/14 交差点・出会い頭） -->
+          <div id="ev-accident-plan-3" class="ev-acc-plan">
+            <div class="pl-fig">
+              <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid meet" font-family="sans-serif"><rect x="0" y="0" width="300" height="300" fill="#1b232d"/><rect x="108" y="0" width="74" height="300" fill="#5b6470"/><rect x="0" y="104" width="300" height="74" fill="#5b6470"/><rect x="108" y="104" width="74" height="74" fill="#c23b4a"/><line x1="104" y1="20" x2="104" y2="100" stroke="#fff" stroke-width="4"/><text x="52" y="58" fill="#d6dde5" font-size="11" text-anchor="middle">ガードレール</text><text x="52" y="73" fill="#d6dde5" font-size="11" text-anchor="middle">フェンス</text><rect x="133" y="240" width="24" height="38" rx="4" fill="#ffd23f"/><path d="M145,236 L145,162" stroke="#ffd23f" stroke-width="3" fill="none" stroke-dasharray="6 4" marker-end="url(#pl-ar-y)"/><text x="62" y="254" fill="#ffd23f" font-size="13" text-anchor="middle" font-weight="900">自車</text><text x="62" y="270" fill="#ffd23f" font-size="10" text-anchor="middle">北へ直進</text><rect x="250" y="128" width="38" height="24" rx="4" fill="#ff5a5a"/><path d="M246,140 L176,140" stroke="#ff5a5a" stroke-width="3" fill="none" marker-end="url(#pl-ar-r)"/><text x="246" y="206" fill="#ff5a5a" font-size="13" text-anchor="middle" font-weight="900">相手車</text><text x="246" y="221" fill="#ff5a5a" font-size="10" text-anchor="middle">右から西へ</text><text x="158" y="150" fill="#ff3030" font-size="26" text-anchor="middle" font-weight="900">✕</text><text x="246" y="24" fill="#9aa6b2" font-size="11" text-anchor="middle">昼 12時半ごろ</text><text x="246" y="42" fill="#9aa6b2" font-size="11" text-anchor="middle">↑北</text></svg>
+              <div class="pl-cap">平面図（イメージ）　↑が北　✕＝衝突したあたり</div>
+            </div>
+            <div class="pl-txt">
+              <div class="pl-head"><span class="pl-tag">解説</span><span class="pl-date">事例3　12月14日　出会い頭</span></div>
+              <div class="pl-title">減速しないまま、交差点へ</div>
+              <div class="pl-row"><span class="pl-lab l-what">何が</span><span>北へ直進して交差点に入ったところ、右から来た車と衝突。はずみで左側のガードレールとフェンスにもぶつかりました。</span></div>
+              <div class="pl-row"><span class="pl-lab l-why">なぜ</span><span>交差点の手前で速度を落とさず、右の車に気づかないまま進入。ブレーキを踏んでいませんでした。</span></div>
+              <div class="pl-row"><span class="pl-lab l-fix">防ぐ</span><span>手前で先にブレーキ。いつでも止まれる速さまで落とし、左右を見てから進む。見えにくければ最徐行。</span></div>
+              <div class="pl-key">交差点は「先にブレーキ、それから確認」</div>
             </div>
           </div>
         </div>
 
-        <!-- ④-2 動かない物への事故 14件（2026/11/24 新設） -->
+        <!-- ④-1 バック中に歩行者と接触・人身（12/15。前方カメラに映らないため図のみ。2026/12/28 新設） -->
+        <div class="ev-slot" id="ev-koushin" style="position:absolute;inset:0;opacity:0;transition:opacity .5s ease;pointer-events:none;background:#10161e;">
+          <div id="ev-koushin-plan" class="ev-acc-plan" style="display:flex;">
+            <div class="pl-fig">
+              <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid meet" font-family="sans-serif"><rect x="0" y="0" width="300" height="300" fill="#1b232d"/><rect x="20" y="40" width="260" height="230" fill="#3a4552"/><text x="150" y="30" fill="#d6dde5" font-size="12" text-anchor="middle" font-weight="900">駐車場</text><rect x="226" y="60" width="50" height="190" fill="#4a5360"/><text x="251" y="158" fill="#d6dde5" font-size="11" text-anchor="middle">建物</text><rect x="150" y="140" width="46" height="28" rx="4" fill="#ffd23f"/><path d="M146,154 L104,154" stroke="#ffd23f" stroke-width="3" fill="none" stroke-dasharray="6 4" marker-end="url(#pl-ar-y)"/><text x="173" y="192" fill="#ffd23f" font-size="13" text-anchor="middle" font-weight="900">自車（バック）</text><circle cx="72" cy="146" r="8" fill="#ff5a5a"/><rect x="65" y="155" width="14" height="20" rx="5" fill="#ff5a5a"/><text x="72" y="124" fill="#ff5a5a" font-size="13" text-anchor="middle" font-weight="900">歩行者</text><text x="72" y="196" fill="#ff5a5a" font-size="10" text-anchor="middle">立ち止まって</text><text x="72" y="209" fill="#ff5a5a" font-size="10" text-anchor="middle">いた</text><text x="94" y="163" fill="#ff3030" font-size="26" text-anchor="middle" font-weight="900">✕</text><text x="62" y="60" fill="#9aa6b2" font-size="11" text-anchor="middle">午前 11時前</text></svg>
+              <div class="pl-cap">平面図（イメージ）　✕＝接触したあたり</div>
+            </div>
+            <div class="pl-txt">
+              <div class="pl-head"><span class="pl-tag">人身事故</span><span class="pl-date">12月15日　バック中・人身</span></div>
+              <div class="pl-title">後ろに、人が立っていた</div>
+              <div class="pl-row"><span class="pl-lab l-what">何が</span><span>病院の駐車場でバックしたところ、後ろで立ち止まっていた歩行者に接触。転倒して骨を折り、入院されました。</span></div>
+              <div class="pl-row"><span class="pl-lab l-why">なぜ</span><span>後ろの確認が足りず、人がいることに気づかなかった。動き出すと死角に入り、さらに見つけにくくなる。</span></div>
+              <div class="pl-row"><span class="pl-lab l-fix">防ぐ</span><span>動く前に、まわりをぐるっと確認。バックは目で直接見て、モニターも使い、ゆっくり。病院・お店は特に注意。</span></div>
+              <div class="pl-key">たった1回の確認不足が、人の暮らしを変えてしまう</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ④-2 動かない物への事故 13件（2026/12/28 更新） -->
         <div class="ev-slot nc-card" id="ev-ugokanai">
           <div class="nc-head">
             <span class="nc-tag" style="background:#d97706;">注意喚起</span>
-            <span class="nc-lead">11月度 自分に原因のある事故 21件のうち</span>
+            <span class="nc-lead">12月度 自分に原因のある事故 22件のうち</span>
           </div>
-          <div class="nc-title"><span style="color:#d97706;">14件</span>は「動かない物」にぶつけた事故</div>
+          <div class="nc-title"><span style="color:#d97706;">13件</span>は「動かない物」にぶつけた事故</div>
           <div style="display:flex;flex-direction:column;gap:6px;">
-            <div class="nc-bar"><span class="lab">ブロック・塀・コンクリート</span><span class="trk"><span class="fil" style="display:block;width:100%;background:#d97706;"></span></span><span class="val">7件</span></div>
-            <div class="nc-bar"><span class="lab">縁石</span><span class="trk"><span class="fil" style="display:block;width:57%;background:#d97706;"></span></span><span class="val">4件</span></div>
-            <div class="nc-bar"><span class="lab">電柱・看板・ガードレール</span><span class="trk"><span class="fil" style="display:block;width:43%;background:#d97706;"></span></span><span class="val">3件</span></div>
+            <div class="nc-bar"><span class="lab">ブロック・コンクリート</span><span class="trk"><span class="fil" style="display:block;width:100%;background:#d97706;"></span></span><span class="val">6件</span></div>
+            <div class="nc-bar"><span class="lab">縁石</span><span class="trk"><span class="fil" style="display:block;width:50%;background:#d97706;"></span></span><span class="val">3件</span></div>
+            <div class="nc-bar"><span class="lab">道路脇の石・土手・回収箱など</span><span class="trk"><span class="fil" style="display:block;width:67%;background:#d97706;"></span></span><span class="val">4件</span></div>
           </div>
           <div class="nc-grid" style="grid-template-columns:1fr 1fr 1fr;">
             <div class="nc-item" style="flex-direction:column;gap:3px;"><div class="nc-it">バックは目で見る</div><div class="nc-is">モニターだけに頼らない。見えない所は降りて確かめる</div></div>
@@ -953,7 +962,7 @@ for(var i=0;i<65;i++){
         </div>
 
         <div class="ev-slot" id="ev-belt-video" style="position:absolute;inset:0;opacity:0;transition:opacity .5s ease;pointer-events:none;background:#000;">
-          <video id="ev-belt-v-el" muted playsinline preload="auto"
+          <video id="ev-belt-v-el" muted playsinline preload="none"
             style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000;">
             <source src="movie20.mp4" type="video/mp4">
           </video>
@@ -1300,15 +1309,14 @@ for(var i=0;i<65;i++){
   var _isCampaign = (_now >= _campaignStart && _now <= _campaignEnd);
 
   var normalViews = [
-    { slot:'ev-belt-intro', icon:'🚨', title:'緊急通達',      sub:'シートベルトの声かけ',   dur:15000, video:null },
-    { slot:'ev-belt-video', icon:'🚨', title:'緊急通達 動画', sub:'実際の車内映像 ─ ブレーキの瞬間、お客様は', dur:70000, video:'ev-belt-v-el' },
-    { slot:'ev-belt-rule',  icon:'🚨', title:'緊急通達',      sub:'発進前に必ず声かけ',   dur:20000, video:null },
-    { slot:'ev-jiko-intro', icon:'⚠️', title:'注意喚起',      sub:'11月度の事故 21件から',   dur:15000, video:null },
-    { slot:'ev-accident',   icon:'🚨', title:'業務連絡 動画', sub:'事故映像 ─ 止まった場面で「この先」を考える → 図で解説', dur:80000, sequence:['ev-accident-v1-el','ev-accident-v2-el'] },
-    { slot:'ev-ugokanai',   icon:'⚠️', title:'注意喚起',      sub:'21件中14件が「動かない物」',   dur:20000, video:null },
+    { slot:'ev-jiko-intro', icon:'⚠️', title:'注意喚起',      sub:'12月度の事故 22件から',   dur:18000, video:null },
+    { slot:'ev-accident',   icon:'🚨', title:'業務連絡 動画', sub:'事故映像 ─ 止まった場面で「この先」を考える → 図で解説', dur:110000, sequence:['ev-accident-v1-el','ev-accident-v2-el','ev-accident-v3-el'] },
+    { slot:'ev-koushin',    icon:'🚨', title:'人身事故',      sub:'バック中に歩行者と接触',   dur:22000, video:null },
+    { slot:'ev-ugokanai',   icon:'⚠️', title:'注意喚起',      sub:'22件中13件が「動かない物」',   dur:20000, video:null },
     { slot:'ev-fuyu',       icon:'❄️', title:'冬の運転',      sub:'暗い・寒い・すべる',   dur:20000, video:null },
-    { slot:'ev-nenmatsu',   icon:'⚠️', title:'年末の事故防止', sub:'忙しい12月こそ急がない',   dur:20000, video:null }
-  ];
+    { slot:'ev-nenmatsu',   icon:'⚠️', title:'年末の事故防止', sub:'忙しい12月こそ急がない',   dur:20000, video:null, until:new Date(2026,11,31,23,59,59) }
+  ].filter(function(v){ return !v.until || _now <= v.until; });   // until を過ぎたら自動で外れる
+  // 緊急通達（シートベルト ev-belt-intro／ev-belt-video／ev-belt-rule）は 2026/12/28 の一新で外した。HTMLは残してある。
 
   var campaignViews = [
     { slot:'ev-cau1',  icon:'⚠️', title:'緊急注意喚起', sub:'8月度 事故多発 ─ 厳重注意',       dur:14000, video:null },
@@ -1388,7 +1396,7 @@ for(var i=0;i<65;i++){
   }
 
   // 事故映像シーケンス：1本目→2本目→…と順に再生し、最後の1本が終わったら次のスロットへ自動切替
-  var ACC_IDS = ['ev-accident-v1-el','ev-accident-v2-el'];
+  var ACC_IDS = ['ev-accident-v1-el','ev-accident-v2-el','ev-accident-v3-el'];
   var PLAN_MS = 15000;   // 平面図＋解説の表示時間
   var planTimer = null;
   function hideAccidentPlans(){
