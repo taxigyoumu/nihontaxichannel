@@ -1,28 +1,7 @@
 {
-  "updated_at": "2026-12-28 01:27",
-  "has_alert": true,
+  "updated_at": "2026-12-28 05:53",
+  "has_alert": false,
   "items": [
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２８日００時０３分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-27T15:06:52Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源に関する情報】きょう２８日００時０３分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-27T15:05:53Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震度速報】２８日００時０３分ころ、地震による強い揺れを感じました。震度３以上が観測された地域をお知らせします。",
-      "source": "気象庁",
-      "time": "2026-12-27T15:05:14Z"
-    },
     {
       "category": "news",
       "label": "ニュース",
@@ -34,48 +13,48 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮崎県知事選挙 2026 出口調査の結果は",
+      "text": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
       "source": "NHK",
-      "time": "Sun, 27 Dec 2026 20:46:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98490/20261227de98490_E0000318593_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 05:02:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98681/20261227de98681_E0000319144_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+      "source": "NHK",
+      "time": "Mon, 28 Dec 2026 05:05:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98686/20261227de98686_E0000319164_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "家族5人不明の火事 4人が遺体で発見 捜索再開へ 北海道 岩内町",
+      "source": "NHK",
+      "time": "Mon, 28 Dec 2026 05:49:04 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98690/20261227de98690_E0000319158_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+      "source": "NHK",
+      "time": "Mon, 28 Dec 2026 01:35:56 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98715/20261228de98715_E0000319165_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
+      "source": "NHK",
+      "time": "Mon, 28 Dec 2026 05:47:06 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 01:15:23 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98696/20261227de98696_E0000319159_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "韓国で中高生2000人以上がデモ 最高裁長官弾劾議案可決に抗議",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 18:43:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98616/20261227de98616_E0000318494_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "フィギュア 世界選手権代表に中井亜美 島田麻央 住吉りをん",
-      "source": "NHK",
-      "time": "Mon, 28 Dec 2026 00:16:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98701/20261227de98701_E0000319161_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "フィギュア全日本 ペア 長岡柚奈・森口澄士組が優勝",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 19:40:55 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "北海道で火事 家族5人と連絡取れず 焼け跡から4人遺体 岩内町",
-      "source": "NHK",
-      "time": "Sun, 27 Dec 2026 21:00:26 +0900"
+      "time": "Mon, 28 Dec 2026 01:15:23 +0900"
     }
   ]
 }
