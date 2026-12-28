@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-28 09:32",
-  "has_alert": false,
+  "updated_at": "2026-12-28 16:41",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "【更新中】関文科相 首相官邸へ 高市首相と今後の対応協議か",
-      "source": "NHK",
-      "time": "Mon, 28 Dec 2026 09:12:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98720/20261228de98720_E0000319493_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】２８日１５時３５分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-28T06:37:47Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "11月の鉱工業生産指数 前月を0.2％上回る",
+      "text": "アメリカがキューバ軍事施設など攻撃 トランプ大統領がSNS投稿",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 09:02:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98712/20261228de98712_E0000003827_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 16:35:39 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98953/20261228de98953_E0000320232_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "熊本地震発生から5か月 住まい確保できず年を越す被災者も",
+      "text": "【随時更新】関文科相が辞表提出 後任に高階恵美子氏が就任",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 05:05:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98686/20261227de98686_E0000319164_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 16:21:50 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98720/20261228de98720_E0000319496_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
+      "text": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 01:01:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98479/20261227de98479_E0000318962_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 16:01:14 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98730/20261228de98730_E0000319523_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "スキーキャンプで3歳児死亡 横浜の幼児教育施設が保護者説明会",
+      "text": "円相場 1ドル＝162円台半ば 7月介入以来の円安水準",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 01:35:56 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98715/20261228de98715_E0000319165_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 15:19:14 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98910/20261228de98910_E0000320193_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+      "text": "新潟 湯沢町 3歳男児死亡 宿舎に戻る200メートルの間に転落か",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 01:15:23 +0900"
+      "time": "Mon, 28 Dec 2026 15:24:17 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98907/20261228de98907_E0000320156_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
+      "text": "イオンネットスーパー 不正アクセスで利用一時停止",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 06:27:00 +0900"
+      "time": "Mon, 28 Dec 2026 14:55:04 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "“数千年～数万年の地形変化が短期間で発生” 能登半島地震3年",
+      "source": "NHK",
+      "time": "Mon, 28 Dec 2026 12:56:35 +0900"
     }
   ]
 }
