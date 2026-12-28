@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-12-28 16:41",
-  "has_alert": true,
+  "updated_at": "2026-12-29 03:30",
+  "has_alert": false,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２８日１５時３５分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-28T06:37:47Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "アメリカ キューバの軍事施設など攻撃 米大統領「完全な成功」",
+      "source": "NHK",
+      "time": "Tue, 29 Dec 2026 01:07:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98953/20261228de98953_E0000322025_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "アメリカがキューバ軍事施設など攻撃 トランプ大統領がSNS投稿",
+      "text": "キューバ外相 アメリカとの外交関係の断絶を表明",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 16:35:39 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98953/20261228de98953_E0000320232_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 23:27:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de99129/20261228de99129_E0000322026_2_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【随時更新】関文科相が辞表提出 後任に高階恵美子氏が就任",
+      "text": "外務省“渡航延期含め再検討を”米キューバ攻撃受け注意喚起",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 16:21:50 +0900",
+      "time": "Mon, 28 Dec 2026 23:46:21 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de99130/20261228de99130_E0000003834_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "米がキューバ攻撃 なぜ今？今後は？【専門家解説】",
+      "source": "NHK",
+      "time": "Mon, 28 Dec 2026 19:59:54 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98995/20261228de98995_E0000320283_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "関文科相が辞任 改造内閣で2人目 後任は高階恵美子氏",
+      "source": "NHK",
+      "time": "Mon, 28 Dec 2026 20:10:00 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98720/20261228de98720_E0000319496_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行",
+      "text": "キューバ攻撃でフェイク拡散 過去動画使った偽情報に注意を",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 16:01:14 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98730/20261228de98730_E0000319523_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 20:32:01 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "円相場 1ドル＝162円台半ば 7月介入以来の円安水準",
+      "text": "相模原殺傷事件の植松聖死刑囚ら2人 死刑執行 【詳しく】",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 15:19:14 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98910/20261228de98910_E0000320193_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "新潟 湯沢町 3歳男児死亡 宿舎に戻る200メートルの間に転落か",
-      "source": "NHK",
-      "time": "Mon, 28 Dec 2026 15:24:17 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98907/20261228de98907_E0000320156_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "イオンネットスーパー 不正アクセスで利用一時停止",
-      "source": "NHK",
-      "time": "Mon, 28 Dec 2026 14:55:04 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "“数千年～数万年の地形変化が短期間で発生” 能登半島地震3年",
-      "source": "NHK",
-      "time": "Mon, 28 Dec 2026 12:56:35 +0900"
+      "time": "Mon, 28 Dec 2026 20:07:00 +0900"
     }
   ]
 }
