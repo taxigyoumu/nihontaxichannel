@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-28 05:53",
+  "updated_at": "2026-12-28 09:32",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
+      "text": "【更新中】関文科相 首相官邸へ 高市首相と今後の対応協議か",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 01:01:45 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98479/20261227de98479_E0000318962_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 09:12:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98720/20261228de98720_E0000319493_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "関文科相 政府与党内で辞任不可避の見方も 審議への影響懸念",
+      "text": "11月の鉱工業生産指数 前月を0.2％上回る",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 05:02:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98681/20261227de98681_E0000319144_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 09:02:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261228de98712/20261228de98712_E0000003827_1_l.jpg"
     },
     {
       "category": "news",
@@ -29,10 +29,10 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "家族5人不明の火事 4人が遺体で発見 捜索再開へ 北海道 岩内町",
+      "text": "宮崎県知事選 東国原英夫氏が当選 16年ぶり復帰へ",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 05:49:04 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98690/20261227de98690_E0000319158_1_l.jpg"
+      "time": "Mon, 28 Dec 2026 01:01:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261227de98479/20261227de98479_E0000318962_1_l.jpg"
     },
     {
       "category": "news",
@@ -45,16 +45,16 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ゼレンスキー大統領“国産ミサイルだけでロシア工場攻撃成功”",
+      "text": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 05:47:06 +0900"
+      "time": "Mon, 28 Dec 2026 01:15:23 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "タチアナ・タラソワさん死去 フィギュアで浅田真央さんら指導",
+      "text": "曽我ひとみさん 母ミヨシさん95歳に 拉致被害者全員の帰国訴え",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 01:15:23 +0900"
+      "time": "Mon, 28 Dec 2026 06:27:00 +0900"
     }
   ]
 }
