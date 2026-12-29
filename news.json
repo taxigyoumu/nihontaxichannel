@@ -1,38 +1,37 @@
 {
-  "updated_at": "2026-12-29 11:08",
-  "has_alert": false,
+  "updated_at": "2026-12-29 18:51",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "【速報】JR予讃線 列車と車が衝突の事故 けが人の情報確認中",
-      "source": "NHK",
-      "time": "Tue, 29 Dec 2026 10:44:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99179/20261229de99179_E0000322187_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】２９日１７時４３分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-29T08:46:16Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "キューバ滞在の日本人全員の安全を確認 茂木外相",
+      "text": "キューバ全土に渡航中止勧告 アメリカ攻撃受け 外務省",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 09:59:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99175/20261229de99175_E0000322181_1_l.jpg"
+      "time": "Tue, 29 Dec 2026 18:45:49 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99290/20261229de99290_E0000003834_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "米がキューバ攻撃“直接の脅威”主張 キューバは国交断絶表明",
+      "text": "アメリカとキューバ 今後の対話は不透明な情勢に",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 08:27:07 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99152/20261229de99152_E0000322053_1_l.jpg"
+      "time": "Tue, 29 Dec 2026 18:04:46 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99268/20261229de99268_E0000322491_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "佳子さま 32歳の誕生日",
+      "text": "JR予讃線 特急列車とトラックが衝突 帰省ラッシュに影響",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 05:15:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99144/20261229de99144_E0000322054_1_l.jpg"
+      "time": "Tue, 29 Dec 2026 18:25:12 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99179/20261229de99179_E0000322426_1_l.jpg"
     },
     {
       "category": "news",
@@ -45,16 +44,24 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "古いOSのスマホ狙う日本語の不正サイト確認“最新に更新を”",
+      "text": "バドミントン全日本総合選手権 山口茜が高校生に敗れる波乱",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 05:29:00 +0900"
+      "time": "Tue, 29 Dec 2026 16:45:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99256/20261229de99256_E0000322460_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "配達先を勝手に変更 ネット注文の高額商品盗まれる被害",
+      "text": "情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは",
       "source": "NHK",
-      "time": "Mon, 28 Dec 2026 17:28:19 +0900"
+      "time": "Tue, 29 Dec 2026 18:18:29 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む",
+      "source": "NHK",
+      "time": "Tue, 29 Dec 2026 14:30:00 +0900"
     }
   ]
 }
