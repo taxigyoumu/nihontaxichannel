@@ -1,29 +1,22 @@
 {
-  "updated_at": "2026-12-29 18:51",
-  "has_alert": true,
+  "updated_at": "2026-12-30 02:41",
+  "has_alert": false,
   "items": [
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】２９日１７時４３分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-29T08:46:16Z"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "キューバ全土に渡航中止勧告 アメリカ攻撃受け 外務省",
-      "source": "NHK",
-      "time": "Tue, 29 Dec 2026 18:45:49 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99290/20261229de99290_E0000003834_1_l.jpg"
-    },
     {
       "category": "news",
       "label": "ニュース",
       "text": "アメリカとキューバ 今後の対話は不透明な情勢に",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 18:04:46 +0900",
+      "time": "Tue, 29 Dec 2026 19:30:06 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99268/20261229de99268_E0000322491_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "イトーヨーカ堂 中国事業の経営権手放し日本に集中へ",
+      "source": "NHK",
+      "time": "Tue, 29 Dec 2026 21:10:39 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99313/20261229de99313_E0000322815_1_l.jpg"
     },
     {
       "category": "news",
@@ -36,32 +29,32 @@
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ロシアのミサイルが領空侵犯“技術的な不具合”プーチン大統領",
+      "text": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 10:29:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99160/20261229de99160_E0000322070_1_l.jpg"
+      "time": "Tue, 29 Dec 2026 19:37:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99183/20261229de99183_E0000322733_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "バドミントン全日本総合選手権 山口茜が高校生に敗れる波乱",
+      "text": "小学館 不正アクセスで約228万人分の個人情報漏えいか",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 16:45:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99256/20261229de99256_E0000322460_1_l.jpg"
+      "time": "Tue, 29 Dec 2026 21:15:30 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "情報漏えい 2026年は8億7000万件超 年末年始の企業の備えは",
+      "text": "トレジャー・ファクトリー 不正アクセスで情報漏えいか",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 18:18:29 +0900"
+      "time": "Tue, 29 Dec 2026 20:47:57 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む",
+      "text": "バスケットボール全国高校選手権 男子は開志国際が4年ぶり優勝",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 14:30:00 +0900"
+      "time": "Tue, 29 Dec 2026 18:50:00 +0900"
     }
   ]
 }
