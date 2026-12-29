@@ -1,60 +1,95 @@
 {
-  "updated_at": "2026-12-30 02:41",
-  "has_alert": false,
+  "updated_at": "2026-12-30 08:02",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "アメリカとキューバ 今後の対話は不透明な情勢に",
-      "source": "NHK",
-      "time": "Tue, 29 Dec 2026 19:30:06 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99268/20261229de99268_E0000322491_1_l.jpg"
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-29T20:58:16Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-29T20:58:16Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-29T20:56:46Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-29T20:56:46Z"
+    },
+    {
+      "category": "weather",
+      "label": "気象",
+      "text": "【岐阜県濃霧・なだれ注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
+      "source": "岐阜地方気象台",
+      "time": "2026-12-29T20:56:40Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "イトーヨーカ堂 中国事業の経営権手放し日本に集中へ",
+      "text": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 21:10:39 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99313/20261229de99313_E0000322815_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 05:33:45 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99350/20261230de99350_E0000322871_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "JR予讃線 特急列車とトラックが衝突 帰省ラッシュに影響",
+      "text": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 18:25:12 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99179/20261229de99179_E0000322426_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 05:21:17 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99338/20261230de99338_E0000322864_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "来年3月までの食品値上げ 品目数約3倍 消費税減税前に前倒しか",
+      "text": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 19:37:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99183/20261229de99183_E0000322733_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 07:11:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99352/20261230de99352_E0000322956_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "小学館 不正アクセスで約228万人分の個人情報漏えいか",
+      "text": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 21:15:30 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 05:36:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99339/20261230de99339_E0000322861_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "トレジャー・ファクトリー 不正アクセスで情報漏えいか",
+      "text": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 20:47:57 +0900"
+      "time": "Wed, 30 Dec 2026 05:31:24 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99337/20261230de99337_E0000322863_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "バスケットボール全国高校選手権 男子は開志国際が4年ぶり優勝",
+      "text": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
       "source": "NHK",
-      "time": "Tue, 29 Dec 2026 18:50:00 +0900"
+      "time": "Wed, 30 Dec 2026 05:53:38 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 05:49:36 +0900"
     }
   ]
 }
