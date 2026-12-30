@@ -1,95 +1,60 @@
 {
-  "updated_at": "2026-12-30 12:37",
-  "has_alert": true,
+  "updated_at": "2026-12-30 20:31",
+  "has_alert": false,
   "items": [
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】岐阜県では、なだれに注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-30T01:57:59Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【長周期地震動に関する観測情報】３０日１１時１４分ころの地震により、長周期地震動階級１を観測した地域があります。",
-      "source": "気象庁",
-      "time": "2026-12-30T02:22:57Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】３０日１１時１４分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-30T02:17:51Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源に関する情報】きょう３０日１１時１４分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-30T02:16:59Z"
-    },
-    {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震度速報】３０日１１時１４分ころ、地震による強い揺れを感じました。震度３以上が観測された地域をお知らせします。",
-      "source": "気象庁",
-      "time": "2026-12-30T02:15:41Z"
+      "category": "news",
+      "label": "ニュース",
+      "text": "「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 20:07:18 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99543/20261230de99543_E0000323646_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+      "text": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 09:42:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99386/20261230de99386_E0000323004_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 18:00:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99401/20261230de99401_E0000323355_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北海道 函館の市場にぎわう 正月用の海産物求め大勢の買い物客",
+      "text": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 12:13:58 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99418/20261230de99418_E0000323030_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 20:24:06 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99549/20261230de99549_E0000323714_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "株価 小幅な値上がり",
+      "text": "元日以降は強い冬型の気圧配置に 広範囲で大雪 猛吹雪のおそれ",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 12:03:10 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99429/20261230de99429_E0000323036_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 19:14:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99514/20261230de99514_E0000323650_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+      "text": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 10:13:35 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99398/20261230de99398_E0000323015_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 18:49:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99423/20261230de99423_E0000323034_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "北朝鮮キム総書記 キューバ攻撃非難も米大統領に「よい感情」",
+      "text": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 11:40:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99404/20261230de99404_E0000323023_2_l.jpg"
+      "time": "Wed, 30 Dec 2026 19:12:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
+      "text": "世田谷一家殺害事件 未解決のまま26年 遺族の会が早期解決訴え",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 09:24:01 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 05:36:00 +0900"
+      "time": "Wed, 30 Dec 2026 12:53:45 +0900"
     }
   ]
 }
