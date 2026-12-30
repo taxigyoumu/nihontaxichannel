@@ -1,14 +1,30 @@
 {
-  "updated_at": "2026-12-30 20:31",
+  "updated_at": "2026-12-31 04:00",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明",
+      "text": "31日は西・東日本で雨 山沿いで雪 元日以降は大雪 猛吹雪も",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 20:07:18 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99543/20261230de99543_E0000323646_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 21:07:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99514/20261230de99514_E0000323650_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？",
+      "source": "NHK",
+      "time": "Thu, 31 Dec 2026 00:01:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99552/20261230de99552_E0000323799_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 21:02:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99423/20261230de99423_E0000323034_1_l.jpg"
     },
     {
       "category": "news",
@@ -21,40 +37,24 @@
     {
       "category": "news",
       "label": "ニュース",
+      "text": "「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 20:07:18 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99543/20261230de99543_E0000323646_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 20:52:12 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
       "text": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 20:24:06 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99549/20261230de99549_E0000323714_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "元日以降は強い冬型の気圧配置に 広範囲で大雪 猛吹雪のおそれ",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 19:14:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99514/20261230de99514_E0000323650_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 18:49:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99423/20261230de99423_E0000323034_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "東京証券取引所で1年締めくくる大納会 来年の株価上昇を祈念",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 19:12:00 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "世田谷一家殺害事件 未解決のまま26年 遺族の会が早期解決訴え",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 12:53:45 +0900"
+      "time": "Wed, 30 Dec 2026 20:24:00 +0900"
     }
   ]
 }
