@@ -1,95 +1,95 @@
 {
-  "updated_at": "2026-12-30 08:02",
+  "updated_at": "2026-12-30 12:37",
   "has_alert": true,
   "items": [
     {
       "category": "weather",
       "label": "気象",
-      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
+      "text": "【岐阜県気象警報・注意報】岐阜県では、なだれに注意してください。",
       "source": "岐阜地方気象台",
-      "time": "2026-12-29T20:58:16Z"
+      "time": "2026-12-30T01:57:59Z"
     },
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-29T20:58:16Z"
+      "category": "quake",
+      "label": "地震",
+      "text": "【長周期地震動に関する観測情報】３０日１１時１４分ころの地震により、長周期地震動階級１を観測した地域があります。",
+      "source": "気象庁",
+      "time": "2026-12-30T02:22:57Z"
     },
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-29T20:56:46Z"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】３０日１１時１４分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-30T02:17:51Z"
     },
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県気象警報・注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-29T20:56:46Z"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源に関する情報】きょう３０日１１時１４分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-30T02:16:59Z"
     },
     {
-      "category": "weather",
-      "label": "気象",
-      "text": "【岐阜県濃霧・なだれ注意報】岐阜県では、濃霧による視程障害やなだれに注意してください。",
-      "source": "岐阜地方気象台",
-      "time": "2026-12-29T20:56:40Z"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震度速報】３０日１１時１４分ころ、地震による強い揺れを感じました。震度３以上が観測された地域をお知らせします。",
+      "source": "気象庁",
+      "time": "2026-12-30T02:15:41Z"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 09:42:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99386/20261230de99386_E0000323004_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "北海道 函館の市場にぎわう 正月用の海産物求め大勢の買い物客",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 12:13:58 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99418/20261230de99418_E0000323030_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "株価 小幅な値上がり",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 12:03:10 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99429/20261230de99429_E0000323036_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "ウクライナ軍「2027年はクリミアのロシア軍を徹底的に弱体化」",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 10:13:35 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99398/20261230de99398_E0000323015_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "北朝鮮キム総書記 キューバ攻撃非難も米大統領に「よい感情」",
+      "source": "NHK",
+      "time": "Wed, 30 Dec 2026 11:40:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99404/20261230de99404_E0000323023_2_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "アメリカのキューバ攻撃で安保理会合 国際法違反の指摘相次ぐ",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 05:33:45 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99350/20261230de99350_E0000322871_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "陸自隊員死亡 元隊員「医師資格持つ自衛隊関係者に相談」",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 05:21:17 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99338/20261230de99338_E0000322864_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "大阪 生野区の住宅で火事 家族3人と連絡取れず",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 07:11:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99352/20261230de99352_E0000322956_1_l.jpg"
+      "time": "Wed, 30 Dec 2026 09:24:01 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "ラウル・カストロ氏“米軍に生け捕りにされないよう指示”",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 05:36:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99339/20261230de99339_E0000322861_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "兵庫 尼崎駅前で時計買い取りに用意した現金約4500万円盗難",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 05:31:24 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99337/20261230de99337_E0000322863_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "日本の新駐ロシア大使 北海道新聞記者の即時解放を求める",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 05:53:38 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "東京 小笠原村 核のごみ文献調査の交付金 活用方針を明らかに",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 05:49:36 +0900"
+      "time": "Wed, 30 Dec 2026 05:36:00 +0900"
     }
   ]
 }
