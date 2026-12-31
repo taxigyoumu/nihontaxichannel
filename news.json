@@ -1,60 +1,67 @@
 {
-  "updated_at": "2026-12-31 04:00",
-  "has_alert": false,
+  "updated_at": "2026-12-31 09:24",
+  "has_alert": true,
   "items": [
     {
-      "category": "news",
-      "label": "ニュース",
-      "text": "31日は西・東日本で雨 山沿いで雪 元日以降は大雪 猛吹雪も",
-      "source": "NHK",
-      "time": "Wed, 30 Dec 2026 21:07:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99514/20261230de99514_E0000323650_1_l.jpg"
+      "category": "quake",
+      "label": "地震",
+      "text": "【震源・震度情報】３１日０８時５９分ころ、地震がありました。",
+      "source": "気象庁",
+      "time": "2026-12-31T00:02:43Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【専門家QA】元日以降 寒波で大雪や猛吹雪のおそれ 警戒点は？",
+      "text": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 00:01:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99552/20261230de99552_E0000323799_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 08:51:44 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99599/20261231de99599_E0000323966_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "米大統領 「キューバと日々協議」 詳細明らかにせず情勢不透明",
+      "text": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 21:02:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99423/20261230de99423_E0000323034_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 06:27:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99569/20261231de99569_E0000323835_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
+      "text": "元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 18:00:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99401/20261230de99401_E0000323355_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 06:08:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99563/20261231de99563_E0000323650_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "「キューバ攻撃に法的根拠なし」 国際法専門家150人以上が声明",
+      "text": "【気象予報士解説】元日以降 日本海側を中心に大雪 週間予報も",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 20:07:18 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99543/20261230de99543_E0000323646_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 07:40:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99596/20261231de99596_E0000323944_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "男性殺害し車奪ったか 隣人を強盗殺人容疑で再逮捕 北海道",
+      "text": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 20:52:12 +0900"
+      "time": "Thu, 31 Dec 2026 06:53:47 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99567/20261231de99567_E0000323837_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "三井住友銀行 インドの大手銀行を子会社化へ 1兆円規模",
+      "text": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
       "source": "NHK",
-      "time": "Wed, 30 Dec 2026 20:24:00 +0900"
+      "time": "Thu, 31 Dec 2026 06:59:47 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "障害者への虐待 昨年度4088件 統計開始以降最多 厚労省",
+      "source": "NHK",
+      "time": "Thu, 31 Dec 2026 08:07:29 +0900"
     }
   ]
 }
