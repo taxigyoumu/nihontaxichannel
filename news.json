@@ -1,67 +1,67 @@
 {
-  "updated_at": "2026-12-31 09:24",
+  "updated_at": "2026-12-31 16:01",
   "has_alert": true,
   "items": [
     {
-      "category": "quake",
-      "label": "地震",
-      "text": "【震源・震度情報】３１日０８時５９分ころ、地震がありました。",
-      "source": "気象庁",
-      "time": "2026-12-31T00:02:43Z"
+      "category": "weather",
+      "label": "気象",
+      "text": "【東海地方気象解説情報（大雪・強風）】冬型の気圧配置が強まるため、１月１日から３日頃にかけて岐阜県を中心に降雪が強まり、大雪となる所があるでしょう。また、１日は東海地方の海上を中心に非常に強い風が吹き、荒れた天気となる見込みです。大雪や路面凍結による交通障害、強風に注意・警戒してください。",
+      "source": "名古屋地方気象台",
+      "time": "2026-12-31T06:55:09Z"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "グーグルの生成AI「Gemini」 サイバー攻撃で外部にコード流出",
+      "text": "元日以降 大雪や猛吹雪に警戒を 強い冬型の気圧配置",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 08:51:44 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99599/20261231de99599_E0000323966_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 15:52:53 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99563/20261231de99563_E0000324133_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "新潟市 車3台関係する事故で4歳女児含む3人死亡",
+      "text": "【緊急発表 詳しく】大雪や猛吹雪 交通に大きな影響のおそれ",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 06:27:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99569/20261231de99569_E0000323835_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 15:47:11 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99699/20261231de99699_E0000324267_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "元日以降 冬型の気圧配置強まる 大雪や猛吹雪に警戒を",
+      "text": "年末ジャンボ宝くじ 当選番号決まる",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 06:08:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99563/20261231de99563_E0000323650_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 14:44:02 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99695/20261231de99695_E0000324256_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【気象予報士解説】元日以降 日本海側を中心に大雪 週間予報も",
+      "text": "大みそか 各地で「年越しそば」 香川では「年越しうどん」も",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 07:40:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99596/20261231de99596_E0000323944_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 14:31:24 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99661/20261231de99661_E0000324257_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "キューバ大統領「降伏ありえない」 米議会は攻撃制限決議準備",
+      "text": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 06:53:47 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99567/20261231de99567_E0000323837_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 11:46:00 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99636/20261231de99636_E0000324033_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "大みそか恒例 NHK紅白歌合戦 リハーサル進む",
+      "source": "NHK",
+      "time": "Thu, 31 Dec 2026 12:14:00 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 06:59:47 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "障害者への虐待 昨年度4088件 統計開始以降最多 厚労省",
-      "source": "NHK",
-      "time": "Thu, 31 Dec 2026 08:07:29 +0900"
+      "time": "Thu, 31 Dec 2026 13:03:18 +0900"
     }
   ]
 }
