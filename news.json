@@ -1,67 +1,60 @@
 {
-  "updated_at": "2026-12-31 16:01",
-  "has_alert": true,
+  "updated_at": "2027-01-01 00:35",
+  "has_alert": false,
   "items": [
-    {
-      "category": "weather",
-      "label": "気象",
-      "text": "【東海地方気象解説情報（大雪・強風）】冬型の気圧配置が強まるため、１月１日から３日頃にかけて岐阜県を中心に降雪が強まり、大雪となる所があるでしょう。また、１日は東海地方の海上を中心に非常に強い風が吹き、荒れた天気となる見込みです。大雪や路面凍結による交通障害、強風に注意・警戒してください。",
-      "source": "名古屋地方気象台",
-      "time": "2026-12-31T06:55:09Z"
-    },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "元日以降 大雪や猛吹雪に警戒を 強い冬型の気圧配置",
+      "text": "元日から大雪や猛吹雪 交通影響に警戒を 強い冬型の気圧配置",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 15:52:53 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99563/20261231de99563_E0000324133_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 20:11:09 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99563/20261231de99563_E0000324402_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
       "text": "【緊急発表 詳しく】大雪や猛吹雪 交通に大きな影響のおそれ",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 15:47:11 +0900",
+      "time": "Thu, 31 Dec 2026 16:28:38 +0900",
       "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99699/20261231de99699_E0000324267_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "年末ジャンボ宝くじ 当選番号決まる",
+      "text": "天皇皇后両陛下 ことしも被災地を訪問へ",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 14:44:02 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99695/20261231de99695_E0000324256_1_l.jpg"
+      "time": "Fri, 01 Jan 2027 00:02:06 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99736/20261231de99736_E0000324377_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "大みそか 各地で「年越しそば」 香川では「年越しうどん」も",
+      "text": "高市首相 年頭所感“責任ある積極財政元年”",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 14:31:24 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99661/20261231de99661_E0000324257_1_l.jpg"
+      "time": "Fri, 01 Jan 2027 00:03:06 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99731/20261231de99731_E0000324375_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "トランプ大統領がキューバ攻撃を議会に通知 米ロが電話会談も",
+      "text": "カシミール地方のインド直轄地で雪崩 28人死亡60人不明",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 11:46:00 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99636/20261231de99636_E0000324033_1_l.jpg"
+      "time": "Thu, 31 Dec 2026 22:54:24 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99786/20261231de99786_E0000324860_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "大みそか恒例 NHK紅白歌合戦 リハーサル進む",
+      "text": "ボクシング世界4階級制覇の井岡一翔 現役引退を表明",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 12:14:00 +0900"
+      "time": "Fri, 01 Jan 2027 00:16:36 +0900"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "ロシア ウクライナ 年末年始停戦合意発効も予断許さず",
+      "text": "NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 13:03:18 +0900"
+      "time": "Fri, 01 Jan 2027 00:00:00 +0900"
     }
   ]
 }
