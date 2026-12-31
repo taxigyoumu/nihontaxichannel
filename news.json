@@ -1,22 +1,22 @@
 {
-  "updated_at": "2027-01-01 00:35",
+  "updated_at": "2027-01-01 06:42",
   "has_alert": false,
   "items": [
     {
       "category": "news",
       "label": "ニュース",
-      "text": "元日から大雪や猛吹雪 交通影響に警戒を 強い冬型の気圧配置",
+      "text": "北日本～西日本の日本海側中心に大雪 猛吹雪も 交通影響は",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 20:11:09 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99563/20261231de99563_E0000324402_1_l.jpg"
+      "time": "Fri, 01 Jan 2027 06:15:14 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99806/20261231de99806_E0000324929_1_l.jpg"
     },
     {
       "category": "news",
       "label": "ニュース",
-      "text": "【緊急発表 詳しく】大雪や猛吹雪 交通に大きな影響のおそれ",
+      "text": "能登半島地震3年 死者770人に 人口減少で生活再建課題",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 16:28:38 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99699/20261231de99699_E0000324267_1_l.jpg"
+      "time": "Fri, 01 Jan 2027 05:25:59 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99720/20261231de99720_E0000324359_1_l.jpg"
     },
     {
       "category": "news",
@@ -37,24 +37,24 @@
     {
       "category": "news",
       "label": "ニュース",
+      "text": "“トランプ大統領がイランへの大規模攻撃再開検討”米メディア",
+      "source": "NHK",
+      "time": "Thu, 31 Dec 2026 19:01:54 +0900",
+      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99756/20261231de99756_E0000324388_1_l.jpg"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
+      "text": "能登半島地震から3年 地震活動は低下も引き続き注意を",
+      "source": "NHK",
+      "time": "Fri, 01 Jan 2027 06:26:30 +0900"
+    },
+    {
+      "category": "news",
+      "label": "ニュース",
       "text": "カシミール地方のインド直轄地で雪崩 28人死亡60人不明",
       "source": "NHK",
-      "time": "Thu, 31 Dec 2026 22:54:24 +0900",
-      "image": "https://imgu.web.nhk/news/u/news/nd/kiji/20261231de99786/20261231de99786_E0000324860_1_l.jpg"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "ボクシング世界4階級制覇の井岡一翔 現役引退を表明",
-      "source": "NHK",
-      "time": "Fri, 01 Jan 2027 00:16:36 +0900"
-    },
-    {
-      "category": "news",
-      "label": "ニュース",
-      "text": "NHK紅白歌合戦 ステージ写真とプレイリストで熱演を振り返る",
-      "source": "NHK",
-      "time": "Fri, 01 Jan 2027 00:00:00 +0900"
+      "time": "Thu, 31 Dec 2026 22:54:00 +0900"
     }
   ]
 }
